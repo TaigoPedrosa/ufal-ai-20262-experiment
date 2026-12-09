@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/Users/taigo.pedrosa/Documents/UFAL/ufal-ai-20262-experiment/frontend",
+  "configFile": null,
+  "mode": "development",
+  "pid": 272,
+  "startTime": "darwin:Wed Dec  9 02:47:34 2026",
+  "urls": {
+    "local": [
+      "http://127.0.0.1:5199/"
+    ],
+    "network": []
+  }
+}
