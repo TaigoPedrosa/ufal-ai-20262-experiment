@@ -6,7 +6,7 @@ from pathlib import Path
 import structlog
 
 from tutor_ai.clients.llm import LlmClient
-from tutor_ai.config.di import carregar_base, construir_orquestrador
+from tutor_ai.config.factory import carregar_base, construir_orquestrador
 from tutor_ai.config.settings import Settings
 from tutor_ai.services.evaluation.latex import escrever
 from tutor_ai.services.evaluation.runner import executar

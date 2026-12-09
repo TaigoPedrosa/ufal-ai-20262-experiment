@@ -4,12 +4,9 @@ version = "0.1.0"
 description = "Tutor socrático multiagente: regras, rede bayesiana, LLM e neuro-simbólico"
 requires-python = ">=3.14"
 dependencies = [
-    "fastapi>=0.120",
-    "uvicorn>=0.38",
     "pydantic>=2.12",
     "pydantic-settings>=2.11",
     "openai>=2.8",
-    "dishka>=1.7",
     "structlog>=25.4",
 ]
 
@@ -17,7 +14,7 @@ dependencies = [
 tutor-ai-experimento = "tutor_ai.experiment:main"
 
 [dependency-groups]
-dev = ["pytest>=8.4", "ruff>=0.14", "mypy>=1.18", "httpx>=0.28", "anyio>=4.11"]
+dev = ["pytest>=8.4", "ruff>=0.14", "mypy>=1.18", "anyio>=4.11"]
 
 [build-system]
 requires = ["hatchling"]

@@ -2,7 +2,6 @@ import asyncio
 import hashlib
 import json
 import time
-from pathlib import Path
 from typing import Any
 
 import structlog
@@ -28,8 +27,11 @@ class LlmClient:
     def __init__(self, settings: Settings) -> None:
         self._modelo = settings.openai_model
         self._raciocinio = settings.tutor_raciocinio
-        self._cache = settings.tutor_resultados / "cache" / "llm"
+        do_experimento = settings.tutor_resultados / "cache" / "llm"
+        self._cache = settings.tutor_cache_llm or do_experimento
         self._cache.mkdir(parents=True, exist_ok=True)
+        # A separate write cache (the demo's) still replays every reply the experiment recorded.
+        self._leitura = list(dict.fromkeys([self._cache, do_experimento]))
         self._cliente = (
             AsyncOpenAI(
                 api_key=settings.openai_api_key,
@@ -52,16 +54,18 @@ class LlmClient:
 
     @property
     def disponivel(self) -> bool:
-        return self.ao_vivo or any(self._cache.glob("*.json"))
+        return self.ao_vivo or any(any(d.glob("*.json")) for d in self._leitura)
 
-    def _arquivo(self, nome: str, instrucoes: str, entrada: str, esquema: dict[str, Any]) -> Path:
+    def _nome_arquivo(self, nome: str, instrucoes: str, entrada: str, esquema: dict[str, Any]) -> str:
         chave = json.dumps([self._modelo, nome, instrucoes, entrada, esquema], ensure_ascii=False, sort_keys=True)
-        return self._cache / f"{nome}-{hashlib.sha256(chave.encode()).hexdigest()[:24]}.json"
+        return f"{nome}-{hashlib.sha256(chave.encode()).hexdigest()[:24]}.json"
 
     async def json(self, nome: str, instrucoes: str, entrada: str, esquema: dict[str, Any]) -> LlmResposta:
-        arquivo = self._arquivo(nome, instrucoes, entrada, esquema)
-        if arquivo.exists():
-            salvo = json.loads(arquivo.read_text())
+        nome_arquivo = self._nome_arquivo(nome, instrucoes, entrada, esquema)
+        arquivo = self._cache / nome_arquivo
+        salvo_em = next((d / nome_arquivo for d in self._leitura if (d / nome_arquivo).exists()), None)
+        if salvo_em is not None:
+            salvo = json.loads(salvo_em.read_text())
             if self._replay_latencia:
                 await asyncio.sleep(salvo["latencia_ms"] / 1000)
             return LlmResposta(salvo["saida"], salvo["latencia_ms"], do_cache=True)

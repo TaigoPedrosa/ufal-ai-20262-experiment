@@ -16,3 +16,4 @@ class Settings(BaseSettings):
     tutor_resultados: Path = RAIZ / "results"
     tutor_timeout_s: float = 60.0
     tutor_replay_latencia: bool = False
+    tutor_cache_llm: Path | None = None

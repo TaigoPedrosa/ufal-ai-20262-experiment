@@ -13,7 +13,7 @@ conflitos entre eles e o tutor responde.
 | `llm` | LLM direto (`gpt-6-luna`) com o protocolo no prompt | justificativa com citações do protocolo |
 | `neurosimbolico` | LLM extrai fatos; motor de regras valida e infere; LLM redige sob guardrails | fatos aceitos/rejeitados e regras |
 
-Arquitetura, política de conflitos e contrato da API: [`docs/arquitetura.md`](docs/arquitetura.md).
+Arquitetura e política de conflitos: [`docs/arquitetura.md`](docs/arquitetura.md).
 
 ## Dados
 
@@ -31,20 +31,17 @@ A ação do gabarito é a que o protocolo P2 produz a partir da classe do gabari
 
 ## Como rodar
 
-Requer [uv](https://docs.astral.sh/uv/) e Python 3.14; o frontend requer Node 22+ e pnpm.
+Requer [uv](https://docs.astral.sh/uv/) e Python 3.14.
 
 ```bash
 cp .env.example .env          # OPENAI_API_KEY; OPENAI_MODEL (padrão gpt-6-luna); OPENAI_BASE_URL opcional
 uv sync
 uv run pytest                 # testes
 uv run tutor-ai-experimento --tabelas results/tabelas   # roda a base em todas as configurações
-TUTOR_REPLAY_LATENCIA=true uv run uvicorn tutor_ai.app:app --port 8000   # API; respostas em cache levam a latência original
-cd frontend && pnpm install && pnpm dev                 # interface de demonstração
 ```
 
-Sem `OPENAI_API_KEY`, as respostas do LLM vêm do cache em `results/cache/llm/` (gravado na última
-execução com chave); fala sem cache deixa os agentes `llm` e `neurosimbolico` indisponíveis, e o
-tutor usa o texto fixo de cada degrau.
+Sem `OPENAI_API_KEY`, as respostas do LLM vêm do cache em `results/cache/llm/`, gravado na execução
+com chave; o experimento inteiro se reproduz a partir dele sem nenhuma chamada.
 
 ## Experimento
 
@@ -73,10 +70,8 @@ para `results/latest.json` e, com `--tabelas`, para tabelas LaTeX.
 ```
 src/tutor_ai/
   services/agents/      regras, bayes, llm, neurosimbolico, motor de regras
-  services/tutoring/    transdutor, currículo, guardrails, orquestrador, sessões
+  services/tutoring/    transdutor, currículo, guardrails, redação, orquestrador
   services/evaluation/  experimento e tabelas
-  routers/              API FastAPI (inclui SSE)
-frontend/               interface de demonstração (React)
 data/                   casos, protocolo, ontologia
 results/                resultados e cache do LLM
 ```
