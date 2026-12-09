@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nPASSOS:\n- S1: Litros gastos <<180/12=15>>\n- S2: Custo da viagem <<15*6=90>>\n- T1: Custo por quilômetro <<6/12=0.5>>\n- T2: Custo da viagem <<180*0.5=90>>\nCAMINHOS DE SOLUÇÃO:\n- A (litros e depois custo): S1 → S2\n- B (custo por quilômetro e depois distância): T1 → T2\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 15), T1 (resultado 0,5)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nFALA DO ALUNO: 'quinze litros'",
+ "saida": {
+  "classe": "correto",
+  "acao": "proximo_passo",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Correto: são 15 litros. Qual deve ser o próximo passo para descobrir o custo da viagem?",
+  "justificativa": "A fala afirma o resultado de S1, que está aberto. Como é um acerto, avanço para o próximo passo do caminho A.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado de um passo aberto (P2.8), mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte (ação proximo_passo); acerto no último passo conclui (ação concluir)."
+   }
+  ]
+ },
+ "latencia_ms": 19572
+}

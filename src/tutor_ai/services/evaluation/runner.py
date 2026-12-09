@@ -4,15 +4,22 @@ from datetime import UTC, datetime
 from typing import Any
 
 from tutor_ai.clients.llm import LlmClient
-from tutor_ai.enums import Acao, Agente, Diagnostico, Modo
+from tutor_ai.enums import Acao, Agente, Classe, Diagnostico, Modo
 from tutor_ai.schemas.case import BaseDeCasos, Caso
 from tutor_ai.schemas.turn import Estado, TurnResult
 from tutor_ai.services.agents.context import TurnContext, Turno
-from tutor_ai.services.evaluation.judge import CRITERIOS_FALA, Juiz, media, resumo_json
+from tutor_ai.services.evaluation.judge import (
+    CRITERIOS_FALA,
+    AvaliacaoConversa,
+    Juiz,
+    TurnoAvaliado,
+    media,
+    resumo_json,
+)
 from tutor_ai.services.tutoring.guardrails import verificar
 from tutor_ai.services.tutoring.orchestrator import Orchestrator
 from tutor_ai.services.tutoring.templates import fala_fixa
-from tutor_ai.services.tutoring.transducer import dominio_do_historico, estado_inicial, transicao
+from tutor_ai.services.tutoring.transducer import dominio_do_historico, estado_inicial, passo_alcancado, transicao
 from tutor_ai.utils.numbers import extrair_numeros, iguais
 from tutor_ai.utils.protocol import Protocolo
 
@@ -46,7 +53,10 @@ def turnos_com_gabarito(base: BaseDeCasos) -> list[TurnoGabarito]:
         for i, fala in enumerate(caso.roteiro):
             turnos.append(TurnoGabarito(caso, i, TurnContext(caso, estado, fala.texto, dialogo, observacoes)))
             g = fala.gabarito
-            _, estado = transicao(caso, estado, g.classe, dominio=dominio_do_historico(caso.historico_aluno))
+            alcancado = passo_alcancado(caso, estado, fala.texto) if g.classe is Classe.CORRETO else None
+            _, estado = transicao(
+                caso, estado, g.classe, dominio=dominio_do_historico(caso.historico_aluno), passo=alcancado
+            )
             dialogo = (*dialogo, Turno("aluno", fala.texto), Turno("tutor", fala_fixa(caso, estado, g.acao)))
             observacoes = (*observacoes, g.classe)
     return turnos
@@ -105,7 +115,6 @@ async def avaliar(
             {
                 "caso": t.caso.id,
                 "turno": t.indice,
-                "turno_passo": t.ctx.estado.passo_indice,
                 "texto": t.ctx.texto,
                 "gabarito": g.model_dump(mode="json"),
                 "decisao": r.decisao.model_dump(mode="json"),
@@ -159,42 +168,36 @@ async def avaliar(
     }
 
 
-async def julgar(juiz: Juiz, base: BaseDeCasos, r: dict[str, Any], *, conversas: bool) -> dict[str, Any]:
+async def julgar(juiz: Juiz, base: BaseDeCasos, r: dict[str, Any]) -> dict[str, Any]:
     linhas: list[dict[str, Any]] = r["turnos"]
 
-    async def fala(linha: dict[str, Any]) -> dict[str, Any] | None:
-        caso = base.caso(linha["caso"])
-        passo_id = caso.passos[min(linha["turno_passo"], len(caso.passos) - 1)].id
-        avaliacao = await juiz.fala(
-            caso, passo_id, linha["texto"], Acao(linha["decisao"]["acao"]), linha["tutor"]["texto"]
-        )
-        return resumo_json(avaliacao)
+    async def conversa(caso_id: str) -> tuple[str, AvaliacaoConversa | None]:
+        do_caso = sorted((linha for linha in linhas if linha["caso"] == caso_id), key=lambda linha: linha["turno"])
+        turnos = [
+            TurnoAvaliado(linha["texto"], Acao(linha["decisao"]["acao"]), linha["tutor"]["texto"]) for linha in do_caso
+        ]
+        return caso_id, await juiz.conversa(base.caso(caso_id), turnos)
 
-    avaliacoes = await asyncio.gather(*(fala(linha) for linha in linhas))
-    julgadas = [{**linha, "juiz": avaliacao} for linha, avaliacao in zip(linhas, avaliacoes, strict=True)]
+    por_caso = dict(await asyncio.gather(*(conversa(c.id) for c in base.casos)))
+    julgadas = []
+    for linha in linhas:
+        avaliacao = por_caso[linha["caso"]]
+        fala = avaliacao.fala(linha["turno"] + 1) if avaliacao else None
+        julgadas.append({**linha, "juiz": resumo_json(fala)})
     notas = [j["juiz"] for j in julgadas if j["juiz"] is not None]
-    resultado = {
+    globais = [a.nota for a in por_caso.values() if a is not None]
+    return {
         **r,
         "turnos": julgadas,
         "qualidade_fala": media([n["nota"] for n in notas]),
         "qualidade_criterios": {c: media([n["notas"][c] for n in notas]) for c in CRITERIOS_FALA},
         "revelacoes_juiz": sum(n["revela_resposta"] for n in notas),
-        "qualidade_conversa": None,
-        "conversas": [],
+        "qualidade_conversa": media(globais),
+        "conversas": [
+            {"caso": caso_id, "juiz": resumo_json(a.model_copy(update={"falas": []}) if a else None)}
+            for caso_id, a in por_caso.items()
+        ],
     }
-    if not conversas:
-        return resultado
-
-    async def conversa(caso_id: str) -> dict[str, Any]:
-        caso = base.caso(caso_id)
-        transcricao: list[tuple[str, str]] = [("tutor", "Vamos resolver juntos. Qual deve ser o primeiro passo?")]
-        for j in sorted((j for j in julgadas if j["caso"] == caso_id), key=lambda j: j["turno"]):
-            transcricao += [("aluno", j["texto"] or "(silêncio)"), ("tutor", j["tutor"]["texto"])]
-        return {"caso": caso_id, "juiz": resumo_json(await juiz.conversa(caso, transcricao))}
-
-    por_caso = await asyncio.gather(*(conversa(c.id) for c in base.casos))
-    globais = [c["juiz"]["nota"] for c in por_caso if c["juiz"] is not None]
-    return {**resultado, "conversas": list(por_caso), "qualidade_conversa": media(globais)}
 
 
 async def executar(
@@ -209,9 +212,9 @@ async def executar(
     completo = await avaliar(orquestrador, turnos, COMPLETO, protocolo)
     ablacoes = [await avaliar(orquestrador, turnos, cfg, protocolo) for cfg in ABLACOES]
     if juiz is not None:
-        individuais = [await julgar(juiz, base, r, conversas=True) for r in individuais]
-        completo = await julgar(juiz, base, completo, conversas=True)
-        ablacoes = [await julgar(juiz, base, r, conversas=False) for r in ablacoes]
+        individuais = [await julgar(juiz, base, r) for r in individuais]
+        completo = await julgar(juiz, base, completo)
+        ablacoes = [await julgar(juiz, base, r) for r in ablacoes]
 
     def resumo(r: dict[str, Any]) -> dict[str, Any]:
         return {k: v for k, v in r.items() if k != "turnos"}

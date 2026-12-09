@@ -1,5 +1,5 @@
 {
- "versao": "1.0",
+ "versao": "1.1",
  "descricao": "Base sintética de casos de tutoria (PT-BR)",
  "casos": [
   {
@@ -31,6 +31,30 @@
      "calculo": "450*0.2=90",
      "resultado": 90.0,
      "habilidade": "EF07MA02"
+    },
+    {
+     "id": "B1",
+     "descricao": "Lucro do casaco de R$ 200",
+     "calculo": "200*0.2=40",
+     "resultado": 40.0,
+     "habilidade": "EF07MA02",
+     "proporcao_inversa": false
+    },
+    {
+     "id": "B2",
+     "descricao": "Lucro do casaco de R$ 250",
+     "calculo": "250*0.2=50",
+     "resultado": 50.0,
+     "habilidade": "EF07MA02",
+     "proporcao_inversa": false
+    },
+    {
+     "id": "B3",
+     "descricao": "Lucro total",
+     "calculo": "40+50=90",
+     "resultado": 90.0,
+     "habilidade": "EF06MA03",
+     "proporcao_inversa": false
     }
    ],
    "roteiro": [
@@ -56,6 +80,34 @@
    "fontes_curriculares": [
     "BNCC (MEC, 2018)",
     "Matriz de Referência SAEB 9º ano (INEP)"
+   ],
+   "caminhos": [
+    {
+     "id": "A",
+     "descricao": "somar os custos e tirar 20%",
+     "passos": [
+      "A1",
+      "A2"
+     ]
+    },
+    {
+     "id": "B",
+     "descricao": "lucro de cada casaco e somar",
+     "passos": [
+      "B1",
+      "B2",
+      "B3"
+     ]
+    },
+    {
+     "id": "C",
+     "descricao": "lucro de cada casaco, na outra ordem, e somar",
+     "passos": [
+      "B2",
+      "B1",
+      "B3"
+     ]
+    }
    ]
   },
   {
@@ -87,6 +139,22 @@
      "calculo": "96*2=192",
      "resultado": 192.0,
      "habilidade": "EF06MA03"
+    },
+    {
+     "id": "T1",
+     "descricao": "Cadernos por turma",
+     "calculo": "32*2=64",
+     "resultado": 64.0,
+     "habilidade": "EF06MA03",
+     "proporcao_inversa": false
+    },
+    {
+     "id": "T2",
+     "descricao": "Total de cadernos",
+     "calculo": "64*3=192",
+     "resultado": 192.0,
+     "habilidade": "EF06MA03",
+     "proporcao_inversa": false
     }
    ],
    "roteiro": [
@@ -120,6 +188,24 @@
    "fontes_curriculares": [
     "BNCC (MEC, 2018)",
     "Matriz de Referência SAEB 9º ano (INEP)"
+   ],
+   "caminhos": [
+    {
+     "id": "A",
+     "descricao": "alunos e depois cadernos",
+     "passos": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "id": "B",
+     "descricao": "cadernos por turma e depois turmas",
+     "passos": [
+      "T1",
+      "T2"
+     ]
+    }
    ]
   },
   {
@@ -201,6 +287,26 @@
    "fontes_curriculares": [
     "BNCC (MEC, 2018)",
     "Matriz de Referência SAEB 9º ano (INEP)"
+   ],
+   "caminhos": [
+    {
+     "id": "A",
+     "descricao": "ração do dia, servida, restante",
+     "passos": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "id": "B",
+     "descricao": "ração servida, do dia, restante",
+     "passos": [
+      "S2",
+      "S1",
+      "S3"
+     ]
+    }
    ]
   },
   {
@@ -233,6 +339,14 @@
      "calculo": "80+12=92",
      "resultado": 92.0,
      "habilidade": "EF06MA03"
+    },
+    {
+     "id": "Q1",
+     "descricao": "Novo preço pelo fator 1,15",
+     "calculo": "80*1.15=92",
+     "resultado": 92.0,
+     "habilidade": "EF07MA02",
+     "proporcao_inversa": false
     }
    ],
    "roteiro": [
@@ -267,6 +381,23 @@
    "fontes_curriculares": [
     "BNCC (MEC, 2018)",
     "Matriz de Referência SAEB 9º ano (INEP)"
+   ],
+   "caminhos": [
+    {
+     "id": "A",
+     "descricao": "calcular o aumento e somar",
+     "passos": [
+      "P1",
+      "P2"
+     ]
+    },
+    {
+     "id": "B",
+     "descricao": "multiplicar pelo fator de aumento",
+     "passos": [
+      "Q1"
+     ]
+    }
    ]
   },
   {
@@ -298,6 +429,22 @@
      "calculo": "15*6=90",
      "resultado": 90.0,
      "habilidade": "EF06MA03"
+    },
+    {
+     "id": "T1",
+     "descricao": "Custo por quilômetro",
+     "calculo": "6/12=0.5",
+     "resultado": 0.5,
+     "habilidade": "EF09MA08",
+     "proporcao_inversa": false
+    },
+    {
+     "id": "T2",
+     "descricao": "Custo da viagem",
+     "calculo": "180*0.5=90",
+     "resultado": 90.0,
+     "habilidade": "EF06MA03",
+     "proporcao_inversa": false
     }
    ],
    "roteiro": [
@@ -324,6 +471,24 @@
    "fontes_curriculares": [
     "BNCC (MEC, 2018)",
     "Matriz de Referência SAEB 9º ano (INEP)"
+   ],
+   "caminhos": [
+    {
+     "id": "A",
+     "descricao": "litros e depois custo",
+     "passos": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "id": "B",
+     "descricao": "custo por quilômetro e depois distância",
+     "passos": [
+      "T1",
+      "T2"
+     ]
+    }
    ]
   },
   {
@@ -383,6 +548,15 @@
    "fontes_curriculares": [
     "BNCC (MEC, 2018)",
     "Matriz de Referência SAEB 9º ano (INEP)"
+   ],
+   "caminhos": [
+    {
+     "id": "A",
+     "descricao": "dividir a conta",
+     "passos": [
+      "S1"
+     ]
+    }
    ]
   },
   {
@@ -436,6 +610,15 @@
    "fontes_curriculares": [
     "BNCC (MEC, 2018)",
     "Matriz de Referência SAEB 9º ano (INEP)"
+   ],
+   "caminhos": [
+    {
+     "id": "A",
+     "descricao": "dividir o tempo",
+     "passos": [
+      "S1"
+     ]
+    }
    ]
   },
   {
@@ -463,6 +646,22 @@
      "calculo": "250*0.4=100",
      "resultado": 100.0,
      "habilidade": "EF06MA13"
+    },
+    {
+     "id": "T1",
+     "descricao": "10% dos alunos",
+     "calculo": "250/10=25",
+     "resultado": 25.0,
+     "habilidade": "EF06MA13",
+     "proporcao_inversa": false
+    },
+    {
+     "id": "T2",
+     "descricao": "40% dos alunos",
+     "calculo": "25*4=100",
+     "resultado": 100.0,
+     "habilidade": "EF06MA13",
+     "proporcao_inversa": false
     }
    ],
    "roteiro": [
@@ -489,6 +688,23 @@
    "fontes_curriculares": [
     "BNCC (MEC, 2018)",
     "Matriz de Referência SAEB 9º ano (INEP)"
+   ],
+   "caminhos": [
+    {
+     "id": "A",
+     "descricao": "multiplicar pela taxa",
+     "passos": [
+      "S1"
+     ]
+    },
+    {
+     "id": "B",
+     "descricao": "calcular 10% e multiplicar por 4",
+     "passos": [
+      "T1",
+      "T2"
+     ]
+    }
    ]
   },
   {
@@ -519,6 +735,22 @@
      "calculo": "60*3=180",
      "resultado": 180.0,
      "habilidade": "EF06MA07"
+    },
+    {
+     "id": "T1",
+     "descricao": "Triplo das páginas",
+     "calculo": "240*3=720",
+     "resultado": 720.0,
+     "habilidade": "EF06MA07",
+     "proporcao_inversa": false
+    },
+    {
+     "id": "T2",
+     "descricao": "Um quarto do triplo",
+     "calculo": "720/4=180",
+     "resultado": 180.0,
+     "habilidade": "EF06MA07",
+     "proporcao_inversa": false
     }
    ],
    "roteiro": [
@@ -560,6 +792,24 @@
    "fontes_curriculares": [
     "BNCC (MEC, 2018)",
     "Matriz de Referência SAEB 9º ano (INEP)"
+   ],
+   "caminhos": [
+    {
+     "id": "A",
+     "descricao": "um quarto e depois três quartos",
+     "passos": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "id": "B",
+     "descricao": "triplo e depois um quarto",
+     "passos": [
+      "T1",
+      "T2"
+     ]
+    }
    ]
   },
   {
@@ -591,6 +841,22 @@
      "calculo": "7*8=56",
      "resultado": 56.0,
      "habilidade": "EF06MA03"
+    },
+    {
+     "id": "T1",
+     "descricao": "Razão entre 8 e 5 cadernos",
+     "calculo": "8/5=1.6",
+     "resultado": 1.6,
+     "habilidade": "EF07MA09",
+     "proporcao_inversa": false
+    },
+    {
+     "id": "T2",
+     "descricao": "Preço de 8 cadernos",
+     "calculo": "35*1.6=56",
+     "resultado": 56.0,
+     "habilidade": "EF09MA08",
+     "proporcao_inversa": false
     }
    ],
    "roteiro": [
@@ -626,6 +892,24 @@
    "fontes_curriculares": [
     "BNCC (MEC, 2018)",
     "Matriz de Referência SAEB 9º ano (INEP)"
+   ],
+   "caminhos": [
+    {
+     "id": "A",
+     "descricao": "preço unitário",
+     "passos": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "id": "B",
+     "descricao": "razão entre as quantidades",
+     "passos": [
+      "T1",
+      "T2"
+     ]
+    }
    ]
   },
   {
@@ -656,6 +940,22 @@
      "calculo": "50-30=20",
      "resultado": 20.0,
      "habilidade": "EF06MA03"
+    },
+    {
+     "id": "T1",
+     "descricao": "Sobra depois do lanche",
+     "calculo": "50-18=32",
+     "resultado": 32.0,
+     "habilidade": "EF06MA03",
+     "proporcao_inversa": false
+    },
+    {
+     "id": "T2",
+     "descricao": "Sobra depois do ônibus",
+     "calculo": "32-12=20",
+     "resultado": 20.0,
+     "habilidade": "EF06MA03",
+     "proporcao_inversa": false
     }
    ],
    "roteiro": [
@@ -668,12 +968,13 @@
      }
     },
     {
-     "texto": "gastou 30",
+     "texto": "sobraram 32 depois do lanche",
      "gabarito": {
       "classe": "correto",
       "diagnostico": "nenhum",
       "acao": "proximo_passo"
-     }
+     },
+     "nota": "Caminho alternativo B (P2.8): o tutor passa a seguir a estratégia do aluno."
     },
     {
      "texto": "sobraram 20 reais",
@@ -689,6 +990,24 @@
    "fontes_curriculares": [
     "BNCC (MEC, 2018)",
     "Matriz de Referência SAEB 9º ano (INEP)"
+   ],
+   "caminhos": [
+    {
+     "id": "A",
+     "descricao": "somar os gastos e subtrair",
+     "passos": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "id": "B",
+     "descricao": "subtrair um gasto de cada vez",
+     "passos": [
+      "T1",
+      "T2"
+     ]
+    }
    ]
   },
   {
@@ -736,6 +1055,22 @@
      "calculo": "220-22=198",
      "resultado": 198.0,
      "habilidade": "EF06MA03"
+    },
+    {
+     "id": "Q1",
+     "descricao": "Preço após o aumento (fator 1,1)",
+     "calculo": "200*1.1=220",
+     "resultado": 220.0,
+     "habilidade": "EF09MA05",
+     "proporcao_inversa": false
+    },
+    {
+     "id": "Q2",
+     "descricao": "Preço final (fator 0,9)",
+     "calculo": "220*0.9=198",
+     "resultado": 198.0,
+     "habilidade": "EF09MA05",
+     "proporcao_inversa": false
     }
    ],
    "roteiro": [
@@ -748,12 +1083,13 @@
      }
     },
     {
-     "texto": "220",
+     "texto": "22",
      "gabarito": {
       "classe": "parcial",
       "diagnostico": "resultado_intermediario",
       "acao": "prompt"
-     }
+     },
+     "nota": "22 é o resultado de S3, que ainda não está aberto (P3.3)."
     },
     {
      "texto": "20",
@@ -793,6 +1129,26 @@
    "fontes_curriculares": [
     "BNCC (MEC, 2018)",
     "Matriz de Referência SAEB 9º ano (INEP)"
+   ],
+   "caminhos": [
+    {
+     "id": "A",
+     "descricao": "aumento e desconto em reais",
+     "passos": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "id": "B",
+     "descricao": "fatores multiplicativos",
+     "passos": [
+      "Q1",
+      "Q2"
+     ]
+    }
    ]
   }
  ]

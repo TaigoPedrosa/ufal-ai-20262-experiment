@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nPASSOS:\n- S1: Total de alunos <<3*32=96>>\n- S2: Total de cadernos <<96*2=192>>\n- T1: Cadernos por turma <<32*2=64>>\n- T2: Total de cadernos <<64*3=192>>\nCAMINHOS DE SOLUÇÃO:\n- A (alunos e depois cadernos): S1 → S2\n- B (cadernos por turma e depois turmas): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: são 96 alunos\nT1 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: acho que 190\nT2 [hint]: Pense nisto: total de cadernos. Quanto dá?\nAluno: 192\nT3 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 5,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O tutor acompanha o caminho do aluno até a resposta correta, mas oferece pouca orientação após a resposta incorreta.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece corretamente o total de alunos e pergunta pelo próximo passo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "A pergunta não revela o resultado, mas praticamente repete o problema e pouco ajuda o aluno após o erro."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a resposta correta e encerra, embora pudesse explicitar que são necessários 192 cadernos."
+   }
+  ]
+ },
+ "latencia_ms": 7944
+}

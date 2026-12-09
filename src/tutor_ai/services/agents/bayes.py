@@ -6,7 +6,7 @@ from typing import Final
 from tutor_ai.enums import CLASSES_DE_ERRO, Agente, Classe, Diagnostico
 from tutor_ai.schemas.turn import Explicacao, Proposta
 from tutor_ai.services.agents.context import TurnContext, pede_resposta, sobreposicao_tematica
-from tutor_ai.services.tutoring.transducer import dominio_do_historico, transicao
+from tutor_ai.services.tutoring.transducer import dominio_do_historico, passo_alcancado, transicao
 from tutor_ai.utils.misconceptions import diagnosticar
 from tutor_ai.utils.numbers import extrair_numeros, iguais, normalizar
 
@@ -65,17 +65,21 @@ class Evidencias:
     def of(cls, ctx: TurnContext) -> Evidencias:
         numeros = extrair_numeros(ctx.texto)
         afirmados = [n for n in numeros if not n.negado]
-        passo = ctx.passo
+        abertos = [p.resultado for p in ctx.candidatos]
+
+        def e_rhs(valor: float) -> bool:
+            return any(iguais(valor, r) for r in abertos)
+
         candidato = Diagnostico.INDETERMINADO
-        if afirmados and not iguais(afirmados[-1].valor, passo.resultado):
-            candidato = diagnosticar(ctx.caso, passo, afirmados[-1].valor)[0]
+        if afirmados and not e_rhs(afirmados[-1].valor):
+            candidato = diagnosticar(ctx.caso, ctx.passo, afirmados[-1].valor)[0]
         return cls(
             valores={
-                "rhs_afirmado": any(iguais(n.valor, passo.resultado) for n in afirmados),
-                "rhs_negado": any(iguais(n.valor, passo.resultado) for n in numeros if n.negado),
-                "ultimo_numero_e_rhs": bool(afirmados) and iguais(afirmados[-1].valor, passo.resultado),
+                "rhs_afirmado": any(e_rhs(n.valor) for n in afirmados),
+                "rhs_negado": any(e_rhs(n.valor) for n in numeros if n.negado),
+                "ultimo_numero_e_rhs": bool(afirmados) and e_rhs(afirmados[-1].valor),
                 "outro_passo": any(
-                    iguais(n.valor, p.resultado) for n in afirmados for p in ctx.caso.passos if p.id != passo.id
+                    iguais(n.valor, p.resultado) and not e_rhs(n.valor) for n in afirmados for p in ctx.outros_passos
                 ),
                 "tem_numero": bool(afirmados),
                 "pede_resposta": pede_resposta(ctx.texto),
@@ -160,7 +164,8 @@ class BayesAgent:
         else:
             diagnostico = Diagnostico.INDETERMINADO
         historico = dominio_do_historico(ctx.caso.historico_aluno)
-        acao, _ = transicao(ctx.caso, ctx.estado, classe, dominio=historico)
+        alcancado = passo_alcancado(ctx.caso, ctx.estado, ctx.texto) if classe is Classe.CORRETO else None
+        acao, _ = transicao(ctx.caso, ctx.estado, classe, dominio=historico, passo=alcancado)
         probabilidades = {
             "P(domínio) do histórico": round(historico, 4),
             "P(domínio) a priori": round(prior, 4),

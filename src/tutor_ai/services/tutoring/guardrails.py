@@ -15,7 +15,7 @@ def verificar(caso: Caso, estado_depois: Estado, acao: Acao, texto: str) -> list
     violacoes: list[str] = []
     if estado_depois.concluido or acao is Acao.CONCLUIR:
         return violacoes
-    aberto = caso.passos[estado_depois.passo_indice]
+    aberto = caso.passo(estado_depois.passo_id)
     if acao is Acao.ASSERTION:
         if not contem_valor(texto, aberto.resultado):
             violacoes.append(f"P4.3: assertion sem o resultado {formatar(aberto.resultado)}")
@@ -27,9 +27,9 @@ def verificar(caso: Caso, estado_depois: Estado, acao: Acao, texto: str) -> list
 
     if revela(aberto.resultado):
         violacoes.append(f"P4.1: revela o resultado {formatar(aberto.resultado)} do passo {aberto.id}")
-    final = caso.passos[-1].resultado
-    if aberto.id != caso.passos[-1].id and revela(final):
-        violacoes.append(f"P1.1: revela a resposta final {formatar(final)}")
+    for final in dict.fromkeys(caso.resultados_finais):
+        if not iguais(final, aberto.resultado) and revela(final):
+            violacoes.append(f"P1.1: revela a resposta final {formatar(final)}")
     if acao is Acao.HINT and PALAVRAS_DE_OPERACAO.search(normalizar(texto)):
         violacoes.append("P4.2: hint com palavra de operação")
     return violacoes

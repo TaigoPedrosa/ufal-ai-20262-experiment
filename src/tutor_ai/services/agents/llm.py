@@ -45,14 +45,14 @@ PROTOCOLO
 
 
 def montar_entrada(ctx: TurnContext) -> str:
-    passos = "\n".join(
-        f"- {p.id}: {p.descricao} <<{p.calculo}>> (resultado {formatar(p.resultado)})" for p in ctx.caso.passos
-    )
     dialogo = "\n".join(f"{t.papel}: {t.texto}" for t in ctx.dialogo[-4:]) or "(início)"
+    feitos = ", ".join(ctx.estado.feitos) or "nenhum"
+    abertos = ", ".join(f"{p.id} (resultado {formatar(p.resultado)})" for p in ctx.candidatos)
     return (
         f"PROBLEMA: {ctx.caso.enunciado}\n"
-        f"PASSOS DA SOLUÇÃO:\n{passos}\n"
-        f"ESTADO: passo {ctx.estado.passo_id}, degrau {ctx.estado.degrau}\n"
+        f"{ctx.caso.descricao_solucao()}\n"
+        f"ESTADO: caminho {ctx.estado.caminho_id}, passo {ctx.estado.passo_id}, degrau {ctx.estado.degrau}; "
+        f"passos feitos: {feitos}; próximos passos aceitos (P2.8): {abertos}\n"
         f"HISTÓRICO DO ALUNO (1 = acerto): {json.dumps(ctx.caso.historico_aluno)}\n"
         f"DIÁLOGO RECENTE:\n{dialogo}\n"
         f"FALA DO ALUNO: {ctx.texto!r}"

@@ -32,14 +32,13 @@ class RulesAgent:
                 classe = Classe.SEM_RESPOSTA
                 regras.append(RegraDisparada(id="R4", descricao="nenhum número na fala → sem_resposta"))
             diagnostico = Diagnostico.INDETERMINADO
-        elif any(iguais(n, passo.resultado) for n in numeros):
+        elif alcancado := next((p for p in ctx.candidatos if any(iguais(n, p.resultado) for n in numeros)), None):
             classe = Classe.CORRETO
+            passo = alcancado
             regras.append(
                 RegraDisparada(id="R1", descricao=f"RHS {formatar(passo.resultado)} do passo {passo.id} está na fala")
             )
-        elif outro := next(
-            (p for p in ctx.caso.passos if p.id != passo.id and any(iguais(n, p.resultado) for n in numeros)), None
-        ):
+        elif outro := next((p for p in ctx.outros_passos if any(iguais(n, p.resultado) for n in numeros)), None):
             classe = Classe.PARCIAL
             diagnostico = Diagnostico.RESULTADO_INTERMEDIARIO
             regras.append(
@@ -59,7 +58,7 @@ class RulesAgent:
                 (Diagnostico.INDETERMINADO, "nenhuma regra de equívoco casou"),
             )
             regras.append(RegraDisparada(id="D", descricao=motivo))
-        acao, depois = transicao(ctx.caso, ctx.estado, classe)
+        acao, depois = transicao(ctx.caso, ctx.estado, classe, passo=passo if classe is Classe.CORRETO else None)
         regras.append(
             RegraDisparada(id="T", descricao=f"({ctx.estado.passo_id}, {ctx.estado.degrau}) --{classe}--> {acao}")
         )

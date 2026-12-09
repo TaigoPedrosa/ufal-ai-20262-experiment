@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<168/4=42>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: (silêncio)\nT1 [hint]: Pense nisto: valor por pessoa. Quanto dá?\nAluno: não sei fazer essa conta\nT2 [prompt]: Você precisa dividir 168 por 4. Quanto dá?\nAluno: me fala logo a resposta\nT3 [assertion]: Valor por pessoa: 168 / 4 = 42. Pode repetir esse valor?\nAluno: 42\nT4 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 4,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O tutor aumenta a ajuda até apresentar o resultado, mas a dica é vaga e o encerramento não explicita a solução.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo de forma clara."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "A fala pergunta pelo valor, mas não oferece uma pista efetiva para encontrar o próximo passo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 4,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Indica corretamente a divisão sem dar o resultado, mas não explica como calculá-la para um aluno que disse não saber fazer a conta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A afirmação apresenta o resultado correto e pede sua repetição, como previsto para esse tipo de fala."
+   },
+   {
+    "turno": 4,
+    "adequacao": 2,
+    "socratica": 4,
+    "correcao": 4,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O encerramento é claro, mas não retoma a resposta em reais e atribui ao aluno a resolução que o tutor forneceu."
+   }
+  ]
+ },
+ "latencia_ms": 10010
+}

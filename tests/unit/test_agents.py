@@ -4,9 +4,11 @@ from tests.conftest import FakeLlm, contexto
 from tutor_ai.enums import Acao, Agente, Classe, Diagnostico
 from tutor_ai.schemas.turn import Explicacao, Proposta
 from tutor_ai.services.agents.bayes import BayesAgent
+from tutor_ai.services.agents.context import TurnContext
 from tutor_ai.services.agents.neurosym import NeuroSymbolicAgent
 from tutor_ai.services.agents.rules import RulesAgent
 from tutor_ai.services.tutoring.orchestrator import resolver
+from tutor_ai.services.tutoring.transducer import estado_inicial, transicao
 
 pytestmark = pytest.mark.anyio
 
@@ -54,11 +56,8 @@ async def test_neurosimbolico_trecho_entre_aspas_e_validado(base):
         "hesitacao": False,
     }
     caso = base.caso("C02")
-    ctx = contexto(caso, "192").__class__(
-        caso=caso,
-        estado=contexto(caso, "").estado.model_copy(update={"passo_id": "S2", "passo_indice": 1}),
-        texto="192",
-    )
+    _, depois_de_s1 = transicao(caso, estado_inicial(caso), Classe.CORRETO, passo=caso.passo("S1"))
+    ctx = TurnContext(caso=caso, estado=depois_de_s1, texto="192")
     proposta = await NeuroSymbolicAgent(FakeLlm({"extracao_fatos": extracao})).propor(ctx)
     assert proposta.classe is Classe.CORRETO
 

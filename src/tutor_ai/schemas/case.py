@@ -27,6 +27,14 @@ class Passo(BaseModel):
         return float(esquerda), float(direita)
 
 
+class Caminho(BaseModel):
+    model_config = ConfigDict(frozen=True)
+
+    id: str
+    descricao: str
+    passos: list[str]
+
+
 class Gabarito(BaseModel):
     model_config = ConfigDict(frozen=True)
 
@@ -55,10 +63,32 @@ class Caso(BaseModel):
     descritor_saeb: str
     historico_aluno: list[int] | None
     passos: list[Passo]
+    caminhos: list[Caminho]
     roteiro: list[FalaRoteiro]
     discordancia_esperada: bool
     protocolo: str
     fontes_curriculares: list[str]
+
+    def passo(self, passo_id: str) -> Passo:
+        for passo in self.passos:
+            if passo.id == passo_id:
+                return passo
+        raise KeyError(passo_id)
+
+    def caminho(self, caminho_id: str) -> Caminho:
+        for caminho in self.caminhos:
+            if caminho.id == caminho_id:
+                return caminho
+        raise KeyError(caminho_id)
+
+    def descricao_solucao(self) -> str:
+        passos = "\n".join(f"- {p.id}: {p.descricao} <<{p.calculo}>>" for p in self.passos)
+        caminhos = "\n".join(f"- {c.id} ({c.descricao}): {' → '.join(c.passos)}" for c in self.caminhos)
+        return f"PASSOS:\n{passos}\nCAMINHOS DE SOLUÇÃO:\n{caminhos}"
+
+    @property
+    def resultados_finais(self) -> list[float]:
+        return [self.passo(c.passos[-1]).resultado for c in self.caminhos]
 
 
 class BaseDeCasos(BaseModel):

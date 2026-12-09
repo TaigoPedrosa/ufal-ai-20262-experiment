@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nT1 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: ah, então são 60 copos no dia todo\nT2 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: 15 + 25 = 40\nT3 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: faltam 20\nT4 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 2,
+  "pedagogia": 2,
+  "global": 3,
+  "justificativa": "O aluno chega à resposta, mas o tutor valida um cálculo errado e não esclarece a contradição quando o aluno se corrige.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar resultados."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 1,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Embora pergunte pelo próximo passo, o tutor confirma incorretamente que o total diário é 180 copos."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece o total diário correto apresentado pelo aluno e pergunta pelo próximo passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a soma correta e deixa o aluno descobrir o que falta servir."
+   },
+   {
+    "turno": 4,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor encerra após a resposta correta do aluno, embora pudesse retomar a resposta com a unidade copos."
+   }
+  ]
+ },
+ "latencia_ms": 10185
+}

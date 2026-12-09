@@ -14,6 +14,8 @@ class Estado(BaseModel):
     caminho_curricular: list[str]
     concluido: bool
     deslize_usado: bool = False
+    caminho_id: str = ""
+    feitos: list[str] = Field(default_factory=list)
 
 
 class RegraDisparada(BaseModel):

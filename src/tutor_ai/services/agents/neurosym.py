@@ -88,8 +88,9 @@ def _extracao_para_fatos(ctx: TurnContext, dados: dict[str, Any]) -> tuple[set[F
     return fatos, auditoria
 
 
-def _regras(caso: Caso, passo: Passo) -> list[Regra]:
-    outros = [p for p in caso.passos if p.id != passo.id]
+def _regras(caso: Caso, passo: Passo, abertos: list[Passo], outros: list[Passo]) -> list[Regra]:
+    def aberto(v: float) -> Passo | None:
+        return next((p for p in abertos if iguais(v, p.resultado)), None)
 
     def n0(f: frozenset[FatoMotor]) -> Iterable[Disparo]:
         mencionados = valores(f, "menciona")
@@ -101,19 +102,20 @@ def _regras(caso: Caso, passo: Passo) -> list[Regra]:
 
     def n1(f: frozenset[FatoMotor]) -> Iterable[Disparo]:
         for v in valores(f, "afirma_final"):
-            if iguais(v, passo.resultado):
-                yield ("classe", Classe.CORRETO.value), f"afirma {formatar(v)} = RHS de {passo.id} (P3.1)"
+            if alcancado := aberto(v):
+                yield ("classe", Classe.CORRETO.value), f"afirma {formatar(v)} = RHS de {alcancado.id} (P3.1, P2.8)"
+                yield ("alcanca", alcancado.id), f"passo {alcancado.id} feito"
 
     def n2(f: frozenset[FatoMotor]) -> Iterable[Disparo]:
         for v in valores(f, "afirma_final"):
             for outro in outros:
-                if iguais(v, outro.resultado) and not iguais(v, passo.resultado):
+                if iguais(v, outro.resultado) and not aberto(v):
                     yield ("classe", Classe.PARCIAL.value), f"afirma {formatar(v)} = RHS de {outro.id} (P3.3)"
                     yield ("diagnostico", Diagnostico.RESULTADO_INTERMEDIARIO.value), "P5.3"
 
     def n3(f: frozenset[FatoMotor]) -> Iterable[Disparo]:
         for v in valores(f, "afirma_final"):
-            if not iguais(v, passo.resultado) and not any(iguais(v, o.resultado) for o in outros):
+            if not aberto(v) and not any(iguais(v, o.resultado) for o in outros):
                 yield (
                     ("classe", Classe.INCORRETO.value),
                     f"afirma {formatar(v)} ≠ RHS {formatar(passo.resultado)} (P3.2)",
@@ -164,7 +166,7 @@ class NeuroSymbolicAgent:
             return Proposta.indisponivel(self.agente, str(erro))
         inicio = time.perf_counter()
         fatos, auditoria = _extracao_para_fatos(ctx, resposta.dados)
-        resultado = encadear(fatos, _regras(ctx.caso, ctx.passo))
+        resultado = encadear(fatos, _regras(ctx.caso, ctx.passo, ctx.candidatos, ctx.outros_passos))
         classes = {Classe(str(f[1])) for f in resultado.todos("classe")}
         classe = next(c for c in _PRIORIDADE if c in classes) if classes else Classe.SEM_RESPOSTA
         diagnosticos = [Diagnostico(str(f[1])) for f in resultado.todos("diagnostico")]
@@ -174,7 +176,9 @@ class NeuroSymbolicAgent:
             diagnostico = diagnosticos[0]
         else:
             diagnostico = Diagnostico.INDETERMINADO
-        acao, depois = transicao(ctx.caso, ctx.estado, classe)
+        alcancado = resultado.primeiro("alcanca") if classe is Classe.CORRETO else None
+        passo = ctx.caso.passo(str(alcancado[1])) if alcancado else None
+        acao, depois = transicao(ctx.caso, ctx.estado, classe, passo=passo)
         regras = [RegraDisparada(id=rid, descricao=motivo) for rid, motivo in resultado.disparos]
         regras.append(
             RegraDisparada(id="T", descricao=f"({ctx.estado.passo_id}, {ctx.estado.degrau}) --{classe}--> {acao}")

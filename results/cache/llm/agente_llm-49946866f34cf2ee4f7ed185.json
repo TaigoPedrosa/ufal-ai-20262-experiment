@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nPASSOS:\n- S1: Total de alunos <<3*32=96>>\n- S2: Total de cadernos <<96*2=192>>\n- T1: Cadernos por turma <<32*2=64>>\n- T2: Total de cadernos <<64*3=192>>\nCAMINHOS DE SOLUÇÃO:\n- A (alunos e depois cadernos): S1 → S2\n- B (cadernos por turma e depois turmas): T1 → T2\nESTADO: caminho A, passo S2, degrau pump; passos feitos: S1; próximos passos aceitos (P2.8): S2 (resultado 192), T1 (resultado 64)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 1, 0]\nDIÁLOGO RECENTE:\ntutor: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\naluno: são 96 alunos\ntutor: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: 'acho que 190'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "hint",
+  "diagnostico": "indeterminado",
+  "confianca": 0.97,
+  "fala": "Se são 96 alunos e cada um recebe 2 cadernos, como você pode descobrir o total de cadernos?",
+  "justificativa": "“Acho que 190” afirma um valor diferente do resultado do passo aberto, que é 192. Como o erro ocorreu no degrau pump, avanço para hint. O valor não permite identificar com segurança um equívoco específico.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.2",
+    "trecho": "Hint: pergunta que leva ao passo; a única forma de respondê-la é executar o passo."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   },
+   {
+    "secao": "P5.6",
+    "trecho": "chute: valor sem relação com os operandos, com aluno de bom histórico."
+   }
+  ]
+ },
+ "latencia_ms": 8067
+}

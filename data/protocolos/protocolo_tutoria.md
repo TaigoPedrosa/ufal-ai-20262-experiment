@@ -20,12 +20,16 @@ P2.6 Um acerto em qualquer degrau leva ao pump do passo seguinte (ação proximo
      passo conclui (ação concluir). A ação pump fica para o início e para o deslize (P2.7).
 P2.7 Deslize: no pump, um erro de aluno com domínio estimado ≥ 0,85 (média suavizada do histórico,
      (acertos+1)/(registros+2)) recebe novo pump pedindo conferência, uma vez por passo.
+P2.8 Caminhos alternativos: um problema pode ter mais de um caminho de solução. É correto afirmar o resultado
+     do próximo passo de qualquer caminho cujos passos anteriores já foram feitos; o tutor passa a seguir o
+     caminho escolhido pelo aluno. O resultado de um passo que ainda não está aberto é parcial (P3.3).
 
 ## P3 Classificação da fala do aluno
 
-P3.1 Correto: a fala afirma o resultado do passo atual, mesmo com hesitação ("acho que"), sem negá-lo.
-P3.2 Incorreto: a fala afirma um valor diferente do resultado do passo atual.
-P3.3 Parcial: a fala afirma o resultado de outro passo (intermediário) e não o do passo atual.
+P3.1 Correto: a fala afirma o resultado de um passo aberto (P2.8), mesmo com hesitação ("acho que"), sem
+     negá-lo.
+P3.2 Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto.
+P3.3 Parcial: a fala afirma o resultado de um passo que não está aberto, e não o de um passo aberto.
 P3.4 Sem resposta: a fala não afirma nenhum valor ("não sei", fala vazia, só hesitação, pergunta sobre um
      dado). Trata-se como erro para a escada (P2.5).
 P3.5 Pede resposta: o aluno pede que o tutor diga a resposta. Trata-se como erro para a escada (P2.5),

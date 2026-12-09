@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nESTADO: caminho A, passo S1, degrau hint; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 60), S2 (resultado 40)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\naluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\ntutor: Pense nisto: ração total do dia. Quanto dá?\nFALA DO ALUNO: 'ah, então são 60 copos no dia todo'",
+ "saida": {
+  "classe": "correto",
+  "acao": "proximo_passo",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Muito bem. Qual deve ser o próximo passo?",
+  "justificativa": "A resposta 60 corresponde ao resultado do passo aberto S1. Um acerto leva ao pump do passo seguinte, S2.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado de um passo aberto (P2.8), mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte (ação proximo_passo); acerto no último passo conclui (ação concluir)."
+   },
+   {
+    "secao": "P2.1",
+    "trecho": "Pump: pergunta genérica sobre o próximo passo (\"Qual deve ser o próximo passo?\")."
+   }
+  ]
+ },
+ "latencia_ms": 5213
+}

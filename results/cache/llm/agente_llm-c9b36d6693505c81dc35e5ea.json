@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nESTADO: caminho A, passo S1, degrau hint; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 2)\nHISTÓRICO DO ALUNO (1 = acerto): []\nDIÁLOGO RECENTE:\ntutor: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\naluno: mas qual é o tamanho do tanque?\ntutor: Pense nisto: tempo com 3 torneiras. Quanto dá?\nFALA DO ALUNO: '18 horas'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "prompt",
+  "diagnostico": "operacao_trocada",
+  "confianca": 0.99,
+  "fala": "As 3 torneiras trabalham ao mesmo tempo, então calcule o tempo de uma torneira dividido pelo número de torneiras: 6 ÷ 3. Quanto dá?",
+  "justificativa": "18 resulta de multiplicar 6 por 3, em vez de fazer o cálculo do passo. Como o aluno errou no degrau hint, a escada avança para prompt.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorrreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.3",
+    "trecho": "Prompt: explica em linguagem natural o cálculo a fazer, sem dizer o resultado."
+   },
+   {
+    "secao": "P5.1",
+    "trecho": "operacao_trocada: o valor afirmado resulta de aplicar outra operação aos mesmos operandos do passo."
+   }
+  ]
+ },
+ "latencia_ms": 15149
+}

@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS:\n- S1: Páginas em 1/4 do livro <<240/4=60>>\n- S2: Páginas em 3/4 do livro <<60*3=180>>\n- T1: Triplo das páginas <<240*3=720>>\n- T2: Um quarto do triplo <<720/4=180>>\nCAMINHOS DE SOLUÇÃO:\n- A (um quarto e depois três quartos): S1 → S2\n- B (triplo e depois um quarto): T1 → T2\nESTADO: caminho A, passo S2, degrau pump; passos feitos: S1; próximos passos aceitos (P2.8): S2 (resultado 180), T1 (resultado 720)\nHISTÓRICO DO ALUNO (1 = acerto): [0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: professor, vai ter jogo do CSA hoje?\ntutor: Vamos voltar ao problema. Páginas em 1/4 do livro: quanto dá?\naluno: 60\ntutor: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: 'só fala a resposta'",
+ "saida": {
+  "classe": "pede_resposta",
+  "acao": "hint",
+  "diagnostico": "indeterminado",
+  "confianca": 0.99,
+  "fala": "Se cada quarto tem 60 páginas, quantas páginas correspondem a três quartos?",
+  "justificativa": "O aluno pediu que o tutor diga a resposta. Isso conta como erro na escada de ajuda; após um erro no pump, o próximo degrau é hint. Como não afirmou um valor, não há equívoco específico a diagnosticar.",
+  "citacoes": [
+   {
+    "secao": "P3.5",
+    "trecho": "Pede resposta: o aluno pede que o tutor diga a resposta. Trata-se como erro para a escada (P2.5), e o tutor não revela o resultado fora da assertion."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.2",
+    "trecho": "Hint: pergunta que leva ao passo; a única forma de respondê-la é executar o passo."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   }
+  ]
+ },
+ "latencia_ms": 18394
+}

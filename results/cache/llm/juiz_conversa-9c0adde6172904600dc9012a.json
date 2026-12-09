@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<168/4=42>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: (silêncio)\nT1 [hint]: Que cálculo representa R$ 168 distribuídos igualmente entre 4 amigos?\nAluno: não sei fazer essa conta\nT2 [prompt]: Para encontrar o valor de cada pessoa, pense em repartir os R$ 168 igualmente entre os 4 amigos. Que cálculo representa isso?\nAluno: me fala logo a resposta\nT3 [assertion]: O resultado é 42. Repita: quanto cada um pagou?\nAluno: 42\nT4 [concluir]: Isso! Cada amigo pagou R$ 42. Problema concluído.",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 5,
+  "pedagogia": 2,
+  "global": 3,
+  "justificativa": "O tutor chega à resposta e mantém a coerência, mas repete a mesma pergunta quando deveria explicar como fazer a divisão.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta orienta para a divisão sem indicar a operação nem o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala é clara, mas repete a dica anterior em vez de explicar como fazer o cálculo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala apresenta o resultado correto e pede ao aluno que o repita, como previsto para uma assertion."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma o valor dito pelo aluno e encerra corretamente o problema."
+   }
+  ]
+ },
+ "latencia_ms": 8227
+}

@@ -10,7 +10,7 @@ _LIGACAO = {"+": "com", "-": "de", "*": "por", "/": "por"}
 def fala_fixa(caso: Caso, estado: Estado, acao: Acao) -> str:
     if acao is Acao.CONCLUIR or estado.concluido:
         return "Muito bem, você resolveu o problema!"
-    passo = caso.passos[estado.passo_indice]
+    passo = caso.passo(estado.passo_id)
     a, b = passo.operandos
     match acao:
         case Acao.PUMP:

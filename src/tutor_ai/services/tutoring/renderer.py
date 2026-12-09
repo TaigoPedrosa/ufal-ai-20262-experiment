@@ -36,7 +36,7 @@ class Renderer:
     ) -> tuple[FalaTutor, list[tuple[str, str]]]:
         eventos: list[tuple[str, str]] = []
         violacoes: list[str] = []
-        passo = caso.passos[min(depois.passo_indice, len(caso.passos) - 1)]
+        passo = caso.passo(depois.passo_id)
         for tentativa in range(1, TENTATIVAS + 1):
             entrada = (
                 f"PROBLEMA: {caso.enunciado}\nTIPO DA FALA: {acao}\n"

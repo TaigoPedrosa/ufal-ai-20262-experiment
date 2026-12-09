@@ -5,6 +5,7 @@ from typing import Final
 from tutor_ai.enums import Classe
 from tutor_ai.schemas.case import Caso, Passo
 from tutor_ai.schemas.turn import Estado
+from tutor_ai.services.tutoring.transducer import alvo, candidatos
 from tutor_ai.utils.numbers import normalizar
 
 PEDE_RESPOSTA: Final = re.compile(r"\b(resposta|fala logo|me (diz|fala|da|de)|diga|conta pra mim|qual e o resultado)\b")
@@ -27,7 +28,16 @@ class TurnContext:
 
     @property
     def passo(self) -> Passo:
-        return self.caso.passos[self.estado.passo_indice]
+        return alvo(self.caso, self.estado)
+
+    @property
+    def candidatos(self) -> list[Passo]:
+        return candidatos(self.caso, self.estado)
+
+    @property
+    def outros_passos(self) -> list[Passo]:
+        abertos = {p.id for p in self.candidatos}
+        return [p for p in self.caso.passos if p.id not in abertos]
 
 
 def pede_resposta(texto: str) -> bool:

@@ -6,13 +6,14 @@ from dataclasses import dataclass
 from typing import Final, Protocol
 
 from tutor_ai.enums import Acao, Agente, Classe, Degrau, Diagnostico, Etapa, Modo
+from tutor_ai.schemas.case import Passo
 from tutor_ai.schemas.turn import Conflito, Decisao, Estado, Evento, FalaTutor, Guardrail, Proposta, TurnResult
 from tutor_ai.services.agents.context import TurnContext
 from tutor_ai.services.tutoring.curriculum import Curriculo
 from tutor_ai.services.tutoring.guardrails import verificar
 from tutor_ai.services.tutoring.renderer import Renderer
 from tutor_ai.services.tutoring.templates import fala_fixa
-from tutor_ai.services.tutoring.transducer import dominio_do_historico, transicao
+from tutor_ai.services.tutoring.transducer import dominio_do_historico, passo_alcancado, transicao
 
 PRIORIDADE: Final = [Agente.NEUROSIMBOLICO, Agente.REGRAS, Agente.BAYES, Agente.LLM]
 PESO_FIXO: Final = {Agente.REGRAS: 0.8, Agente.LLM: 0.7}
@@ -39,10 +40,14 @@ class Resolucao:
     detalhe_voto: str
 
 
+def _alcancado(ctx: TurnContext, classe: Classe | None) -> Passo | None:
+    return passo_alcancado(ctx.caso, ctx.estado, ctx.texto) if classe is Classe.CORRETO else None
+
+
 def _acao_legal(ctx: TurnContext, proposta: Proposta) -> bool:
     if proposta.classe is None or proposta.acao is None:
         return False
-    esperada, _ = transicao(ctx.caso, ctx.estado, proposta.classe)
+    esperada, _ = transicao(ctx.caso, ctx.estado, proposta.classe, passo=_alcancado(ctx, proposta.classe))
     deslize = proposta.acao is Acao.PUMP and proposta.classe is Classe.INCORRETO and ctx.estado.degrau is Degrau.PUMP
     return proposta.acao is esperada or deslize
 
@@ -92,7 +97,7 @@ def resolver(ctx: TurnContext, propostas: list[Proposta]) -> Resolucao:
         )
 
     dominio = dominio_do_historico(ctx.caso.historico_aluno) if Agente.BAYES in ativas else None
-    acao, _ = transicao(ctx.caso, ctx.estado, classe, dominio=dominio)
+    acao, _ = transicao(ctx.caso, ctx.estado, classe, dominio=dominio, passo=_alcancado(ctx, classe))
     acoes = {a: p.acao for a, p in ativas.items() if a not in vetadas and p.acao is not None}
     if len(set(acoes.values()) | {acao}) > 1:
         conflitos.append(
@@ -187,7 +192,9 @@ class Orchestrator:
         await emit(Etapa.VOTACAO, f"Decisão: {decisao.classe} → {decisao.acao}", resolucao.detalhe_voto)
 
         dominio = dominio_do_historico(ctx.caso.historico_aluno) if decisao.acao is Acao.PUMP else None
-        _, depois = transicao(ctx.caso, ctx.estado, decisao.classe, dominio=dominio)
+        _, depois = transicao(
+            ctx.caso, ctx.estado, decisao.classe, dominio=dominio, passo=_alcancado(ctx, decisao.classe)
+        )
         await emit(
             Etapa.TRANSDUCAO,
             f"({ctx.estado.passo_id}, {ctx.estado.degrau}) → "

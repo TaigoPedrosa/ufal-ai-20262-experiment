@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nPASSOS:\n- A1: Custo total dos casacos <<200+250=450>>\n- A2: Lucro de 20% sobre o custo <<450*0.2=90>>\n- B1: Lucro do casaco de R$ 200 <<200*0.2=40>>\n- B2: Lucro do casaco de R$ 250 <<250*0.2=50>>\n- B3: Lucro total <<40+50=90>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os custos e tirar 20%): A1 → A2\n- B (lucro de cada casaco e somar): B1 → B2 → B3\n- C (lucro de cada casaco, na outra ordem, e somar): B2 → B1 → B3\nESTADO: caminho A, passo A1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): A1 (resultado 450), B1 (resultado 40), B2 (resultado 50)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nFALA DO ALUNO: 'Primeiro somo os preços: 450'",
+ "saida": {
+  "classe": "correto",
+  "acao": "proximo_passo",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Correto: o custo total é R$ 450. Qual deve ser o próximo passo?",
+  "justificativa": "450 é o resultado de A1, que está aberto. Após um acerto, avanço ao pump do próximo passo, A2.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado de um passo aberto (P2.8), mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte (ação proximo_passo); acerto no último passo conclui (ação concluir)."
+   },
+   {
+    "secao": "P2.1",
+    "trecho": "Pump: pergunta genérica sobre o próximo passo (\"Qual deve ser o próximo passo?\")."
+   }
+  ]
+ },
+ "latencia_ms": 4107
+}
