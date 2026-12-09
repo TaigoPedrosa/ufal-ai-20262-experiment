@@ -86,6 +86,8 @@ def resolver(ctx: TurnContext, propostas: list[Proposta]) -> Resolucao:
                 vencedor=(vencedor.value if vencedor else "voto"),
                 resolucao=f"voto ponderado ({detalhe})"
                 + ("; empate decidido por prioridade" if len(empatadas) > 1 else ""),
+                decidido=classe.value,
+                pesos={a.value: round(_peso(p), 4) for a, p in ativas.items()},
             )
         )
 
@@ -98,6 +100,7 @@ def resolver(ctx: TurnContext, propostas: list[Proposta]) -> Resolucao:
                 campo="acao",
                 valores={a.value: str(v) for a, v in acoes.items()},
                 vencedor="transdutor",
+                decidido=acao.value,
                 resolucao=f"transdutor aplica a classe resolvida ({classe}) ao estado ({ctx.estado.passo_id}, "
                 f"{ctx.estado.degrau})" + (" com deslize do agente bayesiano (P2.7)" if acao is Acao.PUMP else ""),
             )
@@ -112,6 +115,7 @@ def resolver(ctx: TurnContext, propostas: list[Proposta]) -> Resolucao:
                 valores={a.value: str(v) for a, v in diagnosticos.items()},
                 vencedor=origem,
                 resolucao="neuro-simbólico com fatos validados > bayes com posterior ≥ 0,5 > llm > regras",
+                decidido=diagnostico.value,
             )
         )
     return Resolucao(Decisao(classe=classe, acao=acao, diagnostico=diagnostico), conflitos, vetadas, detalhe)

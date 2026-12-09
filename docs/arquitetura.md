@@ -64,6 +64,8 @@ Remove-se cada agente do orquestrador e mede-se a variação nas métricas; roda
 - `POST /api/sessions/{session_id}/turns/stream` body `{texto}` → `text/event-stream` (SSE). Cada evento
   é uma linha `event: <nome>` + `data: <json>`: `evento` (um `Evento`, emitido no momento em que a etapa
   acontece) e, por último, `resultado` (o `TurnResult` completo). Em erro: `erro` com `{"mensagem"}`.
+- `GET /api/ontologia` → `data/ontologia.json` (habilidades BNCC com descritor SAEB e arestas de
+  pré-requisito por equívoco)
 - `GET /api/results` → último resultado do experimento (`results/latest.json`) ou 404
 
 `Estado`: `{passo_id, passo_indice, total_passos, degrau: "pump"|"hint"|"prompt"|"assertion", habilidade: str, caminho_curricular: string[], concluido: bool}`
@@ -96,7 +98,7 @@ Remove-se cada agente do orquestrador e mede-se a variação nas métricas; roda
     }
   ],
   "conflitos": [
-    {"campo": "classe", "valores": {"regras": "correto", "llm": "incorreto"}, "vencedor": "neurosimbolico", "resolucao": "voto ponderado; ..."}
+    {"campo": "classe", "valores": {"regras": "correto", "llm": "incorreto"}, "vencedor": "neurosimbolico", "resolucao": "voto ponderado; ...", "decidido": "incorreto", "pesos": {"regras": 0.8, "llm": 0.7}}
   ],
   "decisao": {"classe": "incorreto", "acao": "hint", "diagnostico": "soma_de_tudo"},
   "tutor": {"texto": "Quanto custaram os dois casacos juntos?", "origem": "llm", "guardrail": {"aprovado": true, "tentativas": 1, "violacoes": []}},

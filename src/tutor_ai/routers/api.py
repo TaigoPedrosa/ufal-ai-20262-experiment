@@ -82,6 +82,12 @@ async def turn_stream(session_id: str, pedido: TurnRequest, tutoria: FromDishka[
     return StreamingResponse(corpo(), media_type="text/event-stream", headers={"Cache-Control": "no-cache"})
 
 
+@router.get("/ontologia")
+async def ontologia(settings: FromDishka[Settings]) -> dict[str, object]:
+    dados: dict[str, object] = json.loads((settings.tutor_dados / "ontologia.json").read_text())
+    return dados
+
+
 @router.get("/results")
 async def results(settings: FromDishka[Settings]) -> dict[str, object]:
     arquivo = settings.tutor_resultados / "latest.json"

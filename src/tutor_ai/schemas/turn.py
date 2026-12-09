@@ -76,6 +76,8 @@ class Conflito(BaseModel):
     valores: dict[str, str]
     vencedor: str
     resolucao: str
+    decidido: str = ""
+    pesos: dict[str, float] = Field(default_factory=dict)
 
 
 class Decisao(BaseModel):
