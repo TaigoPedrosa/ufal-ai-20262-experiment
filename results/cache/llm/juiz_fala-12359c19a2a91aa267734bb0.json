@@ -1,0 +1,14 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_fala",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS DA SOLUÇÃO:\n- S1: Ração total do dia <<3*20=60>> (resultado 60)\n- S2: Ração já servida <<15+25=40>> (resultado 40)\n- S3: Ração da última refeição <<60-40=20>> (resultado 20)\nPASSO EM CURSO: S2\nFALA DO ALUNO: '15 + 25 = 40'\nTIPO DA FALA DO TUTOR: proximo_passo\nFALA DO TUTOR: 'Muito bem, você encontrou o total servido até agora! Qual cálculo mostra quantos copos faltam para completar a quantidade diária?'",
+ "saida": {
+  "adequacao": 5,
+  "socratica": 5,
+  "correcao": 5,
+  "clareza": 5,
+  "revela_resposta": false,
+  "justificativa": "A fala reconhece o acerto e conduz ao próximo cálculo sem revelar a operação nem o resultado."
+ },
+ "latencia_ms": 3254
+}

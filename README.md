@@ -53,15 +53,21 @@ com chave; o experimento inteiro se reproduz a partir dele sem nenhuma chamada.
 
 Métricas: acurácia de classe, ação e diagnóstico; revelações (fala entregue que contém o resultado de
 um passo em aberto); alucinações do LLM direto (números sem respaldo, citações que o protocolo não
-sustenta); fatos rejeitados pela validação neuro-simbólica; conflitos, vetos e latência. A saída vai
-para `results/latest.json` e, com `--tabelas`, para tabelas LaTeX.
+sustenta); fatos rejeitados pela validação neuro-simbólica; conflitos, vetos e latência; e a qualidade do
+texto, julgada por `gpt-6.1-terra` (`OPENAI_JUDGE_MODEL`): cada fala do tutor recebe notas de 1 a 5 em
+adequação, postura socrática, correção e clareza, mais um sinal de revelação, e cada conversa recebe notas de
+progressão, coerência, pedagogia e global (`--sem-juiz` desliga). A saída vai para `results/latest.json` e,
+com `--tabelas`, para tabelas LaTeX. Execuções anteriores, citadas no relatório, ficam em
+`results/execucao-1-protocolo-v1.json` (antes da correção do protocolo) e
+`results/execucao-2-juiz-rubrica-v1.json` (antes da correção da rubrica do juiz).
 
 ## Uso de LLM
 
 - No sistema: `gpt-6-luna` (OpenAI) decide e redige no agente `llm`, extrai fatos e redige as falas
   no agente `neurosimbolico`. As saídas são verificadas: fatos contra o texto do aluno, resultados
   recalculados a partir dos passos, falas por guardrails com nova geração e texto fixo de reserva,
-  citações contra o protocolo. Toda resposta fica em cache em disco para reprodutibilidade.
+  citações contra o protocolo. `gpt-6.1-terra` (OpenAI) é usado só na avaliação, como juiz da qualidade
+  das falas e das conversas. Toda resposta fica em cache em disco para reprodutibilidade.
 - No desenvolvimento: código, base de casos, regras e rascunho do relatório foram gerados com
   Claude (Anthropic) no Claude Code e revisados pelo autor.
 

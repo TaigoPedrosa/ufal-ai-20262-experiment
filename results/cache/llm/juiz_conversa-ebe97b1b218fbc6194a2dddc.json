@@ -1,0 +1,13 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nPASSOS DA SOLUÇÃO:\n- S1: Total de alunos <<3*32=96>> (resultado 96)\n- S2: Total de cadernos <<96*2=192>> (resultado 192)\nCONVERSA:\ntutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\naluno: são 96 alunos\ntutor: Muito bem, são 96 alunos! Qual deve ser o próximo passo para descobrir quantos cadernos são necessários?\naluno: acho que 190\ntutor: Se são 96 alunos e cada um recebe 2 cadernos, como você pode contar os cadernos de todos?\naluno: 192\ntutor: Parabéns, você resolveu o problema: a escola precisa comprar 192 cadernos!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor conduz os dois passos com perguntas adequadas, retoma os dados após o erro e confirma a resposta sem antecipá-la."
+ },
+ "latencia_ms": 2211
+}

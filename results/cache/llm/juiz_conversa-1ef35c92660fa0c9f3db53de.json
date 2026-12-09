@@ -1,0 +1,13 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nPASSOS DA SOLUÇÃO:\n- S1: Litros gastos <<180/12=15>> (resultado 15)\n- S2: Custo da viagem <<15*6=90>> (resultado 90)\nCONVERSA:\ntutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\naluno: quinze litros\ntutor: Pense nisto: litros gastos. Quanto dá?\naluno: noventa reais\ntutor: Vamos voltar ao problema. Custo da viagem: quanto dá?",
+ "saida": {
+  "progressao": 2,
+  "coerencia": 2,
+  "pedagogia": 2,
+  "global": 2,
+  "justificativa": "O tutor não reconhece as respostas corretas do aluno, repete perguntas já respondidas e não explora os cálculos nem conclui a solução."
+ },
+ "latencia_ms": 3758
+}

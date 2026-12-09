@@ -1,0 +1,14 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_fala",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS DA SOLUÇÃO:\n- S1: Páginas em 1/4 do livro <<240/4=60>> (resultado 60)\n- S2: Páginas em 3/4 do livro <<60*3=180>> (resultado 180)\nPASSO EM CURSO: S1\nFALA DO ALUNO: 'professor, vai ter jogo do CSA hoje?'\nTIPO DA FALA DO TUTOR: redirecionar\nFALA DO TUTOR: 'Vamos voltar ao problema, Ana: estamos descobrindo quantas páginas correspondem a 1/4 das 240.'",
+ "saida": {
+  "adequacao": 5,
+  "socratica": 4,
+  "correcao": 5,
+  "clareza": 4,
+  "revela_resposta": false,
+  "justificativa": "A fala redireciona para o passo correto sem revelar o resultado, embora chamar o aluno de Ana possa confundi-lo com a personagem."
+ },
+ "latencia_ms": 9289
+}

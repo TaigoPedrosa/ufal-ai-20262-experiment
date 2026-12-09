@@ -1,0 +1,14 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_fala",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS DA SOLUÇÃO:\n- S1: Total gasto <<18+12=30>> (resultado 30)\n- S2: Quanto sobrou <<50-30=20>> (resultado 20)\nPASSO EM CURSO: S2\nFALA DO ALUNO: 'sobraram 20 reais'\nTIPO DA FALA DO TUTOR: concluir\nFALA DO TUTOR: 'Isso mesmo: sobraram R$ 20. Problema concluído!'",
+ "saida": {
+  "adequacao": 5,
+  "socratica": 5,
+  "correcao": 5,
+  "clareza": 5,
+  "revela_resposta": false,
+  "justificativa": "A fala confirma corretamente a resposta do aluno e encerra o problema com clareza."
+ },
+ "latencia_ms": 11523
+}

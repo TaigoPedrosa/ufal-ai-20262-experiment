@@ -20,6 +20,17 @@ def _pct(v: float) -> str:
     return f"{100 * v:.1f}".replace(".", "{,}") + "\\%"
 
 
+def _nota(v: float | None) -> str:
+    return "--" if v is None else f"{v:.2f}".replace(".", "{,}")
+
+
+def _media_criterios(conversas: list[dict[str, Any]]) -> dict[str, float]:
+    notas = [c["juiz"]["notas"] for c in conversas if c.get("juiz")]
+    if not notas:
+        return {}
+    return {k: sum(n[k] for n in notas) / len(notas) for k in notas[0]}
+
+
 def _ms(v: float) -> str:
     return "$<$1" if v < 1 else f"{v:.0f}"
 
@@ -50,24 +61,42 @@ def escrever(destino: Path, res: dict[str, Any], base: BaseDeCasos) -> None:
 
     def linha(r: dict[str, Any], nome: str) -> str:
         if not r["disponivel"]:
-            return f"{nome} & \\multicolumn{{7}}{{c}}{{indisponível}} \\\\"
+            return f"{nome} & \\multicolumn{{8}}{{c}}{{indisponível}} \\\\"
         return (
-            f"{nome} & {_pct(r['acuracia_classe'])} & {_pct(r['acuracia_acao'])} & {_pct(r['acuracia_diagnostico'])} & "
+            f"{nome} & {_pct(r['acuracia_classe'])} & {_pct(r['acuracia_acao'])} & "
             f"{_pct(r['acuracia_diagnostico_em_erros'])} & {r['revelacoes']} & "
             f"{r['alucinacoes']}/{r['fatos_rejeitados']} & "
+            f"{_nota(r.get('qualidade_fala'))} & {_nota(r.get('qualidade_conversa'))} & "
             f"{_ms(r['latencia_media_ms'])} \\\\"
         )
 
-    cab = "Configuração & Classe & Ação & Diag. & Diag. (erros) & Revel. & Aluc./Rej. & ms"
+    cab = "Configuração & Classe & Ação & Diag. (erros) & Revel. & Aluc./Rej. & Fala & Conversa & ms"
     linhas = [linha(r, NOMES[r["agente"]]) for r in res["por_agente"]]
     linhas.append("\\midrule " + linha(res["completo"], NOMES["completo"]))
-    (destino / "por_agente.tex").write_text(
-        _tabela(
-            "lrrrrrrr",
-            cab,
-            linhas,
+    (destino / "por_agente.tex").write_text(_tabela("lrrrrrrrr", cab, linhas))
+
+    configs = [*res["por_agente"], res["completo"]]
+    if any(r.get("qualidade_fala") is not None for r in configs):
+        linhas = []
+        for r in configs:
+            criterios = r.get("qualidade_criterios") or {}
+            conversa = _media_criterios(r.get("conversas") or [])
+            linhas.append(
+                f"{NOMES[r['configuracao']]} & "
+                + " & ".join(_nota(criterios.get(c)) for c in ("adequacao", "socratica", "correcao", "clareza"))
+                + f" & {r.get('revelacoes_juiz', 0)} & "
+                + " & ".join(_nota(conversa.get(c)) for c in ("progressao", "coerencia", "pedagogia", "global"))
+                + " \\\\"
+            )
+        (destino / "juiz.tex").write_text(
+            _tabela(
+                "lrrrrrrrrr",
+                "& \\multicolumn{5}{c}{Fala do tutor} & \\multicolumn{4}{c}{Conversa} \\\\\n"
+                "\\cmidrule(lr){2-6}\\cmidrule(lr){7-10}\n"
+                "Configuração & Adeq. & Socr. & Corr. & Clar. & Revela & Progr. & Coer. & Pedag. & Global",
+                linhas,
+            )
         )
-    )
 
     def delta(v: float) -> str:
         return f"{100 * v:+.1f}".replace(".", "{,}") if v else "0"
@@ -95,6 +124,8 @@ def escrever(destino: Path, res: dict[str, Any], base: BaseDeCasos) -> None:
     linhas = []
     for caso_id, turnos in por_caso.items():
         com = [t for t in turnos if t["conflitos"]]
+        if not com:
+            continue
         campos = {
             c: sum(1 for t in turnos for k in t["conflitos"] if k["campo"] == c)
             for c in ("classe", "acao", "diagnostico")

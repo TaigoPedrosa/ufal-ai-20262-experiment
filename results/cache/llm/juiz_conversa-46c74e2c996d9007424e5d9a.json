@@ -1,0 +1,13 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSOS DA SOLUÇÃO:\n- S1: Valor do aumento <<200*0.1=20>> (resultado 20)\n- S2: Preço após o aumento <<200+20=220>> (resultado 220)\n- S3: Valor do desconto <<220*0.1=22>> (resultado 22)\n- S4: Preço final <<220-22=198>> (resultado 198)\nCONVERSA:\ntutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\naluno: volta pra 200, né? sobe 10 e desce 10\ntutor: Quanto vale 10% de R$ 200?\naluno: 220\ntutor: Encontre 10% do preço inicial de R$ 200 para obter o valor do aumento. Quanto dá?\naluno: 20\ntutor: Qual deve ser o próximo passo?\naluno: 220\ntutor: Isso mesmo! Qual deve ser o próximo passo?\naluno: 22\ntutor: Isso mesmo! Qual deve ser o próximo passo?\naluno: 198\ntutor: Isso mesmo! O preço final é R$ 198.",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "O tutor conduz os cálculos sem entregar a resposta, mas repete a pergunta após o erro e usa pedidos vagos, sem esclarecer por que o desconto incide sobre R$ 220."
+ },
+ "latencia_ms": 7209
+}

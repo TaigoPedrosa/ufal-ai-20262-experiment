@@ -24,8 +24,8 @@ class LlmResposta:
 
 
 class LlmClient:
-    def __init__(self, settings: Settings) -> None:
-        self._modelo = settings.openai_model
+    def __init__(self, settings: Settings, modelo: str | None = None) -> None:
+        self._modelo = modelo or settings.openai_model
         self._raciocinio = settings.tutor_raciocinio
         do_experimento = settings.tutor_resultados / "cache" / "llm"
         self._cache = settings.tutor_cache_llm or do_experimento

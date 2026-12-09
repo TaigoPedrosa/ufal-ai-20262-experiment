@@ -1,0 +1,13 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS DA SOLUÇÃO:\n- S1: Total gasto <<18+12=30>> (resultado 30)\n- S2: Quanto sobrou <<50-30=20>> (resultado 20)\nCONVERSA:\ntutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\naluno: 80\ntutor: Quais valores do lanche e do ônibus você precisa considerar para descobrir o total gasto?\naluno: gastou 30\ntutor: Isso, muito bem! Qual é o próximo passo para descobrir quanto sobrou?\naluno: sobraram 20 reais\ntutor: Parabéns, você resolveu o problema e encontrou que sobraram R$ 20!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor redireciona o erro inicial e conduz o aluno pelas duas etapas, sem antecipar a resposta."
+ },
+ "latencia_ms": 4699
+}

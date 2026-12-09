@@ -1,0 +1,14 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_fala",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS DA SOLUÇÃO:\n- S1: Páginas em 1/4 do livro <<240/4=60>> (resultado 60)\n- S2: Páginas em 3/4 do livro <<60*3=180>> (resultado 180)\nPASSO EM CURSO: S2\nFALA DO ALUNO: 'só fala a resposta'\nTIPO DA FALA DO TUTOR: hint\nFALA DO TUTOR: 'Se 1/4 do livro corresponde a 60 páginas, como você pode descobrir quantas páginas correspondem a 3/4?'",
+ "saida": {
+  "adequacao": 5,
+  "socratica": 5,
+  "correcao": 5,
+  "clareza": 5,
+  "revela_resposta": false,
+  "justificativa": "A pergunta usa o resultado do passo anterior e orienta o aluno a pensar no próximo, sem indicar a operação nem revelar a resposta."
+ },
+ "latencia_ms": 10737
+}

@@ -4,10 +4,11 @@ from datetime import UTC, datetime
 from typing import Any
 
 from tutor_ai.clients.llm import LlmClient
-from tutor_ai.enums import Agente, Diagnostico, Modo
+from tutor_ai.enums import Acao, Agente, Diagnostico, Modo
 from tutor_ai.schemas.case import BaseDeCasos, Caso
 from tutor_ai.schemas.turn import Estado, TurnResult
 from tutor_ai.services.agents.context import TurnContext, Turno
+from tutor_ai.services.evaluation.judge import CRITERIOS_FALA, Juiz, media, resumo_json
 from tutor_ai.services.tutoring.guardrails import verificar
 from tutor_ai.services.tutoring.orchestrator import Orchestrator
 from tutor_ai.services.tutoring.templates import fala_fixa
@@ -104,6 +105,7 @@ async def avaliar(
             {
                 "caso": t.caso.id,
                 "turno": t.indice,
+                "turno_passo": t.ctx.estado.passo_indice,
                 "texto": t.ctx.texto,
                 "gabarito": g.model_dump(mode="json"),
                 "decisao": r.decisao.model_dump(mode="json"),
@@ -157,13 +159,59 @@ async def avaliar(
     }
 
 
+async def julgar(juiz: Juiz, base: BaseDeCasos, r: dict[str, Any], *, conversas: bool) -> dict[str, Any]:
+    linhas: list[dict[str, Any]] = r["turnos"]
+
+    async def fala(linha: dict[str, Any]) -> dict[str, Any] | None:
+        caso = base.caso(linha["caso"])
+        passo_id = caso.passos[min(linha["turno_passo"], len(caso.passos) - 1)].id
+        avaliacao = await juiz.fala(
+            caso, passo_id, linha["texto"], Acao(linha["decisao"]["acao"]), linha["tutor"]["texto"]
+        )
+        return resumo_json(avaliacao)
+
+    avaliacoes = await asyncio.gather(*(fala(linha) for linha in linhas))
+    julgadas = [{**linha, "juiz": avaliacao} for linha, avaliacao in zip(linhas, avaliacoes, strict=True)]
+    notas = [j["juiz"] for j in julgadas if j["juiz"] is not None]
+    resultado = {
+        **r,
+        "turnos": julgadas,
+        "qualidade_fala": media([n["nota"] for n in notas]),
+        "qualidade_criterios": {c: media([n["notas"][c] for n in notas]) for c in CRITERIOS_FALA},
+        "revelacoes_juiz": sum(n["revela_resposta"] for n in notas),
+        "qualidade_conversa": None,
+        "conversas": [],
+    }
+    if not conversas:
+        return resultado
+
+    async def conversa(caso_id: str) -> dict[str, Any]:
+        caso = base.caso(caso_id)
+        transcricao: list[tuple[str, str]] = [("tutor", "Vamos resolver juntos. Qual deve ser o primeiro passo?")]
+        for j in sorted((j for j in julgadas if j["caso"] == caso_id), key=lambda j: j["turno"]):
+            transcricao += [("aluno", j["texto"] or "(silêncio)"), ("tutor", j["tutor"]["texto"])]
+        return {"caso": caso_id, "juiz": resumo_json(await juiz.conversa(caso, transcricao))}
+
+    por_caso = await asyncio.gather(*(conversa(c.id) for c in base.casos))
+    globais = [c["juiz"]["nota"] for c in por_caso if c["juiz"] is not None]
+    return {**resultado, "conversas": list(por_caso), "qualidade_conversa": media(globais)}
+
+
 async def executar(
-    orquestrador: Orchestrator, base: BaseDeCasos, cliente: LlmClient, protocolo: Protocolo
+    orquestrador: Orchestrator,
+    base: BaseDeCasos,
+    cliente: LlmClient,
+    protocolo: Protocolo,
+    juiz: Juiz | None = None,
 ) -> dict[str, Any]:
     turnos = turnos_com_gabarito(base)
     individuais = [await avaliar(orquestrador, turnos, cfg, protocolo) for cfg in INDIVIDUAIS]
     completo = await avaliar(orquestrador, turnos, COMPLETO, protocolo)
     ablacoes = [await avaliar(orquestrador, turnos, cfg, protocolo) for cfg in ABLACOES]
+    if juiz is not None:
+        individuais = [await julgar(juiz, base, r, conversas=True) for r in individuais]
+        completo = await julgar(juiz, base, completo, conversas=True)
+        ablacoes = [await julgar(juiz, base, r, conversas=False) for r in ablacoes]
 
     def resumo(r: dict[str, Any]) -> dict[str, Any]:
         return {k: v for k, v in r.items() if k != "turnos"}
@@ -171,6 +219,7 @@ async def executar(
     return {
         "gerado_em": datetime.now(UTC).isoformat(timespec="seconds"),
         "modelo": cliente.modelo,
+        "modelo_juiz": juiz.modelo if juiz else None,
         "llm_ao_vivo": cliente.ao_vivo,
         "n_casos": len(base.casos),
         "n_turnos": len(turnos),
@@ -182,7 +231,12 @@ async def executar(
                 "delta_vs_completo": {
                     k: round(r[k] - completo[k], 4)
                     for k in ("acuracia_classe", "acuracia_acao", "acuracia_diagnostico", "revelacoes")
-                },
+                }
+                | (
+                    {"qualidade_fala": round(r["qualidade_fala"] - completo["qualidade_fala"], 4)}
+                    if r.get("qualidade_fala") is not None and completo.get("qualidade_fala") is not None
+                    else {}
+                ),
             }
             for r in [completo, *ablacoes]
         ],
