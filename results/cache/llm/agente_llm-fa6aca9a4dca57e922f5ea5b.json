@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS DA SOLUÇÃO:\n- S1: Ração total do dia <<3*20=60>> (resultado 60)\n- S2: Ração já servida <<15+25=40>> (resultado 40)\n- S3: Ração da última refeição <<60-40=20>> (resultado 20)\nESTADO: passo S1, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nFALA DO ALUNO: 'São 60 copos por refeição, então 60 vezes 3 dá 180 no dia'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "hint",
+  "diagnostico": "indeterminado",
+  "confianca": 0.96,
+  "fala": "Considere os 3 copos que cada galinha recebe por dia e as 20 galinhas. Qual é o total diário?",
+  "justificativa": "O passo atual pede a ração total do dia: 60 copos. A fala afirma 180 copos como total diário, então está incorreta. O equívoco não corresponde claramente a uma das lacunas listadas. Como estamos no pump e houve erro, avanço para hint; o histórico não aciona a regra de deslize.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado do passo atual."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.7",
+    "trecho": "Deslize: no pump, um erro de aluno com domínio estimado ≥ 0,85 (média suavizada do histórico, (acertos+1)/(registros+2)) recebe novo pump pedindo conferência, uma vez por passo."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   }
+  ]
+ },
+ "latencia_ms": 6530
+}

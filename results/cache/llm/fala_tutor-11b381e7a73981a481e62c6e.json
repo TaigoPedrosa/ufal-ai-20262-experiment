@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nTIPO DA FALA: concluir\nPASSO: Custo da viagem <<15*6=90>>\nÚLTIMA FALA DO ALUNO: 'noventa reais'",
+ "saida": {
+  "fala": "Parabéns, você resolveu o problema: a viagem custa R$ 90!"
+ },
+ "latencia_ms": 6224
+}

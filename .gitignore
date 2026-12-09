@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.env
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+node_modules/
+frontend/dist/
+.codegraph/
+results/cache/llm/teste-*.json
+.DS_Store

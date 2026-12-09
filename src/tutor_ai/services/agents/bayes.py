@@ -1,0 +1,192 @@
+import re
+import time
+from dataclasses import dataclass
+from typing import Final
+
+from tutor_ai.enums import CLASSES_DE_ERRO, Agente, Classe, Diagnostico
+from tutor_ai.schemas.turn import Explicacao, Proposta
+from tutor_ai.services.agents.context import TurnContext, pede_resposta, sobreposicao_tematica
+from tutor_ai.services.tutoring.transducer import dominio_do_historico, transicao
+from tutor_ai.utils.misconceptions import diagnosticar
+from tutor_ai.utils.numbers import extrair_numeros, iguais, normalizar
+
+DESLIZE: Final = 0.1
+ACERTO_AO_ACASO: Final = 0.2
+APRENDIZADO: Final = 0.15
+
+P_CLASSE_DADO_DOMINIO: Final[dict[bool, dict[Classe, float]]] = {
+    True: {
+        Classe.CORRETO: 0.75,
+        Classe.INCORRETO: 0.08,
+        Classe.PARCIAL: 0.05,
+        Classe.SEM_RESPOSTA: 0.04,
+        Classe.PEDE_RESPOSTA: 0.03,
+        Classe.FORA_DO_TEMA: 0.05,
+    },
+    False: {
+        Classe.CORRETO: 0.15,
+        Classe.INCORRETO: 0.35,
+        Classe.PARCIAL: 0.12,
+        Classe.SEM_RESPOSTA: 0.20,
+        Classe.PEDE_RESPOSTA: 0.10,
+        Classe.FORA_DO_TEMA: 0.08,
+    },
+}
+_ORDEM: Final = list(Classe)
+# Colunas na ordem de Classe: correto, incorreto, parcial, sem_resposta, pede_resposta, fora_do_tema.
+P_EVIDENCIA_DADO_CLASSE: Final[dict[str, tuple[float, ...]]] = {
+    "rhs_afirmado": (0.93, 0.25, 0.05, 0.02, 0.02, 0.01),
+    "rhs_negado": (0.02, 0.20, 0.03, 0.02, 0.02, 0.01),
+    "ultimo_numero_e_rhs": (0.88, 0.04, 0.03, 0.01, 0.01, 0.01),
+    "outro_passo": (0.15, 0.15, 0.90, 0.02, 0.02, 0.01),
+    "tem_numero": (0.97, 0.95, 0.97, 0.08, 0.05, 0.10),
+    "pede_resposta": (0.01, 0.02, 0.02, 0.10, 0.90, 0.05),
+    "tema": (0.97, 0.95, 0.95, 0.85, 0.70, 0.10),
+    "hesitacao": (0.25, 0.30, 0.25, 0.40, 0.10, 0.35),
+}
+P_EQUIVOCO: Final[dict[Diagnostico, float]] = {
+    Diagnostico.OPERACAO_TROCADA: 0.20,
+    Diagnostico.PORCENTAGEM_SEM_BASE: 0.15,
+    Diagnostico.RESULTADO_INTERMEDIARIO: 0.20,
+    Diagnostico.SOMA_DE_TUDO: 0.10,
+    Diagnostico.INVERTEU_PROPORCAO: 0.10,
+    Diagnostico.INDETERMINADO: 0.15,
+}
+P_CHUTE: Final[dict[bool, float]] = {True: 0.35, False: 0.05}
+_HESITACAO: Final = re.compile(r"\b(acho|talvez|uns|umas|sera)\b|\?")
+
+
+@dataclass(frozen=True)
+class Evidencias:
+    valores: dict[str, bool]
+    candidato: Diagnostico
+
+    @classmethod
+    def of(cls, ctx: TurnContext) -> Evidencias:
+        numeros = extrair_numeros(ctx.texto)
+        afirmados = [n for n in numeros if not n.negado]
+        passo = ctx.passo
+        candidato = Diagnostico.INDETERMINADO
+        if afirmados and not iguais(afirmados[-1].valor, passo.resultado):
+            candidato = diagnosticar(ctx.caso, passo, afirmados[-1].valor)[0]
+        return cls(
+            valores={
+                "rhs_afirmado": any(iguais(n.valor, passo.resultado) for n in afirmados),
+                "rhs_negado": any(iguais(n.valor, passo.resultado) for n in numeros if n.negado),
+                "ultimo_numero_e_rhs": bool(afirmados) and iguais(afirmados[-1].valor, passo.resultado),
+                "outro_passo": any(
+                    iguais(n.valor, p.resultado) for n in afirmados for p in ctx.caso.passos if p.id != passo.id
+                ),
+                "tem_numero": bool(afirmados),
+                "pede_resposta": pede_resposta(ctx.texto),
+                "tema": not ctx.texto.strip() or bool(numeros) or sobreposicao_tematica(ctx.caso, ctx.texto),
+                "hesitacao": bool(_HESITACAO.search(normalizar(ctx.texto))),
+            },
+            candidato=candidato,
+        )
+
+
+def dominio_atual(historico: list[int] | None, observacoes: tuple[Classe, ...]) -> float:
+    p = dominio_do_historico(historico)
+    for classe in observacoes:
+        if classe is Classe.CORRETO:
+            p = p * (1 - DESLIZE) / (p * (1 - DESLIZE) + (1 - p) * ACERTO_AO_ACASO)
+        elif classe in CLASSES_DE_ERRO:
+            p = p * DESLIZE / (p * DESLIZE + (1 - p) * (1 - ACERTO_AO_ACASO))
+        p = p + (1 - p) * APRENDIZADO
+    return p
+
+
+def _verossimilhanca_equivoco(equivoco: Diagnostico, candidato: Diagnostico) -> float:
+    if equivoco is candidato:
+        return 0.85
+    if candidato is Diagnostico.INDETERMINADO and equivoco in {Diagnostico.CHUTE, Diagnostico.INDETERMINADO}:
+        return 0.8
+    return 0.03
+
+
+@dataclass(frozen=True)
+class Posterior:
+    classe: dict[Classe, float]
+    equivoco: dict[Diagnostico, float]
+    dominio: float
+
+
+def inferir(prior_dominio: float, ev: Evidencias) -> Posterior:
+    conjunta_classe = dict.fromkeys(Classe, 0.0)
+    conjunta_equivoco = dict.fromkeys(Diagnostico, 0.0)
+    conjunta_dominio = 0.0
+    for dominio in (True, False):
+        p_d = prior_dominio if dominio else 1 - prior_dominio
+        for classe in Classe:
+            p = p_d * P_CLASSE_DADO_DOMINIO[dominio][classe]
+            coluna = _ORDEM.index(classe)
+            for nome, observado in ev.valores.items():
+                lik = P_EVIDENCIA_DADO_CLASSE[nome][coluna]
+                p *= lik if observado else 1 - lik
+            if classe in {Classe.INCORRETO, Classe.PARCIAL}:
+                equivocos = {**P_EQUIVOCO, Diagnostico.CHUTE: P_CHUTE[dominio]}
+                normal = sum(equivocos.values())
+                for equivoco, prior in equivocos.items():
+                    pm = p * prior / normal * _verossimilhanca_equivoco(equivoco, ev.candidato)
+                    conjunta_equivoco[equivoco] += pm
+                    conjunta_classe[classe] += pm
+                    conjunta_dominio += pm if dominio else 0.0
+            else:
+                conjunta_classe[classe] += p
+                conjunta_dominio += p if dominio else 0.0
+    total = sum(conjunta_classe.values())
+    total_equivoco = sum(conjunta_equivoco.values()) or 1.0
+    return Posterior(
+        classe={c: v / total for c, v in conjunta_classe.items()},
+        equivoco={d: v / total_equivoco for d, v in conjunta_equivoco.items() if v > 0},
+        dominio=conjunta_dominio / total,
+    )
+
+
+class BayesAgent:
+    agente = Agente.BAYES
+
+    async def propor(self, ctx: TurnContext) -> Proposta:
+        inicio = time.perf_counter()
+        prior = dominio_atual(ctx.caso.historico_aluno, ctx.observacoes)
+        ev = Evidencias.of(ctx)
+        post = inferir(prior, ev)
+        classe = max(post.classe, key=lambda c: post.classe[c])
+        if classe is Classe.CORRETO:
+            diagnostico = Diagnostico.NENHUM
+        elif classe in {Classe.INCORRETO, Classe.PARCIAL}:
+            diagnostico = max(post.equivoco, key=lambda d: post.equivoco[d])
+        else:
+            diagnostico = Diagnostico.INDETERMINADO
+        historico = dominio_do_historico(ctx.caso.historico_aluno)
+        acao, _ = transicao(ctx.caso, ctx.estado, classe, dominio=historico)
+        probabilidades = {
+            "P(domínio) do histórico": round(historico, 4),
+            "P(domínio) a priori": round(prior, 4),
+            "P(domínio | fala)": round(post.dominio, 4),
+        }
+        probabilidades |= {f"P(classe={c})": round(p, 4) for c, p in post.classe.items()}
+        if classe in {Classe.INCORRETO, Classe.PARCIAL}:
+            top = sorted(post.equivoco.items(), key=lambda kv: -kv[1])[:3]
+            probabilidades |= {f"P(equívoco={d})": round(p, 4) for d, p in top}
+        observadas = [nome for nome, v in ev.valores.items() if v]
+        deslize = acao.value == "pump" and classe is Classe.INCORRETO
+        return Proposta(
+            agente=self.agente,
+            disponivel=True,
+            classe=classe,
+            acao=acao,
+            diagnostico=diagnostico,
+            confianca=round(post.classe[classe], 4),
+            latencia_ms=int((time.perf_counter() - inicio) * 1000),
+            explicacao=Explicacao(
+                tipo="probabilidades",
+                texto=(
+                    f"Evidências observadas: {', '.join(observadas) or 'nenhuma'}. "
+                    f"P({classe}) = {post.classe[classe]:.2f}; P(domínio) a priori = {prior:.2f}."
+                    + (" Domínio alto: erro tratado como deslize (P2.7)." if deslize else "")
+                ),
+                probabilidades=probabilidades,
+            ),
+        )

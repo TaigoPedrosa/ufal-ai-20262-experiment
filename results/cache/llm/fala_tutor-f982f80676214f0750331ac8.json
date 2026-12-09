@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nTIPO DA FALA: proximo_passo\nPASSO: Valor do desconto <<220*0.1=22>> (resultado 22, só pode aparecer na assertion)\nÚLTIMA FALA DO ALUNO: '220'",
+ "saida": {
+  "fala": "Isso, o novo preço é R$ 220! Qual é o próximo passo para descobrir o preço final?"
+ },
+ "latencia_ms": 5827
+}

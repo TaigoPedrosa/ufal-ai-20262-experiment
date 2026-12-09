@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nTIPO DA FALA: concluir\nPASSO: Ração da última refeição <<60-40=20>>\nÚLTIMA FALA DO ALUNO: 'faltam 20'",
+ "saida": {
+  "fala": "Parabéns, você resolveu o problema: faltam 20 copos para a última refeição!"
+ },
+ "latencia_ms": 6573
+}

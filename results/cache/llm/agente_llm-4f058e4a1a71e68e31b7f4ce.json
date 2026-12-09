@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS DA SOLUÇÃO:\n- P1: Valor do aumento <<80*0.15=12>> (resultado 12)\n- P2: Novo preço <<80+12=92>> (resultado 92)\nESTADO: passo P1, degrau hint\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\naluno: o aumento não é 12, né? acho que é 15 reais\ntutor: Pense nisto: valor do aumento. Quanto dá?\nFALA DO ALUNO: '12 reais'",
+ "saida": {
+  "classe": "correto",
+  "acao": "proximo_passo",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Qual deve ser o próximo passo?",
+  "justificativa": "O aluno afirmou o resultado do passo atual, P1. Como P1 não é o último passo, avanço para o pump do próximo passo.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado do passo atual, mesmo com hesitação (“acho que”), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte (ação proximo_passo); acerto no último passo conclui (ação concluir)."
+   }
+  ]
+ },
+ "latencia_ms": 4815
+}

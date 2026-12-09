@@ -1,0 +1,51 @@
+[project]
+name = "tutor-ai"
+version = "0.1.0"
+description = "Tutor socrático multiagente: regras, rede bayesiana, LLM e neuro-simbólico"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.120",
+    "uvicorn>=0.38",
+    "pydantic>=2.12",
+    "pydantic-settings>=2.11",
+    "openai>=2.8",
+    "dishka>=1.7",
+    "structlog>=25.4",
+]
+
+[project.scripts]
+tutor-ai-experimento = "tutor_ai.experiment:main"
+
+[dependency-groups]
+dev = ["pytest>=8.4", "ruff>=0.14", "mypy>=1.18", "httpx>=0.28", "anyio>=4.11"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+src = ["src"]
+target-version = "py314"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "UP", "B", "SIM", "C4", "PIE", "PT", "RET", "T20", "N", "ASYNC", "A", "RUF"]
+ignore = ["RUF001", "RUF003"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["tutor_ai"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["T20", "E501"]
+
+[tool.mypy]
+strict = true
+python_version = "3.14"
+
+[[tool.mypy.overrides]]
+module = ["unit.*", "integration.*"]
+disallow_untyped_defs = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]

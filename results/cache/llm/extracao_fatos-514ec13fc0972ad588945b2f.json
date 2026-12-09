@@ -1,0 +1,23 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nPERGUNTA DO TUTOR: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: 'acho que 190'",
+ "saida": {
+  "resposta_final": {
+   "valor": 190,
+   "trecho": "190",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 190,
+    "trecho": "190",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 1575
+}

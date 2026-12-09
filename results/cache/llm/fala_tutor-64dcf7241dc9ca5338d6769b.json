@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nTIPO DA FALA: hint\nPASSO: Total gasto <<18+12=30>> (resultado 30, só pode aparecer na assertion)\nÚLTIMA FALA DO ALUNO: '80'",
+ "saida": {
+  "fala": "Quais valores do lanche e do ônibus você precisa considerar para descobrir o total gasto?"
+ },
+ "latencia_ms": 6435
+}

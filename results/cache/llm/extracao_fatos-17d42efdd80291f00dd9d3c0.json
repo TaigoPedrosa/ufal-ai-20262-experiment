@@ -1,0 +1,23 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nPERGUNTA DO TUTOR: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: 'noventa reais'",
+ "saida": {
+  "resposta_final": {
+   "valor": 90,
+   "trecho": "noventa reais",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 90,
+    "trecho": "noventa reais",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 4373
+}

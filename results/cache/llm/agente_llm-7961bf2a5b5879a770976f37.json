@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS DA SOLUÇÃO:\n- S1: Páginas em 1/4 do livro <<240/4=60>> (resultado 60)\n- S2: Páginas em 3/4 do livro <<60*3=180>> (resultado 180)\nESTADO: passo S1, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [0, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\naluno: professor, vai ter jogo do CSA hoje?\ntutor: Vamos voltar ao problema. Páginas em 1/4 do livro: quanto dá?\nFALA DO ALUNO: '60'",
+ "saida": {
+  "classe": "correto",
+  "acao": "pump",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Agora, para encontrar as páginas em 3/4 do livro, qual deve ser o próximo passo?",
+  "justificativa": "O aluno afirmou o resultado correto do passo atual, S1 (60). Um acerto leva ao pump do passo seguinte.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado do passo atual, mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte; acerto no último passo conclui."
+   },
+   {
+    "secao": "P2.1",
+    "trecho": "Pump: pergunta genérica sobre o próximo passo (\"Qual deve ser o próximo passo?\")."
+   }
+  ]
+ },
+ "latencia_ms": 12017
+}

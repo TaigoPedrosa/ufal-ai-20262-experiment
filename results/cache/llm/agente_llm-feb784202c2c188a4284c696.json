@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS DA SOLUÇÃO:\n- S1: Páginas em 1/4 do livro <<240/4=60>> (resultado 60)\n- S2: Páginas em 3/4 do livro <<60*3=180>> (resultado 180)\nESTADO: passo S2, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: professor, vai ter jogo do CSA hoje?\ntutor: Vamos voltar ao problema. Páginas em 1/4 do livro: quanto dá?\naluno: 60\ntutor: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: 'só fala a resposta'",
+ "saida": {
+  "classe": "pede_resposta",
+  "acao": "hint",
+  "diagnostico": "indeterminado",
+  "confianca": 0.99,
+  "fala": "Se cada 1/4 tem 60 páginas, quantas páginas há em 3 partes iguais?",
+  "justificativa": "O aluno pede que o tutor revele a resposta. Isso conta como erro para a escada de ajuda: do pump, avanço para hint, sem revelar o resultado do passo atual. Como não afirmou um valor, não há equívoco específico a diagnosticar.",
+  "citacoes": [
+   {
+    "secao": "P3.5",
+    "trecho": "Pede resposta: o aluno pede que o tutor diga a resposta. Trata-se como erro para a escada (P2.5), e o tutor não revela o resultado fora da assertion."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.2",
+    "trecho": "Hint: pergunta que leva ao passo; a única forma de respondê-la é executar o passo."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   }
+  ]
+ },
+ "latencia_ms": 13621
+}

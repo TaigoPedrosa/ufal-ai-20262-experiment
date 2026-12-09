@@ -1,0 +1,23 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPERGUNTA DO TUTOR: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nFALA DO ALUNO: 'dá 1000'",
+ "saida": {
+  "resposta_final": {
+   "valor": 1000,
+   "trecho": "1000",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 1000,
+    "trecho": "1000",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 5390
+}

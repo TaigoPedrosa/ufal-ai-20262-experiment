@@ -1,0 +1,23 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPERGUNTA DO TUTOR: Pense nisto: tempo com 3 torneiras. Quanto dá?\nFALA DO ALUNO: '18 horas'",
+ "saida": {
+  "resposta_final": {
+   "valor": 18,
+   "trecho": "18 horas",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 18,
+    "trecho": "18 horas",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 4976
+}

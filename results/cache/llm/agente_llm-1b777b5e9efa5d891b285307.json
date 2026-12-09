@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS DA SOLUÇÃO:\n- S1: Alunos que preferem futebol <<250*0.4=100>> (resultado 100)\nESTADO: passo S1, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 1, 1, 1, 1, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\naluno: dá 1000\ntutor: Confira sua conta. Qual deve ser o próximo passo?\nFALA DO ALUNO: 'ops, 100'",
+ "saida": {
+  "classe": "correto",
+  "acao": "concluir",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Isso! 100 alunos preferem futebol.",
+  "justificativa": "O aluno afirmou o resultado correto do passo atual, que é o último; portanto, o tutor conclui.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado do passo atual, mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte; acerto no último passo conclui."
+   }
+  ]
+ },
+ "latencia_ms": 10714
+}

@@ -1,0 +1,33 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nPERGUNTA DO TUTOR: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: '20% de 450 dá 90'",
+ "saida": {
+  "resposta_final": {
+   "valor": 90,
+   "trecho": "20% de 450 dá 90",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 20,
+    "trecho": "20%",
+    "negado": false
+   },
+   {
+    "valor": 450,
+    "trecho": "450",
+    "negado": false
+   },
+   {
+    "valor": 90,
+    "trecho": "90",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2331
+}

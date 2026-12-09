@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nPASSOS DA SOLUÇÃO:\n- S1: Total de alunos <<3*32=96>> (resultado 96)\n- S2: Total de cadernos <<96*2=192>> (resultado 192)\nESTADO: passo S1, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 1, 0]\nDIÁLOGO RECENTE:\ntutor: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nFALA DO ALUNO: 'são 96 alunos'",
+ "saida": {
+  "classe": "correto",
+  "acao": "proximo_passo",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Certo: são 96 alunos. Qual deve ser o próximo passo?",
+  "justificativa": "A fala afirma corretamente o resultado do passo atual, S1. Um acerto leva ao pump do passo seguinte.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado do passo atual, mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte (ação proximo_passo); acerto no último passo conclui (ação concluir)."
+   }
+  ]
+ },
+ "latencia_ms": 2662
+}

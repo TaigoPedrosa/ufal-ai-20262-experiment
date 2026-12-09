@@ -1,0 +1,33 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPERGUNTA DO TUTOR: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: '15 + 25 = 40'",
+ "saida": {
+  "resposta_final": {
+   "valor": 40,
+   "trecho": "15 + 25 = 40",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 15,
+    "trecho": "15",
+    "negado": false
+   },
+   {
+    "valor": 25,
+    "trecho": "25",
+    "negado": false
+   },
+   {
+    "valor": 40,
+    "trecho": "40",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2394
+}

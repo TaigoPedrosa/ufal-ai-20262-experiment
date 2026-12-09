@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS DA SOLUÇÃO:\n- S1: Total gasto <<18+12=30>> (resultado 30)\n- S2: Quanto sobrou <<50-30=20>> (resultado 20)\nESTADO: passo S1, degrau hint\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\naluno: 80\ntutor: Pense nisto: total gasto. Quanto dá?\nFALA DO ALUNO: 'gastou 30'",
+ "saida": {
+  "classe": "correto",
+  "acao": "pump",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Isso! Qual deve ser o próximo passo para descobrir quanto sobrou?",
+  "justificativa": "O aluno afirmou o resultado correto do passo atual, S1: 30. Um acerto leva ao pump do passo seguinte.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado do passo atual, mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte; acerto no último passo conclui."
+   },
+   {
+    "secao": "P2.1",
+    "trecho": "Pump: pergunta genérica sobre o próximo passo (\"Qual deve ser o próximo passo?\")."
+   }
+  ]
+ },
+ "latencia_ms": 14781
+}

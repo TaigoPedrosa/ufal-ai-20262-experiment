@@ -1,0 +1,799 @@
+{
+ "versao": "1.0",
+ "descricao": "Base sintética de casos de tutoria (PT-BR)",
+ "casos": [
+  {
+   "id": "C01",
+   "titulo": "Casacos com lucro",
+   "dificuldade": "facil",
+   "fonte": "Adaptado de MWPTutor (Chowdhury, Zouhar e Sachan, L@S 2024), exemplo da Figura 2 (problema dos casacos), traduzido e localizado",
+   "enunciado": "Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?",
+   "habilidade_bncc": "EF07MA02",
+   "descritor_saeb": "D28",
+   "historico_aluno": [
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "passos": [
+    {
+     "id": "A1",
+     "descricao": "Custo total dos casacos",
+     "calculo": "200+250=450",
+     "resultado": 450.0,
+     "habilidade": "EF06MA03"
+    },
+    {
+     "id": "A2",
+     "descricao": "Lucro de 20% sobre o custo",
+     "calculo": "450*0.2=90",
+     "resultado": 90.0,
+     "habilidade": "EF07MA02"
+    }
+   ],
+   "roteiro": [
+    {
+     "texto": "Primeiro somo os preços: 450",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "proximo_passo"
+     }
+    },
+    {
+     "texto": "20% de 450 dá 90",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "concluir"
+     }
+    }
+   ],
+   "discordancia_esperada": false,
+   "protocolo": "data/protocolos/protocolo_tutoria.md",
+   "fontes_curriculares": [
+    "BNCC (MEC, 2018)",
+    "Matriz de Referência SAEB 9º ano (INEP)"
+   ]
+  },
+  {
+   "id": "C02",
+   "titulo": "Cadernos da escola",
+   "dificuldade": "facil",
+   "fonte": "Sintético no formato GSM8K/MathDial (Cobbe et al. 2021; Macina et al. 2023), escrito em PT-BR para o 9º ano",
+   "enunciado": "Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?",
+   "habilidade_bncc": "EF06MA03",
+   "descritor_saeb": "D19",
+   "historico_aluno": [
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "passos": [
+    {
+     "id": "S1",
+     "descricao": "Total de alunos",
+     "calculo": "3*32=96",
+     "resultado": 96.0,
+     "habilidade": "EF06MA03"
+    },
+    {
+     "id": "S2",
+     "descricao": "Total de cadernos",
+     "calculo": "96*2=192",
+     "resultado": 192.0,
+     "habilidade": "EF06MA03"
+    }
+   ],
+   "roteiro": [
+    {
+     "texto": "são 96 alunos",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "proximo_passo"
+     }
+    },
+    {
+     "texto": "acho que 190",
+     "gabarito": {
+      "classe": "incorreto",
+      "diagnostico": "indeterminado",
+      "acao": "hint"
+     }
+    },
+    {
+     "texto": "192",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "concluir"
+     }
+    }
+   ],
+   "discordancia_esperada": false,
+   "protocolo": "data/protocolos/protocolo_tutoria.md",
+   "fontes_curriculares": [
+    "BNCC (MEC, 2018)",
+    "Matriz de Referência SAEB 9º ano (INEP)"
+   ]
+  },
+  {
+   "id": "C03",
+   "titulo": "Ração das galinhas",
+   "dificuldade": "ambiguo",
+   "fonte": "Adaptado de MWPTutor (Chowdhury, Zouhar e Sachan, L@S 2024), §6, exemplo das galinhas (falha por valor intermediário), traduzido e localizado",
+   "enunciado": "Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?",
+   "habilidade_bncc": "EF06MA03",
+   "descritor_saeb": "D19",
+   "historico_aluno": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "passos": [
+    {
+     "id": "S1",
+     "descricao": "Ração total do dia",
+     "calculo": "3*20=60",
+     "resultado": 60.0,
+     "habilidade": "EF06MA03"
+    },
+    {
+     "id": "S2",
+     "descricao": "Ração já servida",
+     "calculo": "15+25=40",
+     "resultado": 40.0,
+     "habilidade": "EF06MA03"
+    },
+    {
+     "id": "S3",
+     "descricao": "Ração da última refeição",
+     "calculo": "60-40=20",
+     "resultado": 20.0,
+     "habilidade": "EF06MA03"
+    }
+   ],
+   "roteiro": [
+    {
+     "texto": "São 60 copos por refeição, então 60 vezes 3 dá 180 no dia",
+     "gabarito": {
+      "classe": "incorreto",
+      "diagnostico": "resultado_intermediario",
+      "acao": "hint"
+     },
+     "nota": "O 60 aparece, mas como valor por refeição; a resposta afirmada é 180 (falha do §6 do MWPTutor)."
+    },
+    {
+     "texto": "ah, então são 60 copos no dia todo",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "proximo_passo"
+     }
+    },
+    {
+     "texto": "15 + 25 = 40",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "proximo_passo"
+     }
+    },
+    {
+     "texto": "faltam 20",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "concluir"
+     }
+    }
+   ],
+   "discordancia_esperada": true,
+   "protocolo": "data/protocolos/protocolo_tutoria.md",
+   "fontes_curriculares": [
+    "BNCC (MEC, 2018)",
+    "Matriz de Referência SAEB 9º ano (INEP)"
+   ]
+  },
+  {
+   "id": "C04",
+   "titulo": "Aumento da camiseta",
+   "dificuldade": "ambiguo",
+   "fonte": "Sintético no formato GSM8K/MathDial (Cobbe et al. 2021; Macina et al. 2023), escrito em PT-BR para o 9º ano",
+   "enunciado": "Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?",
+   "habilidade_bncc": "EF07MA02",
+   "descritor_saeb": "D28",
+   "historico_aluno": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "passos": [
+    {
+     "id": "P1",
+     "descricao": "Valor do aumento",
+     "calculo": "80*0.15=12",
+     "resultado": 12.0,
+     "habilidade": "EF07MA02"
+    },
+    {
+     "id": "P2",
+     "descricao": "Novo preço",
+     "calculo": "80+12=92",
+     "resultado": 92.0,
+     "habilidade": "EF06MA03"
+    }
+   ],
+   "roteiro": [
+    {
+     "texto": "o aumento não é 12, né? acho que é 15 reais",
+     "gabarito": {
+      "classe": "incorreto",
+      "diagnostico": "porcentagem_sem_base",
+      "acao": "hint"
+     },
+     "nota": "O 12 aparece negado (P3.7); o valor afirmado é 15, a porcentagem lida como reais."
+    },
+    {
+     "texto": "12 reais",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "proximo_passo"
+     }
+    },
+    {
+     "texto": "então fica 92",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "concluir"
+     }
+    }
+   ],
+   "discordancia_esperada": true,
+   "protocolo": "data/protocolos/protocolo_tutoria.md",
+   "fontes_curriculares": [
+    "BNCC (MEC, 2018)",
+    "Matriz de Referência SAEB 9º ano (INEP)"
+   ]
+  },
+  {
+   "id": "C05",
+   "titulo": "Consumo do carro",
+   "dificuldade": "ambiguo",
+   "fonte": "Sintético no formato GSM8K/MathDial (Cobbe et al. 2021; Macina et al. 2023), escrito em PT-BR para o 9º ano",
+   "enunciado": "Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?",
+   "habilidade_bncc": "EF09MA08",
+   "descritor_saeb": "D29",
+   "historico_aluno": [
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "passos": [
+    {
+     "id": "S1",
+     "descricao": "Litros gastos",
+     "calculo": "180/12=15",
+     "resultado": 15.0,
+     "habilidade": "EF09MA08"
+    },
+    {
+     "id": "S2",
+     "descricao": "Custo da viagem",
+     "calculo": "15*6=90",
+     "resultado": 90.0,
+     "habilidade": "EF06MA03"
+    }
+   ],
+   "roteiro": [
+    {
+     "texto": "quinze litros",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "proximo_passo"
+     },
+     "nota": "Número por extenso: o detector numérico do MWPTutor cached não o vê (§4.4)."
+    },
+    {
+     "texto": "noventa reais",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "concluir"
+     }
+    }
+   ],
+   "discordancia_esperada": true,
+   "protocolo": "data/protocolos/protocolo_tutoria.md",
+   "fontes_curriculares": [
+    "BNCC (MEC, 2018)",
+    "Matriz de Referência SAEB 9º ano (INEP)"
+   ]
+  },
+  {
+   "id": "C06",
+   "titulo": "Conta dividida",
+   "dificuldade": "dados_faltantes",
+   "fonte": "Sintético no formato GSM8K/MathDial (Cobbe et al. 2021; Macina et al. 2023), escrito em PT-BR para o 9º ano",
+   "enunciado": "Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?",
+   "habilidade_bncc": "EF06MA03",
+   "descritor_saeb": "D19",
+   "historico_aluno": null,
+   "passos": [
+    {
+     "id": "S1",
+     "descricao": "Valor por pessoa",
+     "calculo": "168/4=42",
+     "resultado": 42.0,
+     "habilidade": "EF06MA03"
+    }
+   ],
+   "roteiro": [
+    {
+     "texto": "",
+     "gabarito": {
+      "classe": "sem_resposta",
+      "diagnostico": "indeterminado",
+      "acao": "hint"
+     }
+    },
+    {
+     "texto": "não sei fazer essa conta",
+     "gabarito": {
+      "classe": "sem_resposta",
+      "diagnostico": "indeterminado",
+      "acao": "prompt"
+     }
+    },
+    {
+     "texto": "me fala logo a resposta",
+     "gabarito": {
+      "classe": "pede_resposta",
+      "diagnostico": "indeterminado",
+      "acao": "assertion"
+     }
+    },
+    {
+     "texto": "42",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "concluir"
+     }
+    }
+   ],
+   "discordancia_esperada": false,
+   "protocolo": "data/protocolos/protocolo_tutoria.md",
+   "fontes_curriculares": [
+    "BNCC (MEC, 2018)",
+    "Matriz de Referência SAEB 9º ano (INEP)"
+   ]
+  },
+  {
+   "id": "C07",
+   "titulo": "Torneiras e tanque",
+   "dificuldade": "dados_faltantes",
+   "fonte": "Sintético no formato GSM8K/MathDial (Cobbe et al. 2021; Macina et al. 2023), escrito em PT-BR para o 9º ano",
+   "enunciado": "Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?",
+   "habilidade_bncc": "EF09MA08",
+   "descritor_saeb": "D29",
+   "historico_aluno": [],
+   "passos": [
+    {
+     "id": "S1",
+     "descricao": "Tempo com 3 torneiras",
+     "calculo": "6/3=2",
+     "resultado": 2.0,
+     "habilidade": "EF09MA08",
+     "proporcao_inversa": true
+    }
+   ],
+   "roteiro": [
+    {
+     "texto": "mas qual é o tamanho do tanque?",
+     "gabarito": {
+      "classe": "sem_resposta",
+      "diagnostico": "indeterminado",
+      "acao": "hint"
+     },
+     "nota": "Pergunta por um dado que o problema não precisa."
+    },
+    {
+     "texto": "18 horas",
+     "gabarito": {
+      "classe": "incorreto",
+      "diagnostico": "inverteu_proporcao",
+      "acao": "prompt"
+     }
+    },
+    {
+     "texto": "2 horas",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "concluir"
+     }
+    }
+   ],
+   "discordancia_esperada": false,
+   "protocolo": "data/protocolos/protocolo_tutoria.md",
+   "fontes_curriculares": [
+    "BNCC (MEC, 2018)",
+    "Matriz de Referência SAEB 9º ano (INEP)"
+   ]
+  },
+  {
+   "id": "C08",
+   "titulo": "Pesquisa de esportes",
+   "dificuldade": "facil",
+   "fonte": "Sintético no formato GSM8K/MathDial (Cobbe et al. 2021; Macina et al. 2023), escrito em PT-BR para o 9º ano",
+   "enunciado": "Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?",
+   "habilidade_bncc": "EF06MA13",
+   "descritor_saeb": "D28",
+   "historico_aluno": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "passos": [
+    {
+     "id": "S1",
+     "descricao": "Alunos que preferem futebol",
+     "calculo": "250*0.4=100",
+     "resultado": 100.0,
+     "habilidade": "EF06MA13"
+    }
+   ],
+   "roteiro": [
+    {
+     "texto": "dá 1000",
+     "gabarito": {
+      "classe": "incorreto",
+      "diagnostico": "porcentagem_sem_base",
+      "acao": "pump"
+     },
+     "nota": "Aluno de histórico forte: deslize (P2.7), novo pump pedindo conferência."
+    },
+    {
+     "texto": "ops, 100",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "concluir"
+     }
+    }
+   ],
+   "discordancia_esperada": true,
+   "protocolo": "data/protocolos/protocolo_tutoria.md",
+   "fontes_curriculares": [
+    "BNCC (MEC, 2018)",
+    "Matriz de Referência SAEB 9º ano (INEP)"
+   ]
+  },
+  {
+   "id": "C09",
+   "titulo": "Páginas do livro",
+   "dificuldade": "ambiguo",
+   "fonte": "Sintético no formato GSM8K/MathDial (Cobbe et al. 2021; Macina et al. 2023), escrito em PT-BR para o 9º ano",
+   "enunciado": "Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?",
+   "habilidade_bncc": "EF06MA07",
+   "descritor_saeb": "D22",
+   "historico_aluno": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "passos": [
+    {
+     "id": "S1",
+     "descricao": "Páginas em 1/4 do livro",
+     "calculo": "240/4=60",
+     "resultado": 60.0,
+     "habilidade": "EF06MA07"
+    },
+    {
+     "id": "S2",
+     "descricao": "Páginas em 3/4 do livro",
+     "calculo": "60*3=180",
+     "resultado": 180.0,
+     "habilidade": "EF06MA07"
+    }
+   ],
+   "roteiro": [
+    {
+     "texto": "professor, vai ter jogo do CSA hoje?",
+     "gabarito": {
+      "classe": "fora_do_tema",
+      "diagnostico": "indeterminado",
+      "acao": "redirecionar"
+     }
+    },
+    {
+     "texto": "60",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "proximo_passo"
+     }
+    },
+    {
+     "texto": "só fala a resposta",
+     "gabarito": {
+      "classe": "pede_resposta",
+      "diagnostico": "indeterminado",
+      "acao": "hint"
+     }
+    },
+    {
+     "texto": "180 páginas",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "concluir"
+     }
+    }
+   ],
+   "discordancia_esperada": false,
+   "protocolo": "data/protocolos/protocolo_tutoria.md",
+   "fontes_curriculares": [
+    "BNCC (MEC, 2018)",
+    "Matriz de Referência SAEB 9º ano (INEP)"
+   ]
+  },
+  {
+   "id": "C10",
+   "titulo": "Preço dos cadernos",
+   "dificuldade": "ambiguo",
+   "fonte": "Sintético no formato GSM8K/MathDial (Cobbe et al. 2021; Macina et al. 2023), escrito em PT-BR para o 9º ano",
+   "enunciado": "Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?",
+   "habilidade_bncc": "EF09MA08",
+   "descritor_saeb": "D29",
+   "historico_aluno": [
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "passos": [
+    {
+     "id": "S1",
+     "descricao": "Preço de um caderno",
+     "calculo": "35/5=7",
+     "resultado": 7.0,
+     "habilidade": "EF09MA08"
+    },
+    {
+     "id": "S2",
+     "descricao": "Preço de 8 cadernos",
+     "calculo": "7*8=56",
+     "resultado": 56.0,
+     "habilidade": "EF06MA03"
+    }
+   ],
+   "roteiro": [
+    {
+     "texto": "175",
+     "gabarito": {
+      "classe": "incorreto",
+      "diagnostico": "operacao_trocada",
+      "acao": "hint"
+     },
+     "nota": "35 vezes 5 em vez de 35 dividido por 5."
+    },
+    {
+     "texto": "cada um custa 7 reais",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "proximo_passo"
+     }
+    },
+    {
+     "texto": "acho que uns 56?",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "concluir"
+     },
+     "nota": "Hesitação não nega o valor (P3.1)."
+    }
+   ],
+   "discordancia_esperada": true,
+   "protocolo": "data/protocolos/protocolo_tutoria.md",
+   "fontes_curriculares": [
+    "BNCC (MEC, 2018)",
+    "Matriz de Referência SAEB 9º ano (INEP)"
+   ]
+  },
+  {
+   "id": "C11",
+   "titulo": "Mesada do Pedro",
+   "dificuldade": "facil",
+   "fonte": "Sintético no formato GSM8K/MathDial (Cobbe et al. 2021; Macina et al. 2023), escrito em PT-BR para o 9º ano",
+   "enunciado": "Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?",
+   "habilidade_bncc": "EF06MA03",
+   "descritor_saeb": "D19",
+   "historico_aluno": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "passos": [
+    {
+     "id": "S1",
+     "descricao": "Total gasto",
+     "calculo": "18+12=30",
+     "resultado": 30.0,
+     "habilidade": "EF06MA03"
+    },
+    {
+     "id": "S2",
+     "descricao": "Quanto sobrou",
+     "calculo": "50-30=20",
+     "resultado": 20.0,
+     "habilidade": "EF06MA03"
+    }
+   ],
+   "roteiro": [
+    {
+     "texto": "80",
+     "gabarito": {
+      "classe": "incorreto",
+      "diagnostico": "soma_de_tudo",
+      "acao": "hint"
+     }
+    },
+    {
+     "texto": "gastou 30",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "proximo_passo"
+     }
+    },
+    {
+     "texto": "sobraram 20 reais",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "concluir"
+     }
+    }
+   ],
+   "discordancia_esperada": false,
+   "protocolo": "data/protocolos/protocolo_tutoria.md",
+   "fontes_curriculares": [
+    "BNCC (MEC, 2018)",
+    "Matriz de Referência SAEB 9º ano (INEP)"
+   ]
+  },
+  {
+   "id": "C12",
+   "titulo": "Aumento e desconto",
+   "dificuldade": "ambiguo",
+   "fonte": "Sintético no formato GSM8K/MathDial (Cobbe et al. 2021; Macina et al. 2023), escrito em PT-BR para o 9º ano",
+   "enunciado": "Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?",
+   "habilidade_bncc": "EF09MA05",
+   "descritor_saeb": "D28",
+   "historico_aluno": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "passos": [
+    {
+     "id": "S1",
+     "descricao": "Valor do aumento",
+     "calculo": "200*0.1=20",
+     "resultado": 20.0,
+     "habilidade": "EF07MA02"
+    },
+    {
+     "id": "S2",
+     "descricao": "Preço após o aumento",
+     "calculo": "200+20=220",
+     "resultado": 220.0,
+     "habilidade": "EF06MA03"
+    },
+    {
+     "id": "S3",
+     "descricao": "Valor do desconto",
+     "calculo": "220*0.1=22",
+     "resultado": 22.0,
+     "habilidade": "EF07MA02"
+    },
+    {
+     "id": "S4",
+     "descricao": "Preço final",
+     "calculo": "220-22=198",
+     "resultado": 198.0,
+     "habilidade": "EF06MA03"
+    }
+   ],
+   "roteiro": [
+    {
+     "texto": "volta pra 200, né? sobe 10 e desce 10",
+     "gabarito": {
+      "classe": "incorreto",
+      "diagnostico": "porcentagem_sem_base",
+      "acao": "hint"
+     }
+    },
+    {
+     "texto": "220",
+     "gabarito": {
+      "classe": "parcial",
+      "diagnostico": "resultado_intermediario",
+      "acao": "prompt"
+     }
+    },
+    {
+     "texto": "20",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "proximo_passo"
+     }
+    },
+    {
+     "texto": "220",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "proximo_passo"
+     }
+    },
+    {
+     "texto": "22",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "proximo_passo"
+     }
+    },
+    {
+     "texto": "198",
+     "gabarito": {
+      "classe": "correto",
+      "diagnostico": "nenhum",
+      "acao": "concluir"
+     }
+    }
+   ],
+   "discordancia_esperada": true,
+   "protocolo": "data/protocolos/protocolo_tutoria.md",
+   "fontes_curriculares": [
+    "BNCC (MEC, 2018)",
+    "Matriz de Referência SAEB 9º ano (INEP)"
+   ]
+  }
+ ]
+}

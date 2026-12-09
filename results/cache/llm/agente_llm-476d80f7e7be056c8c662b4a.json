@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nPASSOS DA SOLUÇÃO:\n- S1: Total de alunos <<3*32=96>> (resultado 96)\n- S2: Total de cadernos <<96*2=192>> (resultado 192)\nESTADO: passo S2, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 1, 0]\nDIÁLOGO RECENTE:\ntutor: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\naluno: são 96 alunos\ntutor: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: 'acho que 190'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "hint",
+  "diagnostico": "indeterminado",
+  "confianca": 0.99,
+  "fala": "Como representar 2 cadernos para cada um dos 96 alunos em uma única conta?",
+  "justificativa": "A fala afirma 190, diferente do resultado do passo S2 (192). Como o aluno errou no pump, a escada avança para hint. O valor não permite identificar um equívoco específico do P5.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado do passo atual."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.2",
+    "trecho": "Hint: pergunta que leva ao passo; a única forma de respondê-la é executar o passo."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   }
+  ]
+ },
+ "latencia_ms": 5407
+}

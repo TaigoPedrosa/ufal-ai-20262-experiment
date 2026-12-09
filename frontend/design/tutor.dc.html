@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutor socrático</title>
+<style>
+:root{--background:#F3F6FA;--card:#FFFFFF;--muted:#E9EFF6;--border:#D5DFEA;--foreground:#12213A;--muted-foreground:#4D5B70;--primary:#12213A;--primary-foreground:#F3F6FA;--grid:#E2E9F2;
+--regras:#8A5A00;--bayes:#1A64A6;--llm:#B02763;--neuro:#5E43C2;--conflito:#B54708;--veto:#C0262D;--ok:#18794A;--radius:.75rem}
+.dark{--background:#11221C;--card:#182D25;--muted:#1F372E;--border:#2C463B;--foreground:#EDF2EA;--muted-foreground:#A7BAB0;--primary:#EDF2EA;--primary-foreground:#11221C;--grid:#1B3029;
+--regras:#E3B33A;--bayes:#4FA3E6;--llm:#EF6F8E;--neuro:#9A86FF;--conflito:#FF9A62;--veto:#FF7A7A;--ok:#7FD8A4}
+*{box-sizing:border-box}body{margin:0;background:var(--background);color:var(--foreground);font:15px/1.45 "Atkinson Hyperlegible Next",system-ui,sans-serif}
+h1,h2,h3,.heading{font-family:"Bricolage Grotesque",system-ui,sans-serif;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,textarea:focus-visible{outline:3px solid color-mix(in oklab,var(--foreground) 50%,transparent);outline-offset:2px}
+.app{display:grid;grid-template-rows:auto 1fr;height:100vh}
+header{display:flex;gap:16px;align-items:center;padding:10px 20px;border-bottom:1px solid var(--border)}
+header h1{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.grow{flex:1}
+[data-slot=button]{border:1px solid var(--border);background:var(--card);border-radius:calc(var(--radius)*.8);padding:6px 12px;display:inline-flex;gap:6px;align-items:center}
+[data-slot=button][data-variant=default]{background:var(--primary);color:var(--primary-foreground);border-color:transparent}
+[data-slot=toggle-group]{display:inline-flex;border:1px solid var(--border);border-radius:calc(var(--radius)*.8);padding:2px;gap:2px;background:var(--card)}
+[data-slot=toggle-group-item]{border:0;background:transparent;border-radius:calc(var(--radius)*.6);padding:4px 10px;display:inline-flex;gap:6px;align-items:center}
+[data-slot=toggle-group-item][aria-pressed=true]{background:var(--muted)}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.main{display:grid;grid-template-columns:400px 1fr;gap:16px;padding:16px;min-height:0}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);min-height:0;display:flex;flex-direction:column}
+.chat-head{padding:16px;border-bottom:1px solid var(--border)}
+.chat-head h2{font-size:18px}.chat-head p{margin:6px 0 0;font-size:16px}
+[data-slot=badge]{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--border);border-radius:999px;padding:1px 8px;font-size:12.5px;font-weight:600}
+.msgs{flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:12px}
+.msg{max-width:88%;padding:10px 14px;border-radius:16px;font-size:16px}
+.msg.aluno{align-self:flex-end;background:var(--primary);color:var(--primary-foreground);border-bottom-right-radius:4px}
+.msg.tutor{align-self:flex-start;background:var(--muted);border-bottom-left-radius:4px}
+.msg .meta{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.typing{display:flex;gap:4px}.typing i{width:7px;height:7px;border-radius:50%;background:var(--muted-foreground);animation:b 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes b{50%{transform:translateY(-4px);opacity:.5}}
+.composer{border-top:1px solid var(--border);padding:12px;display:flex;flex-direction:column;gap:8px}
+[data-slot=textarea]{width:100%;min-height:64px;resize:none;border:1px solid var(--border);border-radius:calc(var(--radius)*.8);padding:10px;background:var(--background);color:var(--foreground);font:inherit;font-size:16px}
+.right{display:grid;grid-template-rows:minmax(360px,46%) 1fr;gap:16px;min-height:0}
+.loop{position:relative;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+.loop svg{position:absolute;inset:0;width:100%;height:100%}
+.loop path{fill:none;stroke:var(--border);stroke-width:2;vector-effect:non-scaling-stroke}
+.loop path.on{stroke:var(--foreground);stroke-dasharray:6 6;animation:dash .6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-12}}
+.node{position:absolute;transform:translate(-50%,-50%);background:var(--card);border:2px solid var(--border);border-radius:12px;padding:8px 10px;text-align:center;font-weight:600;font-size:14px;min-width:96px}
+.node.on{border-color:var(--foreground);box-shadow:0 0 0 4px color-mix(in oklab,var(--foreground) 18%,transparent)}
+.node.flash{border-color:var(--conflito);box-shadow:0 0 0 6px color-mix(in oklab,var(--conflito) 30%,transparent)}
+.agent{position:absolute;transform:translateY(-50%);width:25%;background:var(--card);border:2px solid color-mix(in oklab,var(--c) 40%,var(--border));border-left:6px solid var(--c);border-radius:12px;padding:8px 12px;text-align:left}
+.agent .nm{display:flex;gap:6px;align-items:center;font-weight:700;color:var(--c)}
+.agent .pr{font-size:15px;font-weight:600;margin-top:2px}
+.agent .bar{height:5px;border-radius:3px;background:var(--muted);margin-top:6px}.agent .bar b{display:block;height:100%;border-radius:3px;background:var(--c)}
+.agent.vetada .pr{text-decoration:line-through;text-decoration-color:var(--veto)}
+.agent.off{opacity:.45;border-style:dashed}
+.bottom{display:grid;grid-template-columns:1.15fr 1fr .9fr;gap:16px;min-height:0}
+.ph{padding:12px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:8px}.ph h3{font-size:16px}
+.tl{overflow:auto;padding:8px 16px}
+.ev{display:grid;grid-template-columns:52px 18px 1fr;gap:8px;padding:5px 0;font-size:14px}
+.ev .t{color:var(--muted-foreground);font-variant-numeric:tabular-nums;text-align:right}
+.ev.conflito{color:var(--conflito);font-weight:700}.ev.veto{color:var(--veto);font-weight:700}
+.turn{font-weight:700;font-size:13px;color:var(--muted-foreground);padding:8px 0 4px;border-bottom:1px dashed var(--border)}
+.grid4{display:grid;grid-template-columns:auto repeat(4,1fr);gap:4px;padding:16px;font-size:13px}
+.cell{height:36px;border-radius:8px;border:1px solid var(--border);background:var(--background)}
+.cell.v{background:var(--muted)}.cell.cur{background:var(--primary)}
+.crumb{display:flex;gap:6px;flex-wrap:wrap;padding:0 16px 16px;align-items:center}
+.prob{display:grid;grid-template-columns:110px 1fr 44px;gap:8px;align-items:center;font-size:14px;padding:3px 16px}
+.prob .bar{height:10px;background:var(--muted);border-radius:5px}.prob .bar b{display:block;height:100%;background:var(--c);border-radius:5px}
+.scen{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);display:flex;gap:4px;background:var(--card);border:1px solid var(--border);border-radius:999px;padding:4px;font-size:13px}
+.scen button{border:0;background:transparent;border-radius:999px;padding:4px 10px}.scen button[aria-pressed=true]{background:var(--primary);color:var(--primary-foreground)}
+[data-s] .only{display:none}
+body[data-s=stream] .s-stream,body[data-s=conflito] .s-conflito,body[data-s=veto] .s-veto,body[data-s=guard] .s-guard,body[data-s=off] .s-off,body[data-s=fim] .s-fim{display:revert}
+</style>
+</head>
+<body data-s="conflito">
+<div class="app">
+<header>
+  <h1>Tutor socrático</h1>
+  <button data-slot="button">C03 Ração das galinhas <span data-slot="badge">ambíguo</span> <span data-slot="badge">D28</span> <span data-slot="badge">EF07MA02</span></button>
+  <div data-slot="toggle-group" role="group" aria-label="Modo">
+    <button data-slot="toggle-group-item" aria-pressed="true">Orquestrado</button>
+    <button data-slot="toggle-group-item" aria-pressed="false">Sozinho</button>
+  </div>
+  <div data-slot="toggle-group" role="group" aria-label="Agentes">
+    <button data-slot="toggle-group-item" aria-pressed="true"><span class="dot" style="--c:var(--regras)"></span>Regras</button>
+    <button data-slot="toggle-group-item" aria-pressed="true"><span class="dot" style="--c:var(--bayes)"></span>Bayes</button>
+    <button data-slot="toggle-group-item" aria-pressed="true"><span class="dot" style="--c:var(--llm)"></span>LLM</button>
+    <button data-slot="toggle-group-item" aria-pressed="true"><span class="dot" style="--c:var(--neuro)"></span>Neuro-simbólico</button>
+  </div>
+  <span class="grow"></span>
+  <div data-slot="toggle-group"><button data-slot="toggle-group-item" aria-pressed="true">Tutor</button><button data-slot="toggle-group-item" aria-pressed="false">Resultados</button></div>
+  <button data-slot="button" onclick="document.documentElement.classList.toggle('dark')" aria-label="Alternar tema">Tema</button>
+</header>
+<div class="main">
+  <section class="panel" aria-label="Conversa">
+    <div class="chat-head"><h2>Ração das galinhas</h2><p>Um sítio tem 12 galinhas. Cada uma come 150 g de ração por dia. Quantos quilos de ração são consumidos em uma semana?</p></div>
+    <div class="msgs">
+      <div class="msg tutor">Vamos começar: quanto de ração as 12 galinhas comem juntas em um dia?</div>
+      <div class="msg aluno">1800</div>
+      <div class="msg tutor">Isso. E em uma semana inteira, quanto dá?<div class="meta"><span data-slot="badge">próximo passo</span><span data-slot="badge">LLM</span><span data-slot="badge" style="color:var(--ok)">guardrail ok</span></div></div>
+      <div class="msg aluno">12600 quilos</div>
+      <div class="msg tutor only s-conflito s-veto s-off">Repare na unidade: em que unidade está o 12600?<div class="meta"><span data-slot="badge">hint</span><span data-slot="badge">LLM</span><span data-slot="badge" style="color:var(--ok)">guardrail ok</span></div></div>
+      <div class="msg tutor only s-guard">Pense na unidade do resultado.<div class="meta"><span data-slot="badge">hint</span><span data-slot="badge">template</span><span data-slot="badge" style="color:var(--veto)">guardrail reprovado 2×</span></div></div>
+      <div class="msg tutor only s-fim">Muito bem! O problema está resolvido.<div class="meta"><span data-slot="badge">concluir</span><span data-slot="badge">LLM</span></div></div>
+      <div class="msg tutor only s-stream"><div class="typing"><i></i><i></i><i></i></div></div>
+    </div>
+    <div class="composer">
+      <textarea data-slot="textarea" aria-label="Fala do aluno"></textarea>
+      <div style="display:flex;gap:8px"><button data-slot="button">Próxima fala do roteiro</button><button data-slot="button">Reiniciar</button><span class="grow"></span><button data-slot="button" data-variant="default">Enviar</button></div>
+    </div>
+  </section>
+  <div class="right">
+    <section class="panel loop" aria-label="Ciclo dos agentes">
+      <svg viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
+        <path class="on" d="M110 200 C170 200,170 60,230 60"/><path class="on" d="M110 200 C170 200,170 155,230 155"/><path class="on" d="M110 200 C170 200,170 250,230 250"/><path class="on" d="M110 200 C170 200,170 345,230 345"/>
+        <path d="M480 60 C540 60,540 200,580 200"/><path d="M480 155 C540 155,540 200,580 200"/><path d="M480 250 C540 250,540 200,580 200"/><path d="M480 345 C540 345,540 200,580 200"/>
+        <path d="M640 200 C680 200,680 80,720 80"/><path d="M720 80 L720 200"/><path d="M720 200 L720 320"/><path d="M720 320 L880 320"/><path d="M880 320 L880 200"/><path d="M880 200 L880 80"/>
+      </svg>
+      <div class="node on" style="left:8%;top:50%">Fala</div>
+      <div class="agent" style="left:23%;top:15%;--c:var(--regras)"><div class="nm">Regras</div><div class="pr">incorreto → hint</div><div class="bar"><b style="width:80%"></b></div></div>
+      <div class="agent" style="left:23%;top:39%;--c:var(--bayes)"><div class="nm">Rede Bayesiana</div><div class="pr">incorreto → hint</div><div class="bar"><b style="width:64%"></b></div></div>
+      <div class="agent vetada" style="left:23%;top:62.5%;--c:var(--llm)"><div class="nm">LLM</div><div class="pr">parcial → assertion</div><div class="bar"><b style="width:70%"></b></div></div>
+      <div class="agent off only s-off" style="left:23%;top:62.5%;--c:var(--llm)"><div class="nm">LLM</div><div class="pr">indisponível</div></div>
+      <div class="agent" style="left:23%;top:86%;--c:var(--neuro)"><div class="nm">Neuro-simbólico</div><div class="pr">incorreto → hint</div><div class="bar"><b style="width:92%"></b></div></div>
+      <div class="node on" style="left:61%;top:50%">Veto</div>
+      <div class="node flash" style="left:72%;top:20%">Votação</div>
+      <div class="node" style="left:72%;top:50%">Transdutor</div>
+      <div class="node" style="left:72%;top:80%">Currículo</div>
+      <div class="node" style="left:88%;top:80%">Geração</div>
+      <div class="node" style="left:88%;top:50%">Guardrail</div>
+      <div class="node" style="left:88%;top:20%">Tutor</div>
+    </section>
+    <div class="bottom">
+      <section class="panel"><div class="ph"><h3>Linha do tempo</h3></div><div class="tl">
+        <div class="turn">Fala 2 · "12600 quilos"</div>
+        <div class="ev"><span class="t">0 ms</span><span>•</span><span>Fala do aluno recebida</span></div>
+        <div class="ev"><span class="t">4 ms</span><span class="dot" style="--c:var(--regras)"></span><span>Regras: incorreto → hint</span></div>
+        <div class="ev"><span class="t">11 ms</span><span class="dot" style="--c:var(--bayes)"></span><span>Bayes: incorreto → hint</span></div>
+        <div class="ev veto"><span class="t">1,2 s</span><span class="dot" style="--c:var(--llm)"></span><span>Ação vetada: assertion não é transição legal de (G2, pump)</span></div>
+        <div class="ev conflito"><span class="t">1,6 s</span><span>!</span><span>Conflito em classe: llm=parcial, regras=incorreto</span></div>
+      </div></section>
+      <section class="panel"><div class="ph"><span class="dot" style="--c:var(--bayes)"></span><h3>Rede Bayesiana</h3></div>
+        <div class="prob" style="--c:var(--bayes)"><span>incorreto</span><span class="bar"><b style="width:64%"></b></span><span>64%</span></div>
+        <div class="prob" style="--c:var(--bayes)"><span>parcial</span><span class="bar"><b style="width:22%"></b></span><span>22%</span></div>
+        <div class="prob" style="--c:var(--bayes)"><span>correto</span><span class="bar"><b style="width:14%"></b></span><span>14%</span></div>
+      </section>
+      <section class="panel"><div class="ph"><h3>Estado</h3></div>
+        <div class="grid4"><span></span><span>pump</span><span>hint</span><span>prompt</span><span>assertion</span>
+          <span>G1</span><span class="cell v"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span>
+          <span>G2</span><span class="cell v"></span><span class="cell cur"></span><span class="cell"></span><span class="cell"></span></div>
+        <div class="crumb"><span data-slot="badge">EF07MA02</span>›<span data-slot="badge">EF06MA24</span></div>
+      </section>
+    </div>
+  </div>
+</div>
+</div>
+<nav class="scen" aria-label="Estados">
+  <button data-k="stream">Em curso</button><button data-k="conflito" aria-pressed="true">Conflito e veto</button><button data-k="guard">Guardrail reprovado</button><button data-k="off">Agente indisponível</button><button data-k="fim">Concluído</button>
+</nav>
+<script>
+document.querySelectorAll('.scen button').forEach(b=>b.onclick=()=>{document.body.dataset.s=b.dataset.k;document.querySelectorAll('.scen button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+</script>
+</body>
+</html>

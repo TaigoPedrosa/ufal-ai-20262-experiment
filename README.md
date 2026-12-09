@@ -1,0 +1,82 @@
+# Tutor socrático multiagente: regras, rede bayesiana, LLM e neuro-simbólico
+
+Experimento da disciplina de Inteligência Artificial (PPGI/UFAL, 2026.2). Um tutor de problemas de
+matemática em texto, em português, para o 9º ano, na linha do MWPTutor (Chowdhury, Zouhar e Sachan,
+L@S 2024): um LLM conversa, mas a estratégia de ensino é um transdutor de estados finitos. Quatro
+agentes de paradigmas diferentes classificam cada fala do aluno, um orquestrador resolve os
+conflitos entre eles e o tutor responde.
+
+| Agente | Paradigma | Explica por |
+| --- | --- | --- |
+| `regras` | regras do MWPTutor cached (números da fala × resultado do passo) | rastro das regras disparadas |
+| `bayes` | rede bayesiana (domínio, classe da fala, equívoco), inferência exata | probabilidades a posteriori |
+| `llm` | LLM direto (`gpt-6-luna`) com o protocolo no prompt | justificativa com citações do protocolo |
+| `neurosimbolico` | LLM extrai fatos; motor de regras valida e infere; LLM redige sob guardrails | fatos aceitos/rejeitados e regras |
+
+Arquitetura, política de conflitos e contrato da API: [`docs/arquitetura.md`](docs/arquitetura.md).
+
+## Dados
+
+- [`data/casos.json`](data/casos.json): 12 casos, 39 falas de aluno com gabarito (classe, ação,
+  diagnóstico) por fala. Casos fáceis, ambíguos e com dados faltantes; 6 com discordância esperada
+  entre agentes. Cada caso traz a fonte (adaptação do MWPTutor ou sintético no formato GSM8K/MathDial)
+  e a habilidade BNCC e o descritor SAEB.
+- [`data/protocolos/protocolo_tutoria.md`](data/protocolos/protocolo_tutoria.md): o protocolo que
+  os agentes seguem e citam (seções P1–P5), adaptado do MWPTutor (§3, §4.3–4.5) e do AutoTutor.
+- [`data/ontologia.json`](data/ontologia.json): habilidades da BNCC, descritores do SAEB e as arestas
+  de pré-requisito por equívoco que o autômato curricular percorre.
+
+A ação do gabarito é a que o protocolo P2 produz a partir da classe do gabarito;
+`tests/unit/test_transducer.py` confere isso em todos os casos.
+
+## Como rodar
+
+Requer [uv](https://docs.astral.sh/uv/) e Python 3.14; o frontend requer Node 22+ e pnpm.
+
+```bash
+cp .env.example .env          # OPENAI_API_KEY; OPENAI_MODEL (padrão gpt-6-luna); OPENAI_BASE_URL opcional
+uv sync
+uv run pytest                 # testes
+uv run tutor-ai-experimento --tabelas results/tabelas   # roda a base em todas as configurações
+TUTOR_REPLAY_LATENCIA=true uv run uvicorn tutor_ai.app:app --port 8000   # API; respostas em cache levam a latência original
+cd frontend && pnpm install && pnpm dev                 # interface de demonstração
+```
+
+Sem `OPENAI_API_KEY`, as respostas do LLM vêm do cache em `results/cache/llm/` (gravado na última
+execução com chave); fala sem cache deixa os agentes `llm` e `neurosimbolico` indisponíveis, e o
+tutor usa o texto fixo de cada degrau.
+
+## Experimento
+
+`tutor-ai-experimento` reproduz cada fala do roteiro no estado do gabarito (teacher forcing) e roda:
+
+- cada agente sozinho;
+- o orquestrador com os quatro agentes;
+- a ablação: o orquestrador sem cada um dos agentes.
+
+Métricas: acurácia de classe, ação e diagnóstico; revelações (fala entregue que contém o resultado de
+um passo em aberto); alucinações do LLM direto (números sem respaldo, citações que o protocolo não
+sustenta); fatos rejeitados pela validação neuro-simbólica; conflitos, vetos e latência. A saída vai
+para `results/latest.json` e, com `--tabelas`, para tabelas LaTeX.
+
+## Uso de LLM
+
+- No sistema: `gpt-6-luna` (OpenAI) decide e redige no agente `llm`, extrai fatos e redige as falas
+  no agente `neurosimbolico`. As saídas são verificadas: fatos contra o texto do aluno, resultados
+  recalculados a partir dos passos, falas por guardrails com nova geração e texto fixo de reserva,
+  citações contra o protocolo. Toda resposta fica em cache em disco para reprodutibilidade.
+- No desenvolvimento: código, base de casos, regras e rascunho do relatório foram gerados com
+  Claude (Anthropic) no Claude Code e revisados pelo autor.
+
+## Estrutura
+
+```
+src/tutor_ai/
+  services/agents/      regras, bayes, llm, neurosimbolico, motor de regras
+  services/tutoring/    transdutor, currículo, guardrails, orquestrador, sessões
+  services/evaluation/  experimento e tabelas
+  routers/              API FastAPI (inclui SSE)
+frontend/               interface de demonstração (React)
+data/                   casos, protocolo, ontologia
+results/                resultados e cache do LLM
+```

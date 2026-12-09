@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSOS DA SOLUÇÃO:\n- S1: Preço de um caderno <<35/5=7>> (resultado 7)\n- S2: Preço de 8 cadernos <<7*8=56>> (resultado 56)\nESTADO: passo S1, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 0, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nFALA DO ALUNO: '175'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "hint",
+  "diagnostico": "operacao_trocada",
+  "confianca": 0.99,
+  "fala": "Como você pode usar o custo total de R$ 35 e os 5 cadernos para descobrir o preço de um único caderno?",
+  "justificativa": "175 é diferente do resultado do passo atual (7) e corresponde a multiplicar os operandos, em vez de aplicar a operação do passo. O histórico não atinge o limiar de 0,85 para um deslize; portanto, após o erro no pump, avanço para hint.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado do passo atual."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.7",
+    "trecho": "Deslize: no pump, um erro de aluno com domínio estimado ≥ 0,85 (média suavizada do histórico, (acertos+1)/(registros+2)) recebe novo pump pedindo conferência, uma vez por passo."
+   },
+   {
+    "secao": "P5.1",
+    "trecho": "operacao_trocada: o valor afirmado resulta de aplicar outra operação aos mesmos operandos do passo."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   }
+  ]
+ },
+ "latencia_ms": 12366
+}

@@ -1,0 +1,38 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPERGUNTA DO TUTOR: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nFALA DO ALUNO: 'São 60 copos por refeição, então 60 vezes 3 dá 180 no dia'",
+ "saida": {
+  "resposta_final": {
+   "valor": 60,
+   "trecho": "São 60 copos por refeição",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 60,
+    "trecho": "São 60 copos por refeição",
+    "negado": false
+   },
+   {
+    "valor": 60,
+    "trecho": "60 vezes 3",
+    "negado": false
+   },
+   {
+    "valor": 3,
+    "trecho": "60 vezes 3",
+    "negado": false
+   },
+   {
+    "valor": 180,
+    "trecho": "dá 180 no dia",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3231
+}

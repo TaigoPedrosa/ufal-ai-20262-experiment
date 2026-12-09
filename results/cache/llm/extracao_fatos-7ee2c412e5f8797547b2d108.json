@@ -1,0 +1,23 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPERGUNTA DO TUTOR: Pense nisto: páginas em 3/4 do livro. Quanto dá?\nFALA DO ALUNO: '180 páginas'",
+ "saida": {
+  "resposta_final": {
+   "valor": 180,
+   "trecho": "180 páginas",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 180,
+    "trecho": "180 páginas",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 6301
+}

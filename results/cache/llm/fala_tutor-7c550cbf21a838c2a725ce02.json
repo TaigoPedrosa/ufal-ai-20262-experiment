@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nTIPO DA FALA: proximo_passo\nPASSO: Preço de 8 cadernos <<7*8=56>> (resultado 56, só pode aparecer na assertion)\nÚLTIMA FALA DO ALUNO: 'cada um custa 7 reais'",
+ "saida": {
+  "fala": "Muito bem! Qual deve ser o próximo passo para descobrir o preço de 8 cadernos?"
+ },
+ "latencia_ms": 6366
+}
