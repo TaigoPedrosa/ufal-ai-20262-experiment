@@ -8,6 +8,8 @@ export default defineConfig({
   resolve: { alias: { '@': path.resolve(import.meta.dirname, 'src') } },
   server: {
     proxy: { '/api': 'http://127.0.0.1:8000' },
+    // the demo is opened from other machines on the LAN (.local) and over Tailscale (.ts.net)
+    allowedHosts: ['.local', '.ts.net', 'desktop', 'air'],
     // the mock reads the real cases from ../data
     fs: { allow: ['..'] },
   },
