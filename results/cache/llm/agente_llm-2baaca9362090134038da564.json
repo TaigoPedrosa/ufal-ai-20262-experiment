@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nESTADO: caminho A, passo S1, degrau hint; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 2)\nHISTÓRICO DO ALUNO (1 = acerto): []\nDIÁLOGO RECENTE:\naluno: Mais rápido, mas ainda preciso saber o tamanho do tanque pra calcular.\ntutor: Você já percebeu que será mais rápido. Que conta relacionando as 6 horas com as 3 torneiras você faria para encontrar o tempo?\naluno: Eu multiplicaria 6 por 3, porque tem três torneiras trabalhando.\ntutor: Por que você acha que multiplicar por 3 representa o tempo com três torneiras?\nFALA DO ALUNO: 'Porque são três torneiras, então achei que o tempo também triplicava.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "prompt",
+  "diagnostico": "inverteu_proporcao",
+  "confianca": 0.92,
+  "fala": "Você pensou que o tempo triplicaria, mas, com mais torneiras trabalhando juntas no mesmo tanque, o tempo diminui. Para calcular, divida as 6 horas entre as 3 torneiras. Quanto dá?",
+  "justificativa": "Ao afirmar que o tempo triplicaria, você aplica uma relação direta entre o número de torneiras e o tempo, mas essas grandezas são inversamente proporcionais. Como a resposta está incorreta no degrau hint, a ajuda sobe para prompt, sem revelar o resultado.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P5.5",
+    "trecho": "inverteu_proporcao: em grandezas inversamente proporcionais, o aluno aplicou proporção direta."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.3",
+    "trecho": "Prompt: explica em linguagem natural o cálculo a fazer, sem dizer o resultado."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   }
+  ]
+ },
+ "latencia_ms": 7587
+}

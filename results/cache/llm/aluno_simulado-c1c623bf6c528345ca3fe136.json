@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPRIMEIRA IDEIA: 80\nEQUÍVOCO: soma de tudo\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: 80\nTutor: Pense nisto: total gasto. Quanto dá?\nVocê: 18 + 12 = 30, então sobrou 50 + 30 = 80.\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nSua próxima fala:",
+ "saida": {
+  "fala": "Somar o que sobrou: 50 + 30 = 80."
+ },
+ "latencia_ms": 1010
+}

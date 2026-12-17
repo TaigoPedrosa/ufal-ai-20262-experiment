@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO EM FOCO: Novo preço: 80+12 = 92 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: o aumento não é 12, né? acho que é 15 reais\nTutor: Pense nisto: valor do aumento. Quanto dá?\nÚLTIMA FALA DO ALUNO: 12 reais\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 1\nHABILIDADE ANTERIOR: EF06MA13: Resolver e elaborar problemas que envolvam porcentagens, com base na ideia de proporcionalidade\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "Você encontrou corretamente o valor do aumento, então pode avançar para descobrir o novo preço.",
+  "fala": "Isso, o aumento é de R$ 12. Como você encontra o novo preço da camiseta?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 4429
+}

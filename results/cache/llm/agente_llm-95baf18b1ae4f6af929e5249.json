@@ -1,0 +1,40 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS DA SOLUÇÃO:\n- P1: Valor do aumento <<80*0.15=12>> (resultado 12)\n- P2: Novo preço <<80+12=92>> (resultado 92)\nESTADO: passo P1, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nFALA DO ALUNO: 'o aumento não é 12, né? acho que é 15 reais'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "hint",
+  "diagnostico": "porcentagem_sem_base",
+  "confianca": 0.98,
+  "fala": "Quanto representam 15% dos R$ 80 da camiseta?",
+  "justificativa": "O passo atual pede o valor do aumento. A fala nega 12 e afirma 15, tratando a porcentagem como valor absoluto. Como o erro ocorre no pump, avanço para hint; o histórico não aciona a regra de deslize.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado do passo atual."
+   },
+   {
+    "secao": "P3.7",
+    "trecho": "Um número citado para ser negado (\"não é 90, né?\") não é uma afirmação desse número."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.7",
+    "trecho": "Deslize: no pump, um erro de aluno com domínio estimado ≥ 0,85 (média suavizada do histórico, (acertos+1)/(registros+2)) recebe novo pump pedindo conferência, uma vez por passo."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   },
+   {
+    "secao": "P5.2",
+    "trecho": "porcentagem_sem_base: o valor afirmado é a porcentagem tomada como número absoluto, ou o acréscimo confundido com o valor final."
+   }
+  ]
+ },
+ "latencia_ms": 7868
+}

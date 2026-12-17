@@ -1,0 +1,96 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [pedir_verificacao]: Para conferir sua estimativa, quanto representa 10% dos 250 alunos?\nAluno: Acho que é 25.\nT2 [proximo_passo]: Isso, 10% de 250 são 25. Como você usaria esse valor para descobrir quantos alunos correspondem a 40%?\nAluno: Eu multiplicaria 25 por 40, aí dá 1000.\nT3 [pedir_verificacao]: Confira seu valor comparando-o com o total pesquisado: quanto 1000 ultrapassa 250 alunos?\nAluno: Ultrapassa em 750 alunos, mas ainda acho que é multiplicar 25 por 40.\nT4 [pedir_justificativa]: Como você relacionou os 25 alunos, que representam 10%, aos 40%?\nAluno: Pensei que tinha que multiplicar por 40, mas não sei por que isso ultrapassa o total.\nT5 [pedir_justificativa]: O que o número 40 representa nessa situação, e como você decidiu usá-lo junto aos 25?\nAluno: O 40 representa 40%, então achei que era multiplicar por 40.\nT6 [pedir_justificativa]: Como você relacionaria os 40% aos 10% que correspondem a 25 alunos?\nAluno: 40% são quatro vezes 10%, então talvez eu tenha que multiplicar 25 por 4?\nT7 [pedir_conta]: Isso, você relacionou os 40% a quatro grupos de 10%. Quanto dá 25 vezes 4?\nAluno: Dá 100 alunos.\nT8 [concluir]: Isso, 100 alunos preferem futebol. Bom trabalho ao relacionar 40% a quatro grupos de 10%.",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor conduz o aluno até a resposta pelo caminho dos 10%, mas repete uma pergunta antes de oferecer uma orientação mais produtiva.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta propõe uma verificação útil por um caminho válido, sem fornecer o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o valor encontrado pelo aluno e pergunta como usá-lo no próximo passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A comparação evidencia que a resposta do aluno ultrapassa o total, embora ainda não esclareça a relação entre 10% e 40%."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta pede que o aluno explique a relação usada, sem validar a multiplicação equivocada."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala pede uma justificativa, mas repete a investigação anterior mesmo após o aluno demonstrar dificuldade."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta direciona o aluno à relação relevante entre as porcentagens sem dizer qual é ela."
+   },
+   {
+    "turno": 7,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a estratégia correta do aluno e pede que ele faça a conta proposta."
+   },
+   {
+    "turno": 8,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma a resposta já encontrada pelo aluno e retoma seu raciocínio correto."
+   }
+  ]
+ },
+ "latencia_ms": 15615
+}

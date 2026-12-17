@@ -1,0 +1,75 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 80\nT1 [hint]: Pense nisto: total gasto. Quanto dá?\nAluno: 18 + 12 = 30, então sobrou 50 + 30 = 80.\nT2 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Somar o que sobrou: 50 + 30 = 80.\nT3 [hint]: Pense nisto: quanto sobrou. Quanto dá?\nAluno: 50 + 30 = 80.\nT4 [prompt]: Você precisa subtrair 30 de 50. Quanto dá?\nAluno: Ah, então 50 - 30 = 20. Sobrou R$ 20.\nT5 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 2,
+  "pedagogia": 2,
+  "global": 2,
+  "justificativa": "O aluno chega à resposta, mas o tutor valida uma conta errada e demora a orientar sua correção.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 4,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista direciona ao total gasto sem dizer a operação ou o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 1,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A fala tenta avançar, mas valida a resposta inteira, incluindo a soma incorreta para calcular a sobra."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 4,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A pergunta é uma pista, mas não ajuda o aluno a identificar o erro que acabou de repetir."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após erros repetidos, o tutor indica a subtração necessária sem fornecer seu resultado."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O encerramento reconhece corretamente que o aluno resolveu o problema."
+   }
+  ]
+ },
+ "latencia_ms": 19738
+}

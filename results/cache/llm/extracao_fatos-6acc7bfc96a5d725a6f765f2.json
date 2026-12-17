@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: Seria R$ 2, porque 20 é um quinto de 100.\nTutor: Isso, você relacionou R$ 20 a um quinto de R$ 100. Qual seria sua primeira conta para relacionar 15% ao preço de R$ 80?\nAluno: Talvez eu faça 15% de 80, mas não sei muito bem como calcular.\nTutor: Boa, essa é a ideia. Como você escreveria 15% em forma de número para montar essa conta com 80?\nFALA DO ALUNO: 'Acho que 15% vira 15, então seria 15 × 80? Confundi.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 15,
+    "trecho": "15%",
+    "negado": false
+   },
+   {
+    "valor": 15,
+    "trecho": "15",
+    "negado": false
+   },
+   {
+    "valor": 80,
+    "trecho": "80",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": true,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 2742
+}

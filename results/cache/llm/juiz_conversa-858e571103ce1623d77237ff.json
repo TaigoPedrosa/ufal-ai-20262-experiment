@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: o aumento não é 12, né? acho que é 15 reais\nT1 [pedir_justificativa]: Como você chegou a R$ 15? Que relação fez entre 15% e os R$ 80?\nAluno: 12 reais\nT2 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: então fica 92\nT3 [concluir]: Isso, o novo preço é R$ 92. Você pode dizer brevemente como descobriu esse valor?",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor investiga o raciocínio do aluno e o conduz pelos dois passos até a resposta, sem entregá-la antecipadamente.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo com uma pergunta clara."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor pede que o aluno justifique a hipótese de R$ 15, sem aceitá-la como correta nem revelar o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma corretamente o aumento informado pelo aluno e pergunta qual é o próximo passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta correta e pede uma explicação, embora a pergunta adicional prolongue o encerramento."
+   }
+  ]
+ },
+ "latencia_ms": 9553
+}

@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPRIMEIRA IDEIA: professor, vai ter jogo do CSA hoje?\nEQUÍVOCO: nenhum específico; você só está inseguro\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: professor, vai ter jogo do CSA hoje?\nTutor: Vamos voltar ao problema: Ana leu 3/4 de um livro com 240 páginas. O que precisamos descobrir primeiro?\nVocê: Acho que precisamos descobrir quanto é 3/4 de 240, mas não sei como.\nTutor: Se as 240 páginas fossem separadas igualmente em 4 partes, quantas páginas teria cada parte?\nVocê: Seriam 60 páginas em cada parte, né?\nTutor: Isso, são 60 páginas em cada parte. Como você descobriria quantas páginas há em 3 partes?\nVocê: Eu multiplicaria 60 por 3, mas fico meio confuso com essa conta.\nTutor: A ideia de usar 60 páginas por parte faz sentido. Que conta você escreveria para calcular as páginas de 3 partes?\nSua próxima fala:",
+ "saida": {
+  "fala": "Eu escreveria 60 vezes 3, que dá 180 páginas."
+ },
+ "latencia_ms": 906
+}

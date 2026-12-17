@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: 80\nTutor: Quais números representam os gastos de Pedro e qual representa o dinheiro que ele tinha antes?\nFALA DO ALUNO: '18 e 12 são os gastos, e 50 era o dinheiro que ele tinha antes.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 18,
+    "trecho": "18",
+    "negado": false
+   },
+   {
+    "valor": 12,
+    "trecho": "12",
+    "negado": false
+   },
+   {
+    "valor": 50,
+    "trecho": "50",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 4754
+}

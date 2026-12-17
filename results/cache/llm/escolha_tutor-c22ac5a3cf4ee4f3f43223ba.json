@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSO EM FOCO: Parte de R$ 15 por pessoa: 15/5 = 3 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: posso separar em 200 e 15 e dividir mais fácil\nTutor: Boa ideia. Faça essa conta: quanto dá?\nÚLTIMA FALA DO ALUNO: 200 dá 40\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "Você acertou a parte dos R$ 200, então pode avançar para dividir os R$ 15 restantes.",
+  "fala": "Isso, os R$ 200 divididos entre 5 dão R$ 40 por pessoa. Quanto fica para cada um dos R$ 15 restantes?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 16746
+}

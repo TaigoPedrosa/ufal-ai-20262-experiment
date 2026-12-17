@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSO EM FOCO: Alunos que preferem futebol: 250*0.4 = 100 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: dá 1000\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: porcentagem sem base: 1000 trata a porcentagem como número absoluto (P5.2); tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES LIBERADAS: pump, pedir_verificacao",
+ "saida": {
+  "intencao": "pedir_verificacao",
+  "justificativa": "Uma referência com uma porcentagem menor pode ajudar você a conferir se 1000 faz sentido.",
+  "fala": "Para conferir sua estimativa, quanto representa 10% dos 250 alunos?",
+  "resposta_esperada": 25
+ },
+ "latencia_ms": 2100
+}

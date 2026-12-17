@@ -1,0 +1,34 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nCONVERSA RECENTE:\nAluno: Ainda acho que dá 20, porque tava usando os 200 de base.\nTutor: Como o desconto é calculado sobre R$ 220, fazemos 220 × 0,1 = R$ 22. Repita esse valor para o desconto.\nAluno: O desconto é de R$ 22.\nTutor: Isso mesmo, o desconto é de R$ 22. Qual é o preço final depois de descontar esse valor dos R$ 220?\nFALA DO ALUNO: 'Fica R$ 198.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 198,
+   "trecho": "Fica R$ 198.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 198,
+    "trecho": "Fica R$ 198.",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 220,
+    "operacao": "-",
+    "b": 22,
+    "resultado": 198,
+    "trecho": "Fica R$ 198."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2719
+}

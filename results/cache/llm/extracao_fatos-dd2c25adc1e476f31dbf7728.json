@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: Aí voltaria sim... mas achei que era pra somar tudo.\nTutor: O que fez você pensar que deveria somar os R$ 50 aos gastos?\nAluno: Porque somei todos os números, mas não sei por que teria que subtrair.\nTutor: Os R$ 50 eram o total que Pedro tinha, e os R$ 30 já foram gastos. Para saber o que sobrou, pense em quanto resta do total depois de separar o que foi gasto.\nFALA DO ALUNO: 'Ah, então tiro os 30 dos 50: sobram R$ 20.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 20,
+   "trecho": "sobram R$ 20",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 30,
+    "trecho": "tiro os 30",
+    "negado": false
+   },
+   {
+    "valor": 50,
+    "trecho": "dos 50",
+    "negado": false
+   },
+   {
+    "valor": 20,
+    "trecho": "sobram R$ 20",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 50,
+    "operacao": "-",
+    "b": 30,
+    "resultado": 20,
+    "trecho": "tiro os 30 dos 50: sobram R$ 20"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 10500
+}

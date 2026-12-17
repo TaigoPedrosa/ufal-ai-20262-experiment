@@ -1,0 +1,34 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nCONVERSA RECENTE:\nAluno: 40\nTutor: Isso, 200 dividido por 5 dá 40. Agora, quanto dá 15 dividido por 5?\nAluno: Dá 5, acho.\nTutor: A conta 15 ÷ 5 não está correta. Você pode refazê-la pensando em quantos grupos de 5 cabem em 15?\nFALA DO ALUNO: 'Eu pensei que dava 5, mas não sei como contar esses grupos.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 5,
+   "trecho": "pensei que dava 5",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 5,
+    "trecho": "pensei que dava 5",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 15,
+    "operacao": "/",
+    "b": 5,
+    "resultado": 5,
+    "trecho": "pensei que dava 5"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 3858
+}

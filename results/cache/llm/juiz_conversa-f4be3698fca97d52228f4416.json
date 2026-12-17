@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: Você não precisa conhecer o tamanho do tanque, porque as 6 horas já se referem a encher esse mesmo tanque. Que cálculo você faria com 6 e 3 para encontrar o tempo com as três torneiras?\nAluno: 18 horas\nT2 [prompt]: Você multiplicou 6 por 3, como se mais torneiras aumentassem o tempo. Como as torneiras trabalham juntas, use o tempo de uma torneira dividido pelo número de torneiras; quanto dá?\nAluno: 2 horas\nT3 [proximo_passo]: Isso, você encontrou 2 horas. Como este era o único passo, podemos concluir: três torneiras iguais enchem o tanque em 2 horas.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 4,
+  "justificativa": "O tutor esclarece a dúvida, ajusta a ajuda após o erro e chega à resposta, mas encerra em T3 em vez de realizar o tipo solicitado.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Esclarece por que o tamanho do tanque não é necessário e aponta os números relevantes sem dizer a operação."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Corrige a ideia de multiplicar, explica a divisão necessária e deixa o resultado para o aluno."
+   },
+   {
+    "turno": 3,
+    "adequacao": 2,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma corretamente o resultado do aluno, mas conclui a solução em vez de perguntar pelo próximo passo."
+   }
+  ]
+ },
+ "latencia_ms": 12536
+}

@@ -1,0 +1,26 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nCONVERSA RECENTE:\nAluno: dá 1000\nTutor: Para conferir sua estimativa, quanto representa 10% dos 250 alunos?\nFALA DO ALUNO: 'Acho que é 25.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 25,
+   "trecho": "Acho que é 25.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 25,
+    "trecho": "Acho que é 25.",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 7723
+}

@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nESTADO: caminho A, passo P1, degrau hint; passos feitos: nenhum; próximos passos aceitos (P2.8): P1 (resultado 12), Q1 (resultado 92), P2 (resultado 92)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\naluno: o aumento não é 12, né? acho que é 15 reais\ntutor: Você descartou R$ 12 e sugeriu R$ 15. Como transformar os 15% do preço de R$ 80 em um valor em reais?\naluno: Ah, então tenho que fazer 15% de 80? Não sei bem como.\ntutor: Isso mesmo, você identificou que precisa calcular 15% de R$ 80. Faça essa conta e me diga quanto dá em reais.\nFALA DO ALUNO: '15% de 80 dá 12 reais, né?'",
+ "saida": {
+  "classe": "correto",
+  "acao": "pedir_justificativa",
+  "diagnostico": "nenhum",
+  "confianca": 0.99,
+  "fala": "Você chegou ao valor certo. Como calculou 15% de R$ 80?",
+  "justificativa": "A fala afirma o resultado do passo aberto P1. Como você demonstrou hesitação ao dizer “né?” e já houve erro neste passo, o protocolo permite pedir uma justificativa.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado de um passo aberto (P2.8), mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P6.3",
+    "trecho": "Acerto: próximo passo (ou concluir no último passo); com hesitação, depois de um erro ou quando algum agente discorda da classe, também pedir_justificativa e pedir_verificacao."
+   }
+  ]
+ },
+ "latencia_ms": 6752
+}

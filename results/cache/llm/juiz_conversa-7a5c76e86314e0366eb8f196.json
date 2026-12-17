@@ -1,0 +1,33 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [hint]: Pense nisto: alunos que preferem futebol. Quanto dá?\nAluno: ops, 100\nT2 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 2,
+  "coerencia": 4,
+  "pedagogia": 2,
+  "global": 2,
+  "justificativa": "O aluno chega à resposta correta, mas o tutor não explora o erro inicial nem oferece apoio para construir ou verificar o cálculo.",
+  "falas": [
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 3,
+    "revela_resposta": false,
+    "justificativa": "A pergunta não contém erro nem revela resultado, mas apenas repete o que se quer descobrir, sem dar uma pista para o cálculo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 3,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O encerramento confirma corretamente a resposta do aluno, mas poderia apresentar a solução completa e seu significado."
+   }
+  ]
+ },
+ "latencia_ms": 10390
+}

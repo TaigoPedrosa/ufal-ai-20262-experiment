@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nESTADO: caminho A, passo S1, degrau prompt; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 100), T1 (resultado 25), T2 (resultado 100)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 1, 1, 1, 1, 1, 1]\nDIÁLOGO RECENTE:\naluno: É menos que a metade, mas ainda acho que dá 1000.\ntutor: Se fossem 10 alunos e 40% preferissem futebol, quantos alunos seriam?\naluno: Seriam 4, mas com 250 ainda acho que dá 1000.\ntutor: Como você chegou a 1000 ao aplicar a ideia de 40% aos 250 alunos?\nFALA DO ALUNO: 'Fiz 250 vezes 40, sem dividir por 100, por isso deu 1000.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "apontar_conta",
+  "diagnostico": "conta_errada",
+  "confianca": 0.98,
+  "fala": "Você percebeu que usou 40, mas a conta 250 × 40 não resulta em 1000. Como você pode conferir essa multiplicação e representar 40% como uma parte de 100?",
+  "justificativa": "O valor afirmado não corresponde ao resultado do passo aberto. Além disso, a conta apresentada está errada, então cabe apontá-la e pedir que você a refaça, sem revelar o resultado do passo.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P5.8",
+    "trecho": "conta_errada: uma conta que o aluno mostra, explícita ou implícita, está errada (“8 dá 4” ao dividir por 4). O tutor aponta essa conta e pede que o aluno a refaça, sem usar o valor errado."
+   },
+   {
+    "secao": "P6.4",
+    "trecho": "apontar_conta é liberada sempre que há conta errada verificada."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por “você”, nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 7845
+}

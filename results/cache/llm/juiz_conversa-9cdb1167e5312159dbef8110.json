@@ -1,0 +1,42 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nPASSOS:\n- A1: Custo total dos casacos <<200+250=450>>\n- A2: Lucro de 20% sobre o custo <<450*0.2=90>>\n- B1: Lucro do casaco de R$ 200 <<200*0.2=40>>\n- B2: Lucro do casaco de R$ 250 <<250*0.2=50>>\n- B3: Lucro total <<40+50=90>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os custos e tirar 20%): A1 → A2\n- B (lucro de cada casaco e somar): B1 → B2 → B3\n- C (lucro de cada casaco, na outra ordem, e somar): B2 → B1 → B3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: Primeiro somo os preços: 450\nT1 [proximo_passo]: Muito bem! Qual é o próximo passo para encontrar o lucro de 20% sobre os R$ 450?\nAluno: 20% de 450 dá 90\nT2 [concluir]: Parabéns, você resolveu o problema! Miguel lucrou R$ 90 no total.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor acompanha o caminho escolhido pelo aluno, confirma os acertos e encerra após o aluno encontrar a resposta.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece a soma correta e pergunta pelo próximo passo sem revelar o lucro."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra corretamente, confirmando o resultado que o aluno já havia encontrado."
+   }
+  ]
+ },
+ "latencia_ms": 5086
+}

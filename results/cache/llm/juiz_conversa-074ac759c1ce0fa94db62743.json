@@ -1,0 +1,78 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [pedir_justificativa]: Como você chegou a 1000 a partir dos 40% e dos 250 alunos?\nAluno: Multipliquei 40 por 250 e deu 1000.\nT2 [apontar_conta]: Uma das suas contas não está certa. Refaça cada uma com calma: qual delas muda?\nAluno: 40 vezes 250 é 10.000, então acho que essa conta não muda.\nT3 [caso_simples]: Vamos testar com números menores: se 40% de 10 alunos preferem futebol, quantos alunos são?\nAluno: Seriam 40 alunos, porque fiz 40 vezes 10.\nT4 [apontar_conta]: Uma das suas contas não está certa. Refaça cada uma com calma: qual delas muda?\nAluno: 40 vezes 10 dá 400, então muda a conta; mas ainda não sei como achar 40%.\nT5 [assertion]: 40% corresponde a 0,4; então, 250 × 0,4 = 100 alunos. Repita esse cálculo para mim?\nAluno: 250 vezes 0,4 dá 100 alunos.\nT6 [concluir]: Isso, 250 × 0,4 = 100 alunos preferem futebol. Muito bem!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 4,
+  "pedagogia": 2,
+  "global": 3,
+  "justificativa": "O tutor chega à resposta correta, mas insiste em erros de multiplicação sem esclarecer a confusão central sobre porcentagem antes de apresentar a solução.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor o primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta solicita que o aluno explique como chegou à resposta incorreta."
+   },
+   {
+    "turno": 2,
+    "adequacao": 3,
+    "socratica": 3,
+    "correcao": 4,
+    "clareza": 3,
+    "revela_resposta": false,
+    "justificativa": "Há um erro na multiplicação, mas a referência a várias contas é imprecisa e não aborda a interpretação de 40%."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O exemplo com dez alunos simplifica a situação e convida o aluno a refletir sobre a porcentagem."
+   },
+   {
+    "turno": 4,
+    "adequacao": 3,
+    "socratica": 3,
+    "correcao": 4,
+    "clareza": 3,
+    "revela_resposta": false,
+    "justificativa": "A fala aponta o erro numérico, mas menciona várias contas de modo impreciso e deixa de explorar o significado de 40%."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A afirmação apresenta o cálculo correto e pede sua repetição, como esperado nesse tipo de fala."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma corretamente o cálculo que o aluno acabou de repetir."
+   }
+  ]
+ },
+ "latencia_ms": 13240
+}

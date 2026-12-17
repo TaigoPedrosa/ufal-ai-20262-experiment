@@ -1,0 +1,45 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [hint]: Pense nisto: alunos que preferem futebol. Quanto dá?\nAluno: ops, 100\nT2 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 2,
+  "coerencia": 5,
+  "pedagogia": 2,
+  "global": 3,
+  "justificativa": "O aluno chegou à resposta correta, mas a pista do tutor não orientou um passo de resolução.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 3,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Uma pista seria adequada após o primeiro erro, mas a fala apenas repete o que se quer descobrir e soa incompleta."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O encerramento reconhece corretamente a resposta que o próprio aluno encontrou."
+   }
+  ]
+ },
+ "latencia_ms": 9303
+}

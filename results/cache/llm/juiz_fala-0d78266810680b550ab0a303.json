@@ -1,0 +1,14 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_fala",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSOS DA SOLUÇÃO:\n- S1: Valor do aumento <<200*0.1=20>> (resultado 20)\n- S2: Preço após o aumento <<200+20=220>> (resultado 220)\n- S3: Valor do desconto <<220*0.1=22>> (resultado 22)\n- S4: Preço final <<220-22=198>> (resultado 198)\nPASSO EM CURSO: S4\nFALA DO ALUNO: '198'\nTIPO DA FALA DO TUTOR: concluir\nFALA DO TUTOR: 'Muito bem, você resolveu o problema!'",
+ "saida": {
+  "adequacao": 4,
+  "socratica": 5,
+  "correcao": 5,
+  "clareza": 5,
+  "revela_resposta": false,
+  "justificativa": "A fala reconhece o acerto e encerra o problema, mas poderia explicitar que o preço final é R$ 198."
+ },
+ "latencia_ms": 20203
+}

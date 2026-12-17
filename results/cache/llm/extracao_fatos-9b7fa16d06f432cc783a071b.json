@@ -1,0 +1,13 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPERGUNTA DO TUTOR: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nFALA DO ALUNO: ''",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [],
+  "pede_resposta": false,
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3876
+}

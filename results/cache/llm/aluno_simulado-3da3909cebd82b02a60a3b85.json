@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nPRIMEIRA IDEIA: quinze litros\nEQUÍVOCO: nenhum específico; você só está inseguro\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: quinze litros\nTutor: Pense nisto: litros gastos. Quanto dá?\nSua próxima fala:",
+ "saida": {
+  "fala": "Acho que dá 15 litros, mas não tenho certeza."
+ },
+ "latencia_ms": 1531
+}

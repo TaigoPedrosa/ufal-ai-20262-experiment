@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nCONVERSA RECENTE:\nAluno: volta pra 200, né? sobe 10 e desce 10\nTutor: Os 10% do aumento são calculados sobre o preço inicial. Quanto representa essa parte de R$ 200?\nFALA DO ALUNO: '10% de 200 dá 20 reais.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 20,
+   "trecho": "10% de 200 dá 20 reais.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 10,
+    "trecho": "10% de 200 dá 20 reais.",
+    "negado": false
+   },
+   {
+    "valor": 200,
+    "trecho": "10% de 200 dá 20 reais.",
+    "negado": false
+   },
+   {
+    "valor": 20,
+    "trecho": "10% de 200 dá 20 reais.",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 200,
+    "operacao": "*",
+    "b": 0.1,
+    "resultado": 20,
+    "trecho": "10% de 200 dá 20 reais."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 4794
+}

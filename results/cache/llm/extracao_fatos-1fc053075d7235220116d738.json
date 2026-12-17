@@ -1,0 +1,40 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nCONVERSA RECENTE:\nAluno: (silêncio)\nTutor: Tudo bem começar com calma. O que você poderia fazer para repartir R$ 168 igualmente entre os quatro amigos?\nAluno: Acho que tenho que dividir 168 por 4, mas não sei fazer.\nTutor: Boa, você identificou a divisão. Qual seria a primeira conta para começar a calcular 168 dividido por 4?\nFALA DO ALUNO: 'Posso começar dividindo 16 por 4, que dá 4?'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 16,
+    "trecho": "16",
+    "negado": false
+   },
+   {
+    "valor": 4,
+    "trecho": "4",
+    "negado": false
+   },
+   {
+    "valor": 4,
+    "trecho": "4",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 16,
+    "operacao": "/",
+    "b": 4,
+    "resultado": 4,
+    "trecho": "dividindo 16 por 4, que dá 4"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3858
+}

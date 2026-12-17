@@ -1,0 +1,34 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nCONVERSA RECENTE:\nAluno: 20\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nAluno: 220\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: '22'",
+ "saida": {
+  "resposta_final": {
+   "valor": 22,
+   "trecho": "22",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 22,
+    "trecho": "22",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 220,
+    "operacao": "*",
+    "b": 0.1,
+    "resultado": 22,
+    "trecho": "22"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 11748
+}

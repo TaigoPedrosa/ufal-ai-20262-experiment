@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nTIPO DA FALA: proximo_passo\nPASSO: Lucro de 20% sobre o custo <<450*0.2=90>> (resultado 90, só pode aparecer na assertion)\nÚLTIMA FALA DO ALUNO: 'Primeiro somo os preços: 450'",
+ "saida": {
+  "fala": "Muito bem! Qual é o próximo passo para encontrar o lucro de 20% sobre os R$ 450?"
+ },
+ "latencia_ms": 6640
+}

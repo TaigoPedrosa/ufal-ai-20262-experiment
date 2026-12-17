@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSO EM FOCO: Páginas em 3/4 do livro: 60*3 = 180 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: professor, vai ter jogo do CSA hoje?\nTutor: Vamos voltar ao problema: Ana leu 3/4 de um livro com 240 páginas. O que precisamos descobrir primeiro?\nAluno: Acho que precisamos descobrir quanto é 3/4 de 240, mas não sei como.\nTutor: Se as 240 páginas fossem separadas em 4 partes iguais, quantas páginas ficariam em cada parte?\nÚLTIMA FALA DO ALUNO: Seriam 60 páginas em cada parte, né?\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 1\nINTENÇÕES JÁ USADAS NESTE PASSO: hint\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao, repetir_passo\nA TENTATIVA ANTERIOR VIOLOU: P4.1: revela o resultado 60 do passo S1",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "Você acertou que cada uma das 4 partes tem 60 páginas, então pode avançar para descobrir o total lido.",
+  "fala": "Isso, são 60 páginas em cada parte. Como Ana leu 3 partes, qual conta mostra quantas páginas ela leu?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3199
+}

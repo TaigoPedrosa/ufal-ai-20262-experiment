@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSO EM FOCO: Ração já servida: 15+25 = 40 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Achei que eram 3 copos em cada refeição, por isso fiz 60 vezes 3.\nTutor: Os 3 copos são para o dia inteiro, não para cada refeição. Como você pode considerar esses 3 copos para as 20 galinhas?\nAluno: Então são 20 vezes 3, que dá 60 copos no dia?\nTutor: Isso, são 60 copos no dia. Sabendo que já foram servidos 15 de manhã e 25 à tarde, quantos copos faltam para completar o total?\nAluno: Faltam 60 menos 15 menos 25, então 20 copos.\nTutor: Como você considerou os copos servidos de manhã e à tarde na sua conta?\nÚLTIMA FALA DO ALUNO: Subtraí os 15 da manhã e os 25 da tarde do total de 60 copos.\nAVALIAÇÃO DO SISTEMA: parcial; equívoco: resultado intermediário: 60 é o resultado do passo S1 (P5.3); tentativas neste passo: 1\nINTENÇÕES LIBERADAS: hint, prompt, caso_simples, retomar_prerequisito",
+ "saida": {
+  "intencao": "hint",
+  "justificativa": "O aluno explicou que subtraiu as duas quantidades do total; agora convém guiá-lo a encontrar primeiro o total já servido.",
+  "fala": "Para descobrir quantos copos já foram servidos, como você pode juntar as quantidades da manhã e da tarde?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2757
+}

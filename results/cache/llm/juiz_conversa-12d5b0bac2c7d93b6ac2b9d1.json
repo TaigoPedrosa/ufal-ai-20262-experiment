@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: o aumento não é 12, né? acho que é 15 reais\nT1 [pedir_justificativa]: Como você relacionou os 15% ao preço de R$ 80 para chegar a R$ 15?\nAluno: 12 reais\nT2 [proximo_passo]: Isso, o aumento é R$ 12. Como você encontra o novo preço a partir dos R$ 80 e desse aumento?\nAluno: então fica 92\nT3 [concluir]: Isso, o novo preço é R$ 92. O que você aprendeu sobre calcular um aumento percentual?",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor questiona o erro sem validá-lo e acompanha o aluno até a resposta correta.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta pede que o aluno justifique os R$ 15, sem aceitar esse valor como correto."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o aumento informado pelo aluno e pergunta como encontrar o novo preço."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta correta, mas acrescenta uma pergunta reflexiva em vez de apenas encerrar."
+   }
+  ]
+ },
+ "latencia_ms": 8370
+}

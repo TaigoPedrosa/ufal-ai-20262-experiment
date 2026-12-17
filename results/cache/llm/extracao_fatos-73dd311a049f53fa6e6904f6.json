@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nCONVERSA RECENTE:\nAluno: Não sei, depende do tamanho do tanque.\nTutor: Uma fração pode representar uma parte do tanque inteiro sem sabermos seu tamanho físico; podemos chamar o tanque todo de 1. Se essa parte é preenchida igualmente ao longo de 6 horas, que fração do tanque corresponde a 1 hora?\nAluno: Ainda acho que depende do tamanho, mas talvez seja um sexto do tanque.\nTutor: Isso mesmo: uma torneira enche um sexto do tanque por hora, sem precisar saber seu tamanho físico. Como três torneiras iguais trabalham juntas, o tempo fica dividido entre elas; que conta representa isso?\nFALA DO ALUNO: 'Seria 6 vezes 3? Aí dá 18 horas, mas isso parece mais devagar.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 18,
+   "trecho": "Aí dá 18 horas",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 6,
+    "trecho": "6 vezes 3",
+    "negado": false
+   },
+   {
+    "valor": 3,
+    "trecho": "6 vezes 3",
+    "negado": false
+   },
+   {
+    "valor": 18,
+    "trecho": "18 horas",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 6,
+    "operacao": "*",
+    "b": 3,
+    "resultado": 18,
+    "trecho": "Aí dá 18 horas"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 2807
+}

@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nCONVERSA RECENTE:\nAluno: quinze litros\nTutor: Isso, são 15 litros. Como você pode usar o preço de R$ 6 por litro para descobrir o custo da viagem?\nAluno: Multiplico 15 por 6, acho que dá 90 reais.\nTutor: Como você pode conferir esse custo dividindo o valor que encontrou pelo preço de cada litro?\nFALA DO ALUNO: 'Dividindo 90 por 6 dá 15 litros, então parece certo.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 15,
+   "trecho": "Dividindo 90 por 6 dá 15 litros",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 90,
+    "trecho": "90",
+    "negado": false
+   },
+   {
+    "valor": 6,
+    "trecho": "6",
+    "negado": false
+   },
+   {
+    "valor": 15,
+    "trecho": "15 litros",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 90,
+    "operacao": "/",
+    "b": 6,
+    "resultado": 15,
+    "trecho": "Dividindo 90 por 6 dá 15 litros"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 3060
+}

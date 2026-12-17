@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nESTADO: caminho A, passo S2, degrau pump; passos feitos: S1; próximos passos aceitos (P2.8): S2 (resultado 40), S3 (resultado 20)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\naluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\ntutor: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: 'Agora tenho que subtrair os 15 da manhã e os 25 da tarde de 180?'",
+ "saida": {
+  "classe": "estrategia",
+  "acao": "pedir_conta",
+  "diagnostico": "indeterminado",
+  "confianca": 0.99,
+  "fala": "Você propõe descontar do total os copos já servidos. Faça a conta que sugeriu, 180 − 15 − 25, e me diga quanto dá.",
+  "justificativa": "Você propôs um procedimento sem afirmar um resultado, então a fala é uma estratégia. Pelo protocolo, devo pedir que você faça a conta proposta, sem subir o degrau.",
+  "citacoes": [
+   {
+    "secao": "P3.9",
+    "trecho": "Estratégia: a fala propõe como calcular (\"posso separar em 160 e 8 e dividir\") sem afirmar um resultado."
+   },
+   {
+    "secao": "P2.9",
+    "trecho": "Estratégia: quando o aluno propõe como fazer o passo, o tutor pede que ele faça a conta proposta (ação pedir_conta), sem subir de degrau, como no pump do MWPTutor (§4.4)."
+   }
+  ]
+ },
+ "latencia_ms": 7085
+}

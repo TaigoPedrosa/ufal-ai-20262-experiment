@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPRIMEIRA IDEIA: (não sabe por onde começar)\nEQUÍVOCO: nenhum específico; você só está inseguro\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: \nTutor: Pense nisto: valor por pessoa. Quanto dá?\nSua próxima fala:",
+ "saida": {
+  "fala": "Acho que dá R$ 42 pra cada um."
+ },
+ "latencia_ms": 2024
+}

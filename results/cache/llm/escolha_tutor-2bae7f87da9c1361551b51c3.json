@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSO EM FOCO: Tempo com 3 torneiras: 6/3 = 2 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Se tem 3 torneiras, acho que demora 18 horas, porque multiplica por 3.\nTutor: Como você pensou para concluir que as 3 torneiras demorariam 18 horas?\nAluno: Pensei que mais torneiras multiplicam o tempo, então fiz 6 vezes 3.\nTutor: O que acontece com o trabalho de cada torneira quando as três funcionam ao mesmo tempo? Como isso sustenta a ideia de que o tempo aumenta?\nAluno: Cada uma faz sua parte, mas achei que o tempo aumenta porque tem três torneiras.\nTutor: As três torneiras trabalham juntas no mesmo tanque; pense em repartir igualmente entre elas as 6 horas que uma torneira levaria. Quanto tempo isso dá?\nÚLTIMA FALA DO ALUNO: Dá 2 horas, mas ainda acho estranho, porque mais torneiras deveriam aumentar o tempo.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 2\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, pedir_justificativa, pedir_justificativa, prompt\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "Você acertou, mas ainda expressa dúvida sobre a relação entre mais torneiras e o tempo; vale consolidar o raciocínio.",
+  "fala": "Como você explicaria por que as três torneiras juntas podem terminar em menos tempo, mesmo cada uma fazendo apenas parte do trabalho?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 4088
+}

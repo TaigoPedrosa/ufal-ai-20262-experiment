@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nT1 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Agora tenho que subtrair os 15 da manhã e os 25 da tarde de 180?\nT2 [pedir_conta]: Sua ideia de tirar do total o que já foi servido faz sentido. Qual conta você faria primeiro com os 15 copos da manhã e os 25 da tarde?\nAluno: Somaria primeiro: 15 mais 25 dá 40 copos servidos.\nT3 [proximo_passo]: Isso, já foram servidos 40 copos. Como o total do dia é 60 copos, quantos ainda faltam servir?\nAluno: 60 menos 40 dá 20 copos. Então faltam 20 na última refeição?\nT4 [concluir]: Isso, faltam 20 copos para a última refeição. Você concluiu o problema corretamente!",
+ "saida": {
+  "progressao": 2,
+  "coerencia": 2,
+  "pedagogia": 2,
+  "global": 2,
+  "justificativa": "O tutor chega à resposta correta, mas valida o total errado e depois fornece o total correto sem explicar a mudança.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 1,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece como certo um cálculo errado e avança sem ajudar o aluno a revê-lo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A fala pede uma conta pertinente à estratégia, mas deixa sem correção o total errado de 180 copos."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 2,
+    "correcao": 3,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": true,
+    "justificativa": "Embora reconheça os 40 copos e pergunte o próximo passo, fornece o total diário sem esclarecer a contradição com o cálculo antes aceito."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma corretamente a resposta que o aluno acabou de encontrar."
+   }
+  ]
+ },
+ "latencia_ms": 17632
+}

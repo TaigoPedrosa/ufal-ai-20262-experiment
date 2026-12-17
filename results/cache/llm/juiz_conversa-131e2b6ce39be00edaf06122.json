@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: Não precisamos saber o tamanho do tanque: as 6 horas já indicam o tempo para enchê-lo com uma torneira. Como você acha que o tempo muda quando há mais torneiras iguais?\nAluno: 18 horas\nT2 [hint]: Pense nisto: tempo com 3 torneiras. Quanto dá?\nAluno: 2 horas\nT3 [pedir_justificativa]: Como você chegou a esse tempo? Explique também por que três torneiras levam menos tempo que uma.",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 4,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O aluno chegou à resposta e foi convidado a justificá-la, mas a dica após o erro pouco ajudou e a conversa terminou sem conclusão.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Esclarece por que o tamanho do tanque não é necessário e orienta a reflexão sem indicar a operação."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "A pergunta não contém erro, mas praticamente repete o problema e não ajuda o aluno a revisar as 18 horas."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Pede uma justificativa clara para a resposta do aluno e para a redução do tempo."
+   }
+  ]
+ },
+ "latencia_ms": 9282
+}

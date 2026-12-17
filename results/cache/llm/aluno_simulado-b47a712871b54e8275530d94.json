@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPRIMEIRA IDEIA: professor, vai ter jogo do CSA hoje?\nEQUÍVOCO: nenhum específico; você só está inseguro\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: professor, vai ter jogo do CSA hoje?\nTutor: Não sei se vai ter jogo hoje. Vamos voltar ao problema: qual deve ser o próximo passo para descobrir quantas páginas correspondem a 1/4 do livro?\nVocê: Dividir as 240 páginas por 4, né?\nTutor: Isso mesmo, você identificou a conta para encontrar 1/4 do livro. Quanto dá 240 dividido por 4?\nVocê: Dá 60 páginas?\nTutor: Isso, você encontrou quantas páginas correspondem a 1/4 do livro. Como você pode usar esse valor para descobrir quantas páginas correspondem a 3/4?\nSua próxima fala:",
+ "saida": {
+  "fala": "Multiplica 60 por 3, então ela leu 180 páginas?"
+ },
+ "latencia_ms": 1954
+}

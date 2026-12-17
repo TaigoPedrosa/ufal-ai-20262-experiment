@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSO EM FOCO: Ração da última refeição: 60-40 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Então são 20 vezes 3, que dá 60 copos no dia?\nTutor: Isso, são 60 copos no dia. Sabendo que já foram servidos 15 de manhã e 25 à tarde, quantos copos faltam para completar o total?\nAluno: Faltam 60 menos 15 menos 25, então 20 copos.\nTutor: Como você considerou os copos servidos de manhã e à tarde na sua conta?\nAluno: Subtraí os 15 da manhã e os 25 da tarde do total de 60 copos.\nTutor: Para descobrir quantos copos já foram servidos, como você pode juntar as quantidades da manhã e da tarde?\nÚLTIMA FALA DO ALUNO: Somando 15 com 25, já foram servidos 40 copos.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 2\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "O aluno identificou corretamente que já foram servidos 40 copos, então pode avançar para descobrir quantos faltam.",
+  "fala": "Isso, já foram servidos 40 copos. Quantos faltam para completar os 60 copos do dia?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2431
+}

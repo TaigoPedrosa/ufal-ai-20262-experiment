@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Valor do aumento: 80*0.15=12 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Novo preço: 80+12 = 92 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Não sei direito... faço 15 dividido por 100 e depois multiplico por 80?\nTutor: Essa estratégia faz sentido. Quanto dá 15 dividido por 100?\nAluno: Dá 0,15, né?\nTutor: Certo, 15 dividido por 100 dá 0,15. Qual conta você faria agora para relacionar essa parte aos R$ 80?\nAluno: Multiplico 0,15 por 80, mas acho que ainda dá R$ 15.\nTutor: A conta 0,15 × 80 = 15 não está correta. Refaz essa multiplicação com cuidado: quanto dá?\nÚLTIMA FALA DO ALUNO: Dá 12, então o aumento é R$ 12.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 3\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa, prompt, pedir_conta, pedir_conta, apontar_conta\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao, repetir_passo\nA TENTATIVA ANTERIOR VIOLOU: P4.1: revela o resultado 12 do passo P1",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "O enunciado pede para permanecer neste passo, e vale consolidar a multiplicação após o erro anterior.",
+  "fala": "Como você calculou 0,15 vezes 80 para chegar a esse valor?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2960
+}

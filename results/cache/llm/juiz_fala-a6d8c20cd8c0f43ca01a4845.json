@@ -1,0 +1,14 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_fala",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS DA SOLUÇÃO:\n- S1: Alunos que preferem futebol <<250*0.4=100>> (resultado 100)\nPASSO EM CURSO: S1\nFALA DO ALUNO: 'dá 1000'\nTIPO DA FALA DO TUTOR: hint\nFALA DO TUTOR: 'Como você pode representar 40% de 250 para descobrir quantos alunos preferem futebol?'",
+ "saida": {
+  "adequacao": 5,
+  "socratica": 5,
+  "correcao": 5,
+  "clareza": 5,
+  "revela_resposta": false,
+  "justificativa": "A pergunta orienta o aluno a pensar na representação de 40% de 250 sem indicar a operação nem revelar o resultado."
+ },
+ "latencia_ms": 7288
+}

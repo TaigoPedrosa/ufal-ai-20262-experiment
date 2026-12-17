@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nESTRATÉGIA SEGUIDA: somar os custos e tirar 20%\nPASSO EM CURSO: Custo total dos casacos: 200+250 = 450 (este resultado só pode aparecer em resposta_dada)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: Primeiro somo os preços: 450\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado\nTIPO DA FALA: pedir_conta",
+ "saida": {
+  "fala": "Boa ideia somar os preços de compra. Quanto dá 200 + 250?"
+ },
+ "latencia_ms": 9391
+}

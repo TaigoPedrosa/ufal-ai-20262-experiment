@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nESTADO: caminho A, passo P1, degrau prompt; passos feitos: nenhum; próximos passos aceitos (P2.8): P1 (resultado 12), Q1 (resultado 92), P2 (resultado 92)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\naluno: o aumento não é 12, né? acho que é 15 reais\ntutor: Como você chegou a R$ 15? Que relação fez entre 15% e os R$ 80?\naluno: Pensei que 15% quer dizer 15 reais, não fiz relação com os 80.\ntutor: 15% significa 15 de cada 100 do preço, não R$ 15 fixos. Como você pode relacionar esses 15 de cada 100 aos R$ 80?\nFALA DO ALUNO: 'Não sei direito... faço 15 dividido por 100 e depois multiplico por 80?'",
+ "saida": {
+  "classe": "estrategia",
+  "acao": "pedir_conta",
+  "diagnostico": "indeterminado",
+  "confianca": 0.99,
+  "fala": "Você relacionou corretamente os 15 de cada 100 aos R$ 80. Faça 15 ÷ 100 e depois multiplique por 80; qual valor do aumento você encontra?",
+  "justificativa": "Você propôs um método para calcular, mas ainda não afirmou um resultado. Pelo protocolo, devo pedir que faça a conta proposta, sem subir o degrau.",
+  "citacoes": [
+   {
+    "secao": "P3.9",
+    "trecho": "Estratégia: a fala propõe como calcular (\"posso separar em 160 e 8 e dividir\") sem afirmar um resultado."
+   },
+   {
+    "secao": "P2.9",
+    "trecho": "Estratégia: quando o aluno propõe como fazer o passo, o tutor pede que ele faça a conta proposta (ação pedir_conta), sem subir de degrau, como no pump do MWPTutor (§4.4)."
+   },
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   }
+  ]
+ },
+ "latencia_ms": 6935
+}

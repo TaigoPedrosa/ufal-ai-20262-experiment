@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nCONVERSA RECENTE:\nAluno: mas qual é o tamanho do tanque?\nTutor: O tamanho não foi informado, mas não precisamos dele. Com três torneiras iguais funcionando ao mesmo tempo, o tanque enche mais rápido ou mais devagar?\nAluno: Mais rápido, mas ainda preciso saber o tamanho do tanque pra calcular.\nTutor: Você pode imaginar o tanque como 1 tanque: três torneiras iguais fazem juntas três vezes o trabalho por hora, então levam um terço do tempo de uma torneira. Que cálculo representa essa relação?\nFALA DO ALUNO: 'Então faço 6 vezes 3? Dá 18 horas?'",
+ "saida": {
+  "resposta_final": {
+   "valor": 18,
+   "trecho": "Dá 18 horas?",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 6,
+    "trecho": "6 vezes 3",
+    "negado": false
+   },
+   {
+    "valor": 3,
+    "trecho": "6 vezes 3",
+    "negado": false
+   },
+   {
+    "valor": 18,
+    "trecho": "Dá 18 horas?",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 6,
+    "operacao": "*",
+    "b": 3,
+    "resultado": 18,
+    "trecho": "6 vezes 3? Dá 18 horas?"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 2446
+}

@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nCONVERSA RECENTE:\nAluno: Acho que é 25.\nTutor: Isso, 10% de 250 são 25. Como você usaria esse valor para descobrir quantos alunos correspondem a 40%?\nAluno: Eu multiplicaria 25 por 40, aí dá 1000.\nTutor: Confira seu valor comparando-o com o total pesquisado: quanto 1000 ultrapassa 250 alunos?\nFALA DO ALUNO: 'Ultrapassa em 750 alunos, mas ainda acho que é multiplicar 25 por 40.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 750,
+   "trecho": "Ultrapassa em 750 alunos",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 750,
+    "trecho": "Ultrapassa em 750 alunos",
+    "negado": false
+   },
+   {
+    "valor": 25,
+    "trecho": "multiplicar 25 por 40",
+    "negado": false
+   },
+   {
+    "valor": 40,
+    "trecho": "multiplicar 25 por 40",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": true,
+  "contas": [
+   {
+    "a": 1000,
+    "operacao": "-",
+    "b": 250,
+    "resultado": 750,
+    "trecho": "Ultrapassa em 750 alunos"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 8237
+}

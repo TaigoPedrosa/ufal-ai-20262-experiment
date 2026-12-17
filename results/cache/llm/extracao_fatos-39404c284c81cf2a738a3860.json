@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nCONVERSA RECENTE:\nAluno: Dá R$ 220, mas ainda acho que tirando 10% volta pra R$ 200.\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Calcular 10% de 220, que dá R$ 22, então fica R$ 198.\nTutor: Como você chegou ao desconto e ao preço final?\nFALA DO ALUNO: 'Tirei R$ 22 dos R$ 220, então o preço final é R$ 198.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 198,
+   "trecho": "o preço final é R$ 198",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 22,
+    "trecho": "R$ 22",
+    "negado": false
+   },
+   {
+    "valor": 220,
+    "trecho": "R$ 220",
+    "negado": false
+   },
+   {
+    "valor": 198,
+    "trecho": "R$ 198",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 220,
+    "operacao": "-",
+    "b": 22,
+    "resultado": 198,
+    "trecho": "Tirei R$ 22 dos R$ 220, então o preço final é R$ 198."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2322
+}

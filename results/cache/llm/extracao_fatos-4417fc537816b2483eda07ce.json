@@ -1,0 +1,42 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nCONVERSA RECENTE:\nAluno: 180 páginas, porque 60 vezes 3 dá 180.\nTutor: Para conferir, quantas páginas faltam para completar o livro com as páginas que Ana leu? Isso corresponde a uma das quatro partes iguais?\nAluno: Faltam 60 páginas, então sim, é uma das quatro partes.\nTutor: Como a conferência das 60 páginas restantes mostra que Ana leu 3 das 4 partes?\nFALA DO ALUNO: 'Porque 180 páginas são 3 partes de 60, e as 60 que faltam completam a quarta.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 180,
+    "trecho": "180 páginas",
+    "negado": false
+   },
+   {
+    "valor": 3,
+    "trecho": "3 partes",
+    "negado": false
+   },
+   {
+    "valor": 60,
+    "trecho": "de 60",
+    "negado": false
+   },
+   {
+    "valor": 60,
+    "trecho": "as 60 que faltam",
+    "negado": false
+   },
+   {
+    "valor": 4,
+    "trecho": "a quarta",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 4215
+}

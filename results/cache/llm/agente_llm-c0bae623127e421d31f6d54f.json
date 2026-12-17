@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 100), T1 (resultado 25), T2 (resultado 100)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 1, 1, 1, 1, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\naluno: dá 1000\ntutor: Você chegou a 1000; confira como o valor de 40% deve ser relacionado aos 250 alunos. Qual cálculo representa essa porcentagem do total?\nFALA DO ALUNO: 'Eu fiz 250 vezes 40, dá 1000, mas não sei como colocar o %.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "apontar_conta",
+  "diagnostico": "conta_errada",
+  "confianca": 0.98,
+  "fala": "Você percebeu que precisa representar o percentual na conta. Em 250 × 40, o 40 foi usado sem o símbolo de porcentagem; como você pode reescrever 40% como um número decimal antes de refazer o cálculo?",
+  "justificativa": "Você afirmou 1000, que não corresponde ao resultado do passo aberto, e mostrou a conta incorreta 250 × 40. O protocolo libera apontar_conta quando há uma conta errada verificada.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P5.8",
+    "trecho": "conta_errada: uma conta que o aluno mostra, explícita ou implícita, está errada ("
+   },
+   {
+    "secao": "P6.4",
+    "trecho": "apontar_conta é liberada sempre que há conta errada verificada."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 11416
+}

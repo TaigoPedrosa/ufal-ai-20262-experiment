@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS DA SOLUÇÃO:\n- S1: Alunos que preferem futebol <<250*0.4=100>> (resultado 100)\nESTADO: passo S1, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 1, 1, 1, 1, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nFALA DO ALUNO: 'dá 1000'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "pump",
+  "diagnostico": "indeterminado",
+  "confianca": 0.96,
+  "fala": "Confira sua resposta: quantos alunos correspondem a 40% dos 250?",
+  "justificativa": "A fala afirma um valor diferente do resultado do passo atual. Como o histórico indica domínio estimado de 0,9 e o degrau é pump, cabe pedir uma conferência sem avançar o degrau.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado do passo atual."
+   },
+   {
+    "secao": "P2.7",
+    "trecho": "Deslize: no pump, um erro de aluno com domínio estimado ≥ 0,85 (média suavizada do histórico, (acertos+1)/(registros+2)) recebe novo pump pedindo conferência, uma vez por passo."
+   }
+  ]
+ },
+ "latencia_ms": 10544
+}

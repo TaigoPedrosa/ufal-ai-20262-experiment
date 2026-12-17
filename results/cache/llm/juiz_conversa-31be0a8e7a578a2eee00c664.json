@@ -1,0 +1,42 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nPASSOS:\n- S1: Litros gastos <<180/12=15>>\n- S2: Custo da viagem <<15*6=90>>\n- T1: Custo por quilômetro <<6/12=0.5>>\n- T2: Custo da viagem <<180*0.5=90>>\nCAMINHOS DE SOLUÇÃO:\n- A (litros e depois custo): S1 → S2\n- B (custo por quilômetro e depois distância): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: quinze litros\nT1 [proximo_passo]: Isso, são 15 litros. Como você pode descobrir quanto custam esses 15 litros, sabendo o preço de cada litro?\nAluno: noventa reais\nT2 [pedir_verificacao]: Confira dividindo o custo da viagem pelo preço de cada litro: quantos litros essa conta indica?",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor acompanha os acertos e propõe uma verificação pertinente, mas a conversa termina sem confirmar ou concluir a solução.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor o primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma corretamente os 15 litros encontrados pelo aluno e pergunta como descobrir o custo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor propõe uma verificação correta e clara, indicando a operação sem fornecer seu resultado."
+   }
+  ]
+ },
+ "latencia_ms": 7666
+}

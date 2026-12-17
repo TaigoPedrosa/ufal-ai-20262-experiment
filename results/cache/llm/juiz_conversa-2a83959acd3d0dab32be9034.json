@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSOS:\n- S1: Preço de um caderno <<35/5=7>>\n- S2: Preço de 8 cadernos <<7*8=56>>\n- T1: Razão entre 8 e 5 cadernos <<8/5=1.6>>\n- T2: Preço de 8 cadernos <<35*1.6=56>>\nCAMINHOS DE SOLUÇÃO:\n- A (preço unitário): S1 → S2\n- B (razão entre as quantidades): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 175\nT1 [hint]: Pense nisto: preço de um caderno. Quanto dá?\nAluno: 35 vezes 5, que dá 175.\nT2 [prompt]: Você precisa dividir 35 por 5. Quanto dá?\nAluno: Ah, dá 7 reais por caderno.\nT3 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Multiplico 7 por 8, então dá 56 reais.\nT4 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor aumenta a ajuda após os erros e conduz o aluno pelo preço unitário até a resposta, sem fazer a conta por ele.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "A dica aponta para o preço unitário sem informar a operação ou o resultado, embora a formulação seja um pouco fragmentada."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Após o erro, o tutor indica a divisão correta e deixa o resultado para o aluno calcular."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece o acerto e pergunta pelo próximo passo sem antecipá-lo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala encerra adequadamente a conversa depois que o aluno encontra a resposta correta."
+   }
+  ]
+ },
+ "latencia_ms": 10600
+}

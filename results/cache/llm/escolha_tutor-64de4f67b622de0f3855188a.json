@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Custo da viagem: 15*6=90 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Custo da viagem: 15*6 = 90 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: quinze litros\nTutor: Isso, são 15 litros. Como você pode descobrir quanto custam esses 15 litros, sabendo o preço de cada litro?\nÚLTIMA FALA DO ALUNO: Multiplico 15 por 6, então dá R$ 90.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF07MA09: Utilizar, na resolução de problemas, a associação entre razão e fração\nAGENTES QUE DISCORDARAM DA AVALIAÇÃO: Regras: propõe estratégia\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo\nA TENTATIVA ANTERIOR VIOLOU: P4.1: revela o resultado 90 do passo S2",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "Um agente discordou da avaliação, então é melhor confirmar como o aluno pensou antes de avançar.",
+  "fala": "Como você chegou a esse valor?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3705
+}

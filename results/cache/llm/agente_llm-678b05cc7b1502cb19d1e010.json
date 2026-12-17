@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nESTADO: caminho A, passo P2, degrau pump; passos feitos: P1; próximos passos aceitos (P2.8): P2 (resultado 92), Q1 (resultado 92)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\naluno: Não sei direito, mas 15% de 80 deve dar 15 reais, né?\ntutor: Você ainda está tratando os 15% como se fossem R$ 15. Use os R$ 80 como base e transforme 15% em decimal para calcular o valor correspondente; quanto você encontra?\naluno: Acho que é 0,15 vezes 80, então dá R$ 12.\ntutor: Isso mesmo: você transformou 15% em 0,15 e usou R$ 80 como base. Qual deve ser o próximo passo para encontrar o novo preço?\nFALA DO ALUNO: 'Somar os R$ 12 de aumento aos R$ 80: fica R$ 92.'",
+ "saida": {
+  "classe": "correto",
+  "acao": "concluir",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Correto: você somou o aumento de R$ 12 ao preço inicial de R$ 80. O novo preço da camiseta é R$ 92.",
+  "justificativa": "Você afirmou corretamente o resultado do passo P2, que está aberto. Como este é o último passo do caminho escolhido, a ação é concluir.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Corre​to: a fala afirma o resultado de um passo aberto (P2.8), mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte (ação proximo_passo); acerto no último passo conclui (ação concluir)."
+   }
+  ]
+ },
+ "latencia_ms": 2403
+}

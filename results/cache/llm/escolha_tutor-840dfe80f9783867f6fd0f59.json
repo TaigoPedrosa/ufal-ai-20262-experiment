@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSO EM FOCO: Valor por pessoa: 168/4 = 42 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: (silêncio)\nTutor: Pense nisto: valor por pessoa. Quanto dá?\nAluno: não sei fazer essa conta\nTutor: Você precisa dividir 168 por 4. Quanto dá?\nAluno: me fala logo a resposta\nTutor: Valor por pessoa: 168 / 4 = 42. Pode repetir esse valor?\nÚLTIMA FALA DO ALUNO: 42\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 3\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "pedir_verificacao",
+  "justificativa": "Você repetiu o valor depois que ele foi informado, então vale conferir se consegue validar a divisão.",
+  "fala": "Como você pode conferir que, se cada amigo pagou 42 reais, os quatro juntos somam 168 reais?",
+  "resposta_esperada": 168
+ },
+ "latencia_ms": 10348
+}

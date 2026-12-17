@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nTIPO DA FALA: hint\nPASSO: Valor do aumento <<80*0.15=12>> (resultado 12, só pode aparecer na assertion)\nÚLTIMA FALA DO ALUNO: 'o aumento não é 12, né? acho que é 15 reais'",
+ "saida": {
+  "fala": "Como você pode descobrir quanto representam 15% dos R$ 80?"
+ },
+ "latencia_ms": 1303
+}

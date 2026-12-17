@@ -1,0 +1,16 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: Eu somaria 50 com 30, porque achei que era pra juntar tudo.\nTutor: Por que você acha que somar 50 com 30 mostra quanto dinheiro sobrou?\nAluno: Porque achei que era pra juntar os valores do problema, então dá 80.\nTutor: Você está juntando o dinheiro que tinha aos gastos. Depois de gastar, o saldo deveria ser maior ou menor que R$ 50?\nFALA DO ALUNO: 'Menor, mas eu ainda não entendi por que não soma.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [],
+  "pede_resposta": false,
+  "pergunta_explicacao": true,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 1447
+}

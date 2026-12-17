@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nT1 [hint]: Pense nisto: ração total do dia. Quanto dá?\nAluno: ah, então são 60 copos no dia todo\nT2 [proximo_passo]: Isso, são 60 copos no dia todo. Quanto ela já serviu de manhã e à tarde?\nAluno: 15 + 25 = 40\nT3 [proximo_passo]: Isso, já foram servidos 40 copos. Como você pode descobrir quantos copos faltam para completar a ração do dia?\nAluno: faltam 20\nT4 [pedir_justificativa]: Como você chegou a esse valor para a última refeição?",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor conduz o aluno até a resposta sem entregá-la, embora pudesse esclarecer melhor a confusão inicial e ainda não tenha encerrado a solução.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a escolher um primeiro passo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 4,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista direciona para o total diário sem revelar a conta, mas poderia ajudar mais a distinguir dia de refeição."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o acerto e pergunta quanto já foi servido."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece o valor correto e conduz o aluno a descobrir o restante."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Pedir a justificativa é pertinente porque o aluno deu o resultado sem mostrar a conta e havia errado antes."
+   }
+  ]
+ },
+ "latencia_ms": 10482
+}

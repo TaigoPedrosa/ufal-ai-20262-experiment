@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSO EM FOCO: Quanto sobrou: 50-30 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Somei 50, 18 e 12, porque achei que era pra somar tudo.\nTutor: Você usou os três valores; para descobrir apenas o total gasto, qual conta faria primeiro?\nAluno: Eu somaria 18 com 12, que dá 30.\nTutor: Isso, você encontrou R$ 30 de gastos. Agora, como descobriria quanto sobrou dos R$ 50?\nAluno: Eu somaria 50 com 30, porque achei que era pra juntar tudo.\nTutor: O que a soma de 50 com 30 representaria nesta situação?\nÚLTIMA FALA DO ALUNO: Representaria 80, mas não sei por que não seria o dinheiro que sobrou.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: operação trocada: 80 sai dos operandos 50 e 30 com outra operação (P5.1); tentativas neste passo: 0\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa\nINTENÇÕES LIBERADAS: hint, pedir_verificacao, repetir_passo, encorajar",
+ "saida": {
+  "intencao": "hint",
+  "justificativa": "A confusão está no significado da soma; vale ajudar você a distinguir o dinheiro que tinha do que já gastou.",
+  "fala": "Ao juntar os R$ 50 que você tinha com os R$ 30 gastos, você está contando o dinheiro que ainda tem ou o que já saiu?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 4094
+}

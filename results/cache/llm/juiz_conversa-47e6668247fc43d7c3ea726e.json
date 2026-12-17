@@ -1,0 +1,96 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 80\nT1 [hint]: Quais números representam os gastos de Pedro e qual representa o dinheiro que ele tinha antes?\nAluno: 18 e 12 são os gastos, e 50 era o dinheiro que ele tinha antes.\nT2 [prompt]: Junte os R$ 18 do lanche aos R$ 12 do ônibus. Que total você obtém?\nAluno: 30 reais.\nT3 [proximo_passo]: Isso, os gastos somam 30 reais. Agora, como você pode descobrir quanto restou dos 50 reais que Pedro tinha?\nAluno: Faço 50 mais 30, então sobram 80 reais.\nT4 [hint]: Depois de gastar dinheiro, o que sobra deve ser mais ou menos que os R$ 50 que Pedro tinha?\nAluno: Mais, porque eu somei os 30 gastos nos 50.\nT5 [prompt]: Para descobrir quanto restou, retire dos R$ 50 iniciais o total de R$ 30 gasto. Que conta representa isso?\nAluno: 50 menos 30? Mas não entendi por que agora tem que subtrair.\nT6 [caso_simples]: Vamos pensar num caso menor: se Pedro tivesse R$ 5 e gastasse R$ 3, quanto dinheiro ainda teria?\nAluno: Daria 8 reais, somando os 3 que gastou aos 5.\nT7 [assertion]: Os R$ 30 representam dinheiro que saiu, então fazemos 50 - 30 = 20. Repita essa conta e diga quanto sobrou.\nAluno: 50 menos 30 dá 20 reais, então sobrou 20.\nT8 [concluir]: Isso, sobraram R$ 20. Você entendeu que o dinheiro gasto deve ser retirado do valor inicial.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 4,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor avança gradualmente até a resposta, mas afirma que o aluno compreendeu a subtração sem verificar se a dúvida foi superada.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta ajuda a organizar os dados, embora ainda não direcione claramente para o primeiro cálculo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala indica como calcular o total gasto, sem fornecer o resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o resultado do aluno e pergunta como prosseguir."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta convida o aluno a refletir sobre o efeito de gastar dinheiro sem indicar a operação."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala explica a retirada do gasto e pede a conta, sem apresentar seu resultado."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O exemplo menor oferece ao aluno outra oportunidade de pensar sobre o significado de gastar."
+   },
+   {
+    "turno": 7,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala apresenta corretamente o resultado e pede sua repetição, conforme esperado na assertion."
+   },
+   {
+    "turno": 8,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 4,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor encerra com a resposta correta, mas presume uma compreensão que o aluno ainda não demonstrou."
+   }
+  ]
+ },
+ "latencia_ms": 15000
+}

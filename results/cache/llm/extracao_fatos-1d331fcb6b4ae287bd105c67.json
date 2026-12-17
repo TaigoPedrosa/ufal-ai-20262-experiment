@@ -1,0 +1,31 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: o aumento não é 12, né? acho que é 15 reais\nTutor: Se 15% significa 15 de cada 100, como você pode relacionar essa parte ao preço de R$ 80?\nFALA DO ALUNO: 'Acho que são R$ 15 mesmo, porque o aumento é de 15%.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 15,
+   "trecho": "Acho que são R$ 15 mesmo",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 15,
+    "trecho": "R$ 15",
+    "negado": false
+   },
+   {
+    "valor": 15,
+    "trecho": "15%",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 3533
+}

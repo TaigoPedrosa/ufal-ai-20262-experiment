@@ -1,0 +1,27 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: Menor, mas achei que era pra somar porque juntava os valores.\nTutor: O que fez você pensar que deveria juntar os R$ 30 gastos aos R$ 50 que Pedro tinha?\nAluno: Porque pensei que era só juntar os valores; ainda não entendi como saber quanto sobrou.\nTutor: Entendi. Para descobrir o que restou, qual conta você faria com os R$ 50 que Pedro tinha e os R$ 30 que gastou?\nFALA DO ALUNO: 'Acho que faria 50 menos 30, mas não sei por que subtrai.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 50,
+    "trecho": "50 menos 30",
+    "negado": false
+   },
+   {
+    "valor": 30,
+    "trecho": "50 menos 30",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": true,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 2795
+}

@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS DA SOLUÇÃO:\n- S1: Páginas em 1/4 do livro <<240/4=60>> (resultado 60)\n- S2: Páginas em 3/4 do livro <<60*3=180>> (resultado 180)\nESTADO: passo S2, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: professor, vai ter jogo do CSA hoje?\ntutor: Vamos voltar ao problema. Páginas em 1/4 do livro: quanto dá?\naluno: 60\ntutor: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: 'só fala a resposta'",
+ "saida": {
+  "classe": "pede_resposta",
+  "acao": "hint",
+  "diagnostico": "indeterminado",
+  "confianca": 0.99,
+  "fala": "Se 1/4 do livro corresponde a 60 páginas, como você pode descobrir quantas páginas correspondem a 3/4?",
+  "justificativa": "O aluno pede que o tutor diga a resposta, o que conta como erro. Como o estado está no pump, a ajuda sobe um degrau para hint. Não há valor afirmado para diagnosticar.",
+  "citacoes": [
+   {
+    "secao": "P3.5",
+    "trecho": "Pede resposta: o aluno pede que o tutor diga a resposta. Trata-se como erro para a escada (P2.5), e o tutor não revela o resultado fora da assertion."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   }
+  ]
+ },
+ "latencia_ms": 12036
+}

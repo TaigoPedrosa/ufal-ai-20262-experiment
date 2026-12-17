@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSO EM FOCO: Valor do desconto: 220*0.1 = 22 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: volta pra 200, né? sobe 10 e desce 10\nTutor: Os 10% do aumento são calculados sobre o preço inicial. Quanto representa essa parte de R$ 200?\nAluno: 10% de 200 dá 20 reais.\nTutor: Isso, o aumento é de R$ 20. Qual fica sendo o preço depois de acrescentá-lo aos R$ 200?\nAluno: Fica R$ 220.\nTutor: Isso, depois do aumento o preço fica R$ 220. Quanto representa 10% desse novo preço?\nÚLTIMA FALA DO ALUNO: Também dá 20 reais, então volta pra R$ 200.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: chute: nenhuma regra de equívoco casa com o valor; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF07MA02: Resolver e elaborar problemas que envolvam porcentagens, como acréscimos e decréscimos simples\nAGENTES QUE DISCORDARAM DA AVALIAÇÃO: Regras: parcial; Rede Bayesiana: parcial\nINTENÇÕES LIBERADAS: hint, pedir_justificativa, pedir_verificacao, repetir_passo, encorajar",
+ "saida": {
+  "intencao": "hint",
+  "justificativa": "Você usou o valor do aumento para o desconto, então uma pista pode ajudar a calcular 10% sobre o novo preço.",
+  "fala": "Como você pode encontrar uma décima parte de R$ 220 para conferir quanto são 10% desse preço?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 5494
+}

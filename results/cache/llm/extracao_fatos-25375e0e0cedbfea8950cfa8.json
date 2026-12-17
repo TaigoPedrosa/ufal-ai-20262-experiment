@@ -1,0 +1,22 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nCONVERSA RECENTE:\nAluno: Cada uma faz sua parte, mas achei que o tempo aumenta porque tem três torneiras.\nTutor: As três torneiras trabalham juntas no mesmo tanque; pense em repartir igualmente entre elas as 6 horas que uma torneira levaria. Quanto tempo isso dá?\nAluno: Dá 2 horas, mas ainda acho estranho, porque mais torneiras deveriam aumentar o tempo.\nTutor: Como você explicaria por que as três torneiras juntas podem terminar em menos tempo, mesmo cada uma fazendo apenas parte do trabalho?\nFALA DO ALUNO: 'Não sei explicar; ainda acho que três torneiras deveriam fazer o tanque demorar mais.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 3,
+    "trecho": "três torneiras",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3102
+}

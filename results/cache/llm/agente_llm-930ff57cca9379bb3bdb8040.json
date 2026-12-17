@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS:\n- S1: Páginas em 1/4 do livro <<240/4=60>>\n- S2: Páginas em 3/4 do livro <<60*3=180>>\n- T1: Triplo das páginas <<240*3=720>>\n- T2: Um quarto do triplo <<720/4=180>>\nCAMINHOS DE SOLUÇÃO:\n- A (um quarto e depois três quartos): S1 → S2\n- B (triplo e depois um quarto): T1 → T2\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 60), T1 (resultado 720), S2 (resultado 180), T2 (resultado 180)\nHISTÓRICO DO ALUNO (1 = acerto): [0, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\naluno: professor, vai ter jogo do CSA hoje?\ntutor: Vamos voltar ao problema do livro: que informação você pode usar para descobrir quantas páginas Ana leu?\nFALA DO ALUNO: 'Tem 240 páginas e ela leu 3/4, mas não sei como usar isso.'",
+ "saida": {
+  "classe": "sem_resposta",
+  "acao": "hint",
+  "diagnostico": "indeterminado",
+  "confianca": 0.99,
+  "fala": "Você identificou as 240 páginas e a fração que ela leu. Que cálculo representa repartir igualmente as 240 páginas em quatro partes para encontrar 1/4 do livro?",
+  "justificativa": "Você não afirmou um resultado, então a fala é sem resposta e não permite diagnosticar um equívoco específico. Como houve uma tentativa sem resposta no passo atual, subo do pump para a hint.",
+  "citacoes": [
+   {
+    "secao": "P3.4",
+    "trecho": "Sem resposta: a fala não afirma nenhum valor (\"não sei\", fala vazia, só hesitação, pergunta sobre um dado). Trata-se como erro para a escada (P2.5)."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.2",
+    "trecho": "Hint: pergunta que leva ao passo; a única forma de respondê-la é executar o passo."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 7632
+}

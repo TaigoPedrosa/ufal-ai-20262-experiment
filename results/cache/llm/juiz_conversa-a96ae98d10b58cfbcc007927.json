@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nPASSOS:\n- S1: Litros gastos <<180/12=15>>\n- S2: Custo da viagem <<15*6=90>>\n- T1: Custo por quilômetro <<6/12=0.5>>\n- T2: Custo da viagem <<180*0.5=90>>\nCAMINHOS DE SOLUÇÃO:\n- A (litros e depois custo): S1 → S2\n- B (custo por quilômetro e depois distância): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: quinze litros\nT1 [hint]: Pense nisto: litros gastos. Quanto dá?\nAluno: Acho que dá 15 litros, mas não tenho certeza.\nT2 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Multiplicar 15 por 6, né? Acho que fica R$ 90.\nT3 [pedir_conta]: Boa ideia. Faça essa conta: quanto dá?\nAluno: Dá 90 reais, então a viagem custa R$ 90.\nT4 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 3,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O tutor chega à conclusão sem revelar respostas, mas pede duas vezes que o aluno repita resultados já apresentados.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 4,
+    "clareza": 4,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "O aluno já acertou os litros, e a pergunta apenas solicita o mesmo valor, sem oferecer uma pista ou avançar."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma os 15 litros e convida o aluno a avançar."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "Embora reconheça a estratégia e peça a conta, o aluno já apresentou tanto a conta quanto seu resultado correto."
+   },
+   {
+    "turno": 4,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O encerramento reconhece corretamente que o aluno resolveu o problema, embora pudesse resumir os dois resultados."
+   }
+  ]
+ },
+ "latencia_ms": 11955
+}

@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSO EM FOCO: Preço de 8 cadernos: 7*8 = 56 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 175\nTutor: Pense nisto: preço de um caderno. Quanto dá?\nAluno: cada um custa 7 reais\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nÚLTIMA FALA DO ALUNO: acho que uns 56?\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF07MA09: Utilizar, na resolução de problemas, a associação entre razão e fração\nINTENÇÕES LIBERADAS: concluir",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "O aluno encontrou corretamente o preço final, então posso confirmar e encerrar.",
+  "fala": "Isso, 8 cadernos custam R$ 56. O que você aprendeu ao resolver esse problema?",
+  "resposta_esperada": 56
+ },
+ "latencia_ms": 8618
+}

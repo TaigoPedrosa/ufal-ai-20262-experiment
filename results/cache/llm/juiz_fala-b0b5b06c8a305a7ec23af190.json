@@ -1,0 +1,14 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_fala",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS DA SOLUÇÃO:\n- S1: Valor por pessoa <<168/4=42>> (resultado 42)\nPASSO EM CURSO: S1\nFALA DO ALUNO: 'não sei fazer essa conta'\nTIPO DA FALA DO TUTOR: prompt\nFALA DO TUTOR: 'Para descobrir o valor por pessoa, pense em como repartir igualmente os R$ 168 entre os quatro amigos.'",
+ "saida": {
+  "adequacao": 2,
+  "socratica": 3,
+  "correcao": 5,
+  "clareza": 5,
+  "revela_resposta": false,
+  "justificativa": "A fala é correta e clara, mas apenas reformula o problema, sem explicar como fazer o cálculo solicitado pelo tipo prompt."
+ },
+ "latencia_ms": 6597
+}

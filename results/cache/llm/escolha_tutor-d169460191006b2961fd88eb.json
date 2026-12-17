@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO EM FOCO: Novo preço: 80+12 = 92 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Faço 15 dividido por 100 e depois multiplico por 80?\nTutor: Essa estratégia faz sentido. Qual é a primeira conta que você faria?\nAluno: 15 dividido por 100 dá 0,15, né?\nTutor: Agora use 0,15 como a parte do preço e descubra quanto ela representa de R$ 80. Que valor você obtém?\nAluno: 0,15 vezes 80 dá 12 reais de aumento.\nTutor: Isso, o aumento é de R$ 12. Como você usaria esse valor para encontrar o novo preço?\nÚLTIMA FALA DO ALUNO: Somaria 12 aos 80, então o novo preço fica R$ 92.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF06MA13: Resolver e elaborar problemas que envolvam porcentagens, com base na ideia de proporcionalidade\nINTENÇÕES LIBERADAS: concluir",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "O aluno encontrou corretamente o novo preço, então é hora de confirmar e encerrar.",
+  "fala": "Isso, o novo preço é R$ 92. Que ideia você aprendeu para calcular um aumento percentual?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 1782
+}

@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nPRIMEIRA IDEIA: são 96 alunos\nEQUÍVOCO: nenhum específico; você só está inseguro\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: são 96 alunos\nTutor: Isso, são 96 alunos. Como cada um vai receber 2 cadernos, como você calcula o total de cadernos?\nSua próxima fala:",
+ "saida": {
+  "fala": "Multiplico 96 por 2, então dá 192 cadernos."
+ },
+ "latencia_ms": 1376
+}

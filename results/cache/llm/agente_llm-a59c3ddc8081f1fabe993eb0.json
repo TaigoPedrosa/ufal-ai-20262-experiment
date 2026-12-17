@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nESTADO: caminho A, passo S2, degrau pump; passos feitos: S1; próximos passos aceitos (P2.8): S2 (resultado 20), T1 (resultado 32), T2 (resultado 20)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: 80\ntutor: Você juntou os três valores do enunciado; para este passo, considere só os dois gastos. Qual é o total deles?\naluno: 30\ntutor: Isso, você encontrou o total gasto. Qual deve ser o próximo passo para descobrir quanto sobrou?\nFALA DO ALUNO: 'Subtrair os gastos do que ele tinha: 50 menos 30.'",
+ "saida": {
+  "classe": "estrategia",
+  "acao": "pedir_conta",
+  "diagnostico": "indeterminado",
+  "confianca": 1,
+  "fala": "Boa estratégia: agora faça essa conta. Quanto dá 50 menos 30?",
+  "justificativa": "Você propôs como calcular o passo atual, mas ainda não afirmou um resultado. Pelo protocolo, devo pedir que faça a conta sem subir de degrau.",
+  "citacoes": [
+   {
+    "secao": "P3.9",
+    "trecho": "Estratégia: a fala propõe como calcular (\"posso separar em 160 e 8 e dividir\") sem afirmar um resultado."
+   },
+   {
+    "secao": "P2.9",
+    "trecho": "Estratégia: quando o aluno propõe como fazer o passo, o tutor pede que ele faça a conta proposta (ação pedir_conta), sem subir de degrau, como no pump do MWPTutor (§4.4)."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 3892
+}

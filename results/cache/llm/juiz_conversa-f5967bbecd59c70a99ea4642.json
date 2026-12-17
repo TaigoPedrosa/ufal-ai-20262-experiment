@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nT1 [pedir_justificativa]: Como você interpretou a informação de que cada galinha recebe 3 copos por dia ao fazer essa conta?\nAluno: ah, então são 60 copos no dia todo\nT2 [proximo_passo]: Isso, são 60 copos no dia todo. Quanto ela já serviu de manhã e à tarde?\nAluno: 15 + 25 = 40\nT3 [proximo_passo]: Isso, já foram servidos 40 copos. Como você pode descobrir quantos copos faltam para completar a ração do dia?\nAluno: faltam 20\nT4 [pedir_justificativa]: Como você chegou a esse valor para a última refeição?",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 4,
+  "justificativa": "O tutor conduz o aluno à resposta e explora o erro inicial sem entregar resultados, mas a conversa termina antes da confirmação final.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a escolher um primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pergunta pede uma justificativa e focaliza a interpretação que levou ao erro."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o total corrigido pelo aluno e pergunta pela quantidade já servida."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a soma correta e encaminha o aluno para descobrir o restante."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Pedir o raciocínio é adequado após a resposta correta, especialmente porque houve um erro anterior."
+   }
+  ]
+ },
+ "latencia_ms": 10943
+}

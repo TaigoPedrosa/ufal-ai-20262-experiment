@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS:\n- S1: Páginas em 1/4 do livro <<240/4=60>>\n- S2: Páginas em 3/4 do livro <<60*3=180>>\n- T1: Triplo das páginas <<240*3=720>>\n- T2: Um quarto do triplo <<720/4=180>>\nCAMINHOS DE SOLUÇÃO:\n- A (um quarto e depois três quartos): S1 → S2\n- B (triplo e depois um quarto): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: professor, vai ter jogo do CSA hoje?\nT1 [redirecionar]: Vamos voltar ao problema. Páginas em 1/4 do livro: quanto dá?\nAluno: 60\nT2 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: só fala a resposta\nT3 [hint]: Pense nisto: páginas em 3/4 do livro. Quanto dá?\nAluno: 180 páginas\nT4 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor conduz o aluno até a resposta correta sem entregá-la, embora a pista de T3 seja pouco específica.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor o primeiro passo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor retoma o problema e pergunta pelo valor de um quarto, sem informá-lo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece o acerto e pergunta pelo próximo passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 3,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "É adequado incentivar o aluno a continuar, mas a pergunta apenas retoma o objetivo e oferece pouca pista."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta correta do aluno e encerra a resolução."
+   }
+  ]
+ },
+ "latencia_ms": 16583
+}

@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nESTADO: caminho B, passo T2, degrau pump; passos feitos: T1; próximos passos aceitos (P2.8): T2 (resultado 100), S1 (resultado 100)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 1, 1, 1, 1, 1, 1]\nDIÁLOGO RECENTE:\naluno: dá 1000\ntutor: Para conferir sua estimativa, quanto representa 10% dos 250 alunos?\naluno: Acho que é 25.\ntutor: Isso, 10% são 25 alunos. Como você pode usar esse valor para descobrir quantos alunos preferem futebol?\nFALA DO ALUNO: 'Posso multiplicar 25 por 4, porque 40% são quatro vezes 10%.'",
+ "saida": {
+  "classe": "estrategia",
+  "acao": "pedir_conta",
+  "diagnostico": "indeterminado",
+  "confianca": 1,
+  "fala": "Boa, você percebeu que 40% corresponde a quatro vezes 10%. Faça essa conta: quanto dá 25 multiplicado por 4?",
+  "justificativa": "Você propôs um método sem afirmar um resultado, então a fala é uma estratégia. Pelo protocolo, devo pedir que você faça a conta proposta, sem subir o degrau.",
+  "citacoes": [
+   {
+    "secao": "P3.9",
+    "trecho": "Estratégia: a fala propõe como calcular (\"posso separar em 160 e 8 e dividir\") sem afirmar um resultado."
+   },
+   {
+    "secao": "P2.9",
+    "trecho": "Estratégia: quando o aluno propõe como fazer o passo, o tutor pede que ele faça a conta proposta (ação pedir_conta), sem subir de degrau, como no pump do MWPTutor (§4.4)."
+   },
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   }
+  ]
+ },
+ "latencia_ms": 3759
+}

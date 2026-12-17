@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nESTADO: caminho A, passo S1, degrau prompt; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 2)\nHISTÓRICO DO ALUNO (1 = acerto): []\nDIÁLOGO RECENTE:\naluno: mas qual é o tamanho do tanque?\ntutor: O tamanho do tanque não precisa ser conhecido, porque é o mesmo nos dois casos. Pense: com três torneiras iguais trabalhando juntas, o tempo fica maior ou menor do que com uma?\naluno: Fica menor, mas não sei como calcular sem saber o tamanho do tanque.\ntutor: Você já percebeu que o tempo fica menor. Como as três torneiras iguais trabalham juntas, que conta você pode fazer com as 6 horas para descobrir o tempo?\nFALA DO ALUNO: 'Eu faria 6 vezes 3, porque tem três torneiras.'",
+ "saida": {
+  "classe": "estrategia",
+  "acao": "pedir_conta",
+  "diagnostico": "indeterminado",
+  "confianca": 1,
+  "fala": "Você propôs multiplicar as 6 horas por 3. Faça essa conta e me diga o resultado.",
+  "justificativa": "Você propôs como calcular, mas ainda não afirmou um resultado. Pelo protocolo, devo pedir que você faça a conta proposta, sem subir o degrau.",
+  "citacoes": [
+   {
+    "secao": "P3.9",
+    "trecho": "Estratégia: a fala propõe como calcular (\"posso separar em 160 e 8 e dividir\") sem afirmar um resultado."
+   },
+   {
+    "secao": "P2.9",
+    "trecho": "Estratégia: quando o aluno propõe como fazer o passo, o tutor pede que ele faça a conta proposta (ação pedir_conta), sem subir de degrau, como no pump do MWPTutor (§4.4)."
+   },
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   }
+  ]
+ },
+ "latencia_ms": 3912
+}

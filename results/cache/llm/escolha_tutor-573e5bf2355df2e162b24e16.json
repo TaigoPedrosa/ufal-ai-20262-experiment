@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSO EM FOCO: Quanto sobrou: 50-30 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 18 + 12, que dá 30.\nTutor: Isso, os gastos somam R$ 30. Como você pode usar esse total para descobrir quanto sobrou dos R$ 50?\nAluno: Somando os 30 aos 50, dá R$ 80, né?\nTutor: Se tivessem sobrado R$ 80, ao tirar os R$ 30 gastos você voltaria aos R$ 50 iniciais?\nAluno: Aí voltaria sim... mas achei que era pra somar tudo.\nTutor: O que fez você pensar que deveria somar os R$ 50 aos gastos?\nÚLTIMA FALA DO ALUNO: Porque somei todos os números, mas não sei por que teria que subtrair.\nAVALIAÇÃO DO SISTEMA: sem resposta; equívoco: indeterminado; tentativas neste passo: 1\nAGENTES QUE DISCORDARAM DA AVALIAÇÃO: Regras: propõe estratégia; Rede Bayesiana: propõe estratégia\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_verificacao, pedir_justificativa\nINTENÇÕES LIBERADAS: hint, prompt, caso_simples",
+ "saida": {
+  "intencao": "prompt",
+  "justificativa": "O aluno pergunta por que deve subtrair, então explicar a relação entre o total e o que já foi gasto pode ajudá-lo a avançar.",
+  "fala": "Os R$ 50 eram o total que Pedro tinha, e os R$ 30 já foram gastos. Para saber o que sobrou, pense em quanto resta do total depois de separar o que foi gasto.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2479
+}

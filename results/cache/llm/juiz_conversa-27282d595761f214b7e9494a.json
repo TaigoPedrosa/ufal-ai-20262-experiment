@@ -1,0 +1,13 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS DA SOLUÇÃO:\n- S1: Alunos que preferem futebol <<250*0.4=100>> (resultado 100)\nCONVERSA:\ntutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\naluno: dá 1000\ntutor: Confira sua resposta: quantos alunos correspondem a 40% dos 250?\naluno: ops, 100\ntutor: Isso! 100 alunos preferem futebol.",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "O tutor acolhe a correção do aluno e confirma o resultado, mas, diante do erro inicial, apenas repete a pergunta sem oferecer uma pista sobre como calcular 40%."
+ },
+ "latencia_ms": 3842
+}

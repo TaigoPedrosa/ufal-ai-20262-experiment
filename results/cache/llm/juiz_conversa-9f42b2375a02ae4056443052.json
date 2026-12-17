@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<168/4=42>>\n- T1: Parte de R$ 160 por pessoa <<160/4=40>>\n- T2: Parte de R$ 8 por pessoa <<8/4=2>>\n- T3: Valor por pessoa <<40+2=42>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 160 e 8 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: (silêncio)\nT1 [hint]: Você ainda não indicou um valor. Que quantia para cada amigo, repetida 4 vezes, forma R$ 168?\nAluno: não sei fazer essa conta\nT2 [prompt]: Tudo bem, você ainda está pensando em como fazer. Calcule 168 dividido igualmente entre 4 amigos; quanto dá?\nAluno: me fala logo a resposta\nT3 [assertion]: Entendo que você queira saber a resposta. O resultado de 168 dividido por 4 é 42; repita esse valor, por favor.\nAluno: 42\nT4 [concluir]: Isso mesmo: cada amigo pagou R$ 42. Você resolveu o problema!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 5,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O tutor chega à resposta de forma coerente, mas não explica como fazer a divisão antes de apresentar o resultado.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo com clareza."
+   },
+   {
+    "turno": 1,
+    "adequacao": 4,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta reformula o problema usando grupos iguais, sem dar o resultado, embora ofereça pouca orientação adicional."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala indica a divisão correta, mas não explica como calculá-la, como seria esperado no prompt."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala informa corretamente o resultado e pede sua repetição, conforme esperado para uma assertion."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma o valor dito pelo aluno e responde corretamente ao problema."
+   }
+  ]
+ },
+ "latencia_ms": 13537
+}

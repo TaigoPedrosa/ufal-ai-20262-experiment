@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSO EM FOCO: Preço final (fator 0,9): 220*0.9 = 198 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: volta pra 200, né? sobe 10 e desce 10\nTutor: O segundo 10% é calculado sobre os mesmos R$ 200 ou sobre o preço depois do aumento?\nAluno: Acho que sobre o preço depois do aumento, mas pensei que os 10% se anulam.\nTutor: Lembre que 10% representa uma décima parte do valor usado como base. Qual é uma décima parte de R$ 200?\nÚLTIMA FALA DO ALUNO: É R$ 20. Então o preço vai pra R$ 220, né?\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 2\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "O aluno acertou o novo preço, então pode avançar para calcular o desconto sobre esse valor.",
+  "fala": "Isso, o novo preço é R$ 220. Agora, qual fica sendo o preço final depois de descontar 10% desses R$ 220?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 4539
+}

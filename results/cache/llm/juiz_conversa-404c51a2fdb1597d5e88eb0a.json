@@ -1,0 +1,75 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: o aumento não é 12, né? acho que é 15 reais\nT1 [hint]: Se 15% significa 15 de cada 100, como você pode relacionar essa parte ao preço de R$ 80?\nAluno: Acho que são R$ 15 mesmo, porque o aumento é de 15%.\nT2 [prompt]: Para encontrar 15% de R$ 80, imagine dividir o preço em 100 partes iguais e considerar 15 delas. Como você calcularia esse valor?\nAluno: Eu faria 80 dividido por 100 e depois multiplicaria por 15, mas não dá 15 reais.\nT3 [assertion]: 80 ÷ 100 = 0,80 e 0,80 × 15 = R$ 12 de aumento. Você pode repetir esse cálculo com suas palavras?\nAluno: Divido 80 por 100, dá 0,80, e multiplico por 15: o aumento é R$ 12.\nT4 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Agora somo o aumento ao preço: 80 mais 12, então fica R$ 92.\nT5 [concluir]: Isso mesmo, o novo preço é R$ 92. Você resolveu o problema usando o aumento de 15%; bom trabalho!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "A conversa segue um caminho correto até a resposta, mas o tutor entrega o valor do aumento quando o aluno já havia proposto uma estratégia adequada.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista retoma o significado de porcentagem e ajuda o aluno a relacioná-lo ao preço sem indicar a operação."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Diante da repetição do erro, o tutor aumenta a ajuda explicando o procedimento sem dar o resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A afirmação está correta e pede a repetição esperada, mas entrega o cálculo quando seria melhor pedir ao aluno que executasse a estratégia que propôs."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece o cálculo correto e deixa que o aluno identifique o próximo passo."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma corretamente o preço que o próprio aluno encontrou."
+   }
+  ]
+ },
+ "latencia_ms": 12287
+}

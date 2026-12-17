@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO EM FOCO: Novo preço: 80+12 = 92 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Porque aparece 15 no 15%, aí achei que era só usar o número 15.\nTutor: Entendi de onde veio o 15. Qual conta você tentaria para representar 15% de 80?\nAluno: Eu tentaria 15 × 80, porque ainda acho que o 15% vira só 15.\nTutor: Você está usando o 15 que aparece no percentual; como essa conta representaria 15% de 80, e não 15 vezes 80?\nAluno: Não sei, acho que não representa direito, mas ainda não entendi como transformar o 15%.\nTutor: 15% significa 15 de cada 100, então calculamos 80 × 0,15 = 12; o aumento é R$ 12. Você pode repetir essa conta?\nÚLTIMA FALA DO ALUNO: 80 × 0,15 = 12, então o aumento é R$ 12.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 3\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa, caso_simples, pedir_conta, pedir_conta, pedir_justificativa, pedir_conta, pedir_justificativa, assertion\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "Você calculou corretamente o valor do aumento; agora pode avançar para encontrar o novo preço.",
+  "fala": "Isso, o aumento é de R$ 12. Como você usaria esse valor junto ao preço original para encontrar o novo preço?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 1911
+}

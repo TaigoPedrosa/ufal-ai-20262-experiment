@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS:\n- S1: Páginas em 1/4 do livro <<240/4=60>>\n- S2: Páginas em 3/4 do livro <<60*3=180>>\n- T1: Triplo das páginas <<240*3=720>>\n- T2: Um quarto do triplo <<720/4=180>>\nCAMINHOS DE SOLUÇÃO:\n- A (um quarto e depois três quartos): S1 → S2\n- B (triplo e depois um quarto): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: professor, vai ter jogo do CSA hoje?\nT1 [redirecionar]: Vamos voltar ao problema: Ana leu 3/4 de um livro com 240 páginas. O que precisamos descobrir primeiro?\nAluno: Acho que precisamos descobrir quanto é 3/4 de 240, mas não sei como.\nT2 [hint]: Se as 240 páginas fossem separadas em 4 partes iguais, quantas páginas ficariam em cada parte?\nAluno: Seriam 60 páginas em cada parte, né?\nT3 [proximo_passo]: Isso, são 60 páginas em cada quarto. Como você descobriria quantas páginas correspondem a 3 quartos?\nAluno: Acho que somando 60 três vezes: dá 180 páginas.\nT4 [concluir]: Isso, Ana leu 180 páginas. O que você aprendeu sobre encontrar uma fração de uma quantidade?",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor redireciona o aluno, oferece uma pista apropriada e acompanha seu raciocínio até a resposta correta.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor retoma o problema e pergunta o que é preciso descobrir."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta sugere a divisão em partes iguais sem fornecer a operação ou o resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o valor encontrado pelo aluno e pergunta como avançar para três quartos."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta já encontrada e convida o aluno a refletir sobre o método."
+   }
+  ]
+ },
+ "latencia_ms": 8695
+}

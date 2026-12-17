@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Preço final: 220-22=198 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Preço final: 220-22 = 198 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Porque 10% de 200 é 20; então achei que tirava os mesmos 20.\nTutor: O desconto de 10% é calculado sobre o preço novo, R$ 220, e não sobre o preço inicial. Quanto é uma décima parte de R$ 220?\nAluno: Ainda acho que dá 20, porque tava usando os 200 de base.\nTutor: Como o desconto é calculado sobre R$ 220, fazemos 220 × 0,1 = R$ 22. Repita esse valor para o desconto.\nAluno: O desconto é de R$ 22.\nTutor: Isso mesmo, o desconto é de R$ 22. Qual é o preço final depois de descontar esse valor dos R$ 220?\nÚLTIMA FALA DO ALUNO: Fica R$ 198.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "Você encontrou corretamente o preço final, então posso encerrar o problema.",
+  "fala": "Isso, o preço final é R$ 198. Você percebeu por que o desconto é calculado sobre o preço novo.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 1561
+}

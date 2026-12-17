@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPRIMEIRA IDEIA: posso separar em 200 e 15 e dividir mais fácil\nEQUÍVOCO: conta errada (Conta implícita errada: 15 ÷ 5 = 5 (P5.8); só a extração vê o ÷ 5.)\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: posso separar em 200 e 15 e dividir mais fácil\nTutor: Boa ideia separar 215 em 200 e 15. Qual seria sua primeira conta para dividir essas partes entre os cinco amigos?\nVocê: Divido 200 por 5 e 15 por 5.\nTutor: Boa estratégia. Que valor você encontra ao dividir 200 por 5?\nVocê: 40\nTutor: Isso, 200 dividido por 5 dá 40. Agora, quanto dá 15 dividido por 5?\nVocê: Dá 5, acho.\nTutor: A conta 15 ÷ 5 não está correta. Você pode refazê-la pensando em quantos grupos de 5 cabem em 15?\nVocê: Eu pensei que dava 5, mas não sei como contar esses grupos.\nTutor: Vamos testar com números menores: quantos grupos de 2 cabem em 6?\nSua próxima fala:",
+ "saida": {
+  "fala": "Cabem 3 grupos de 2 em 6."
+ },
+ "latencia_ms": 1171
+}

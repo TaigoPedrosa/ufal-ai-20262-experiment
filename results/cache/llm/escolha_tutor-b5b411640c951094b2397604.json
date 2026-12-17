@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Custo total dos casacos: 200+250=450 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Lucro de 20% sobre o custo: 450*0.2 = 90 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: Primeiro somo os preços: 450\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF06MA13: Resolver e elaborar problemas que envolvam porcentagens, com base na ideia de proporcionalidade\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "Você somou corretamente os preços e mostrou seu raciocínio, então pode avançar para o próximo passo.",
+  "fala": "Certo, o custo total é R$ 450. Como você encontra 20% desse valor?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2309
+}

@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Lucro de 20% sobre o custo: 450*0.2=90 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Lucro de 20% sobre o custo: 450*0.2 = 90 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Primeiro somo os preços: 450\nTutor: Certo, o custo total é R$ 450. Como você encontra 20% desse valor?\nÚLTIMA FALA DO ALUNO: Eu multiplico 450 por 0,20, mas não sei se dá 90.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF06MA13: Resolver e elaborar problemas que envolvam porcentagens, com base na ideia de proporcionalidade\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "pedir_verificacao",
+  "justificativa": "Você indicou uma conta adequada, mas ainda está em dúvida sobre o resultado; conferir por uma estimativa pode dar segurança.",
+  "fala": "Como você pode conferir se esse valor faz sentido lembrando que 20% é um quinto de 450?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 5143
+}

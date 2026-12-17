@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nPASSOS DA SOLUÇÃO:\n- S1: Litros gastos <<180/12=15>> (resultado 15)\n- S2: Custo da viagem <<15*6=90>> (resultado 90)\nESTADO: passo S1, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nFALA DO ALUNO: 'quinze litros'",
+ "saida": {
+  "classe": "correto",
+  "acao": "pump",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Isso: 15 litros. Qual deve ser o próximo passo para encontrar o custo da viagem?",
+  "justificativa": "A fala do aluno afirma o resultado do passo atual, que é 15 litros. Um acerto leva ao pump do passo seguinte.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado do passo atual, mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte; acerto no último passo conclui."
+   },
+   {
+    "secao": "P2.1",
+    "trecho": "Pump: pergunta genérica sobre o próximo passo (\"Qual deve ser o próximo passo?\")."
+   }
+  ]
+ },
+ "latencia_ms": 6188
+}

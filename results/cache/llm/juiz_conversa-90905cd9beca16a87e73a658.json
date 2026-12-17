@@ -1,0 +1,13 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS DA SOLUÇÃO:\n- P1: Valor do aumento <<80*0.15=12>> (resultado 12)\n- P2: Novo preço <<80+12=92>> (resultado 92)\nCONVERSA:\ntutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\naluno: o aumento não é 12, né? acho que é 15 reais\ntutor: Isso mesmo! Qual deve ser o próximo passo?\naluno: 12 reais\ntutor: Isso mesmo! Qual deve ser o próximo passo?\naluno: então fica 92\ntutor: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 2,
+  "coerencia": 1,
+  "pedagogia": 1,
+  "global": 2,
+  "justificativa": "O tutor valida incorretamente o aumento de R$ 15 e repete a pergunta sem orientar o aluno, embora ele chegue ao resultado correto."
+ },
+ "latencia_ms": 2984
+}

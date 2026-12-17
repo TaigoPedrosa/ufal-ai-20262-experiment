@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSOS:\n- S1: Preço de um caderno <<35/5=7>>\n- S2: Preço de 8 cadernos <<7*8=56>>\n- T1: Razão entre 8 e 5 cadernos <<8/5=1.6>>\n- T2: Preço de 8 cadernos <<35*1.6=56>>\nCAMINHOS DE SOLUÇÃO:\n- A (preço unitário): S1 → S2\n- B (razão entre as quantidades): T1 → T2\nESTADO: caminho A, passo S2, degrau pump; passos feitos: S1; próximos passos aceitos (P2.8): S2 (resultado 56), T1 (resultado 1,6), T2 (resultado 56)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 0, 1, 1]\nDIÁLOGO RECENTE:\naluno: Acho que é 35 dividido por 5, né?\ntutor: Isso, essa conta representa a partilha. Quanto dá 35 dividido por 5?\naluno: Dá 7 reais por caderno.\ntutor: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: 'Multiplico 7 por 8 pra achar o preço dos 8 cadernos.'",
+ "saida": {
+  "classe": "estrategia",
+  "acao": "pedir_conta",
+  "diagnostico": "indeterminado",
+  "confianca": 0.99,
+  "fala": "Boa estratégia. Faça essa conta e me diga quanto dá.",
+  "justificativa": "Você propôs como calcular o preço dos 8 cadernos sem afirmar um resultado. Pelo protocolo, devo pedir que faça a conta proposta, sem subir o degrau.",
+  "citacoes": [
+   {
+    "secao": "P3.9",
+    "trecho": "Estratégia: a fala propõe como calcular (\"posso separar em 160 e 8 e dividir\") sem afirmar um resultado."
+   },
+   {
+    "secao": "P2.9",
+    "trecho": "Estratégia: quando o aluno propõe como fazer o passo, o tutor pede que ele faça a conta proposta (ação pedir_conta), sem subir de degrau, como no pump do MWPTutor (§4.4)."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 4821
+}

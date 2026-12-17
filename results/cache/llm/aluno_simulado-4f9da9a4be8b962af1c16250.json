@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPRIMEIRA IDEIA: 80\nEQUÍVOCO: soma de tudo\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: 80\nTutor: Quais números representam os gastos de Pedro e qual representa o dinheiro que ele tinha antes?\nVocê: 18 e 12 são os gastos, e 50 era o dinheiro que ele tinha antes.\nTutor: Como você pode juntar os gastos do lanche e do ônibus para descobrir quanto Pedro gastou ao todo?\nVocê: Somando 18 com 12, dá 30.\nTutor: Isso, os gastos somam R$ 30. Como você pode usar esse total e os R$ 50 que Pedro tinha para descobrir quanto sobrou?\nVocê: Somando 50 com 30, dá 80.\nTutor: Como Pedro gastou parte dos R$ 50, o que sobrou deve ser maior ou menor que R$ 50?\nVocê: Menor, mas eu ainda acho que soma tudo dá 80.\nTutor: Vamos testar com números menores: se Pedro tivesse R$ 5 e gastasse R$ 2, quanto sobraria?\nVocê: Acho que sobrariam R$ 7, somando 5 com 2.\nTutor: Para descobrir quanto sobrou, fazemos 50 - 30 = 20. Você pode repetir quanto dinheiro sobrou?\nSua próxima fala:",
+ "saida": {
+  "fala": "Sobrou R$ 20."
+ },
+ "latencia_ms": 955
+}

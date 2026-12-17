@@ -1,0 +1,24 @@
+{
+  "fontes": [
+    "BNCC, Ministério da Educação, 2018: http://basenacionalcomum.mec.gov.br/",
+    "Matriz de Referência de Matemática do SAEB, 9º ano do Ensino Fundamental, INEP: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/saeb/matrizes-e-escalas"
+  ],
+  "habilidades": {
+    "EF09MA05": {"descricao": "Resolver e elaborar problemas que envolvam porcentagens, com a ideia de aplicação de percentuais sucessivos", "saeb": "D28"},
+    "EF07MA02": {"descricao": "Resolver e elaborar problemas que envolvam porcentagens, como acréscimos e decréscimos simples", "saeb": "D28"},
+    "EF06MA13": {"descricao": "Resolver e elaborar problemas que envolvam porcentagens, com base na ideia de proporcionalidade", "saeb": "D28"},
+    "EF09MA08": {"descricao": "Resolver e elaborar problemas que envolvam relações de proporcionalidade direta e inversa entre grandezas", "saeb": "D29"},
+    "EF07MA09": {"descricao": "Utilizar, na resolução de problemas, a associação entre razão e fração", "saeb": "D29"},
+    "EF06MA07": {"descricao": "Compreender, comparar e ordenar frações associadas às ideias de partes de inteiros e resultado de divisão", "saeb": "D22"},
+    "EF06MA03": {"descricao": "Resolver e elaborar problemas que envolvam cálculos com números naturais", "saeb": "D19"}
+  },
+  "prerequisitos": {
+    "EF09MA05": {"porcentagem_sem_base": "EF07MA02", "operacao_trocada": "EF06MA03", "soma_de_tudo": "EF06MA03", "padrao": "EF07MA02"},
+    "EF07MA02": {"porcentagem_sem_base": "EF06MA13", "padrao": "EF06MA13"},
+    "EF06MA13": {"padrao": "EF06MA03"},
+    "EF09MA08": {"inverteu_proporcao": "EF07MA09", "operacao_trocada": "EF06MA03", "padrao": "EF07MA09"},
+    "EF07MA09": {"padrao": "EF06MA07"},
+    "EF06MA07": {"padrao": "EF06MA03"},
+    "EF06MA03": {}
+  }
+}

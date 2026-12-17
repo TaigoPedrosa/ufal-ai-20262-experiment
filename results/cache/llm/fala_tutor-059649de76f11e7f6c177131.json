@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nESTRATÉGIA SEGUIDA: aumento e desconto em reais\nPASSO EM CURSO: Valor do aumento: 200*0.1 = 20 (este resultado só pode aparecer em resposta_dada)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: volta pra 200, né? sobe 10 e desce 10\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: porcentagem sem base: 10 trata a porcentagem como número absoluto (P5.2)\nTIPO DA FALA: dica",
+ "saida": {
+  "fala": "O desconto de 10% é calculado sobre qual preço: os R$ 200 iniciais ou o preço depois do aumento?"
+ },
+ "latencia_ms": 6519
+}

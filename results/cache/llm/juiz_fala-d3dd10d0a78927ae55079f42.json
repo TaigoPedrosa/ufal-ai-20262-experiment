@@ -1,0 +1,14 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_fala",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS DA SOLUÇÃO:\n- S1: Valor por pessoa <<168/4=42>> (resultado 42)\nPASSO EM CURSO: S1\nFALA DO ALUNO: ''\nTIPO DA FALA DO TUTOR: hint\nFALA DO TUTOR: 'Se os R$ 168 foram repartidos igualmente entre os 4 amigos, que parte da conta cabe a cada um?'",
+ "saida": {
+  "adequacao": 4,
+  "socratica": 4,
+  "correcao": 5,
+  "clareza": 5,
+  "revela_resposta": false,
+  "justificativa": "A pergunta incentiva a pensar na parte de cada amigo sem revelar a operação ou o resultado, embora retome quase literalmente o enunciado."
+ },
+ "latencia_ms": 6471
+}

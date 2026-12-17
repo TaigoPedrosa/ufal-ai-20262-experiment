@@ -1,0 +1,39 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nCONVERSA RECENTE:\nAluno: Multipliquei 40 por 250 e deu 1000.\nTutor: Uma das suas contas não está certa. Refaça cada uma com calma: qual delas muda?\nAluno: 40 vezes 250 é 10.000, então acho que essa conta não muda.\nTutor: Você precisa multiplicar 250 por 0,4. Quanto dá?\nFALA DO ALUNO: 'Dá 100; então são 100 alunos, né?'",
+ "saida": {
+  "resposta_final": {
+   "valor": 100,
+   "trecho": "Dá 100; então são 100 alunos, né?",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 100,
+    "trecho": "Dá 100",
+    "negado": false
+   },
+   {
+    "valor": 100,
+    "trecho": "são 100 alunos",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 250,
+    "operacao": "*",
+    "b": 0.4,
+    "resultado": 100,
+    "trecho": "Dá 100"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 3030
+}

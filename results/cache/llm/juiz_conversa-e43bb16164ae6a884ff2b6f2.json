@@ -1,0 +1,96 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<215/5=43>>\n- T1: Parte de R$ 200 por pessoa <<200/5=40>>\n- T2: Parte de R$ 15 por pessoa <<15/5=3>>\n- T3: Valor por pessoa <<40+3=43>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 200 e 15 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: posso separar em 200 e 15 e dividir mais fácil\nT1 [pedir_conta]: Boa ideia separar 215 em 200 e 15. Qual seria sua primeira conta para dividir essas partes entre os cinco amigos?\nAluno: Divido 200 por 5 e 15 por 5.\nT2 [pedir_conta]: Boa estratégia. Que valor você encontra ao dividir 200 por 5?\nAluno: 40\nT3 [proximo_passo]: Isso, 200 dividido por 5 dá 40. Agora, quanto dá 15 dividido por 5?\nAluno: Dá 5, acho.\nT4 [apontar_conta]: A conta 15 ÷ 5 não está correta. Você pode refazê-la pensando em quantos grupos de 5 cabem em 15?\nAluno: Eu pensei que dava 5, mas não sei como contar esses grupos.\nT5 [caso_simples]: Vamos testar com números menores: quantos grupos de 2 cabem em 6?\nAluno: Cabem 3 grupos de 2 em 6.\nT6 [proximo_passo]: Isso, você contou os grupos corretamente nesse caso. Agora use essa ideia para descobrir quantos grupos de 5 cabem em 15.\nAluno: Acho que cabem 3 grupos de 5 em 15, então dá 3.\nT7 [hint]: Você encontrou R$ 40 para os primeiros R$ 200 e R$ 3 para os R$ 15 restantes. Como juntar esses valores para descobrir o total que cada um pagou?\nAluno: Junto 40 com 3, então cada um pagou R$ 43.\nT8 [concluir]: Isso, cada um pagou R$ 43. Muito bem! O que você aprendeu sobre dividir a conta em partes?",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor acompanha a estratégia do aluno, oferece ajuda graduada diante do erro e chega à resposta, com apenas uma pequena imprecisão de linguagem.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar uma estratégia."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a decomposição proposta e pede que o aluno formule as contas."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Após o aluno indicar as duas contas, o tutor reconhece a estratégia e pede o resultado da primeira."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o resultado apresentado pelo aluno e pergunta pela divisão restante."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 4,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "O tutor aponta o erro e sugere uma forma de verificar, embora fosse mais preciso dizer que o resultado, e não a conta, está incorreto."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Diante da dificuldade, o tutor propõe um caso menor para trabalhar a ideia de grupos sem dar o resultado."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece o acerto no exemplo e pede a aplicação da mesma ideia à conta original."
+   },
+   {
+    "turno": 7,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta orienta o aluno a reunir os valores que ele já encontrou sem dizer a operação ou o resultado final."
+   },
+   {
+    "turno": 8,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta encontrada pelo aluno e encerra com uma pergunta de reflexão."
+   }
+  ]
+ },
+ "latencia_ms": 14948
+}

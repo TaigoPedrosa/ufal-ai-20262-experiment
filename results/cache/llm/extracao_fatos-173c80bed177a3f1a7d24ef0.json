@@ -1,0 +1,49 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nCONVERSA RECENTE:\nAluno: Fica R$ 220.\nTutor: Isso, depois do aumento o preço fica R$ 220. Quanto representa 10% desse novo preço?\nAluno: Também dá 20 reais, então volta pra R$ 200.\nTutor: Como você pode encontrar uma décima parte de R$ 220 para conferir quanto são 10% desse preço?\nFALA DO ALUNO: 'Divido 220 por 10, dá 22... ah, então o desconto é 22 reais.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 22,
+   "trecho": "o desconto é 22 reais",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 220,
+    "trecho": "Divido 220 por 10",
+    "negado": false
+   },
+   {
+    "valor": 10,
+    "trecho": "por 10",
+    "negado": false
+   },
+   {
+    "valor": 22,
+    "trecho": "dá 22",
+    "negado": false
+   },
+   {
+    "valor": 22,
+    "trecho": "o desconto é 22 reais",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 220,
+    "operacao": "/",
+    "b": 10,
+    "resultado": 22,
+    "trecho": "Divido 220 por 10, dá 22"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 4158
+}

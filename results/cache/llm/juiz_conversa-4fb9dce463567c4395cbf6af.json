@@ -1,0 +1,45 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nPASSOS:\n- S1: Total de alunos <<3*32=96>>\n- S2: Total de cadernos <<96*2=192>>\n- T1: Cadernos por turma <<32*2=64>>\n- T2: Total de cadernos <<64*3=192>>\nCAMINHOS DE SOLUÇÃO:\n- A (alunos e depois cadernos): S1 → S2\n- B (cadernos por turma e depois turmas): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: são 96 alunos\nT1 [proximo_passo]: Isso, são 96 alunos. Como cada um vai receber 2 cadernos, como você calcula o total de cadernos?\nAluno: Multiplico 96 por 2, então dá 192 cadernos.\nT2 [concluir]: Isso, a escola precisa comprar 192 cadernos. O que você aprendeu sobre como calcular esse total?",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor acompanha os acertos do aluno, conduz os dois passos sem revelar resultados e encerra com a resposta correta.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a identificar o primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece corretamente o total de alunos e pergunta como encontrar o total de cadernos."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta correta do aluno e encerra a solução com uma pergunta de reflexão."
+   }
+  ]
+ },
+ "latencia_ms": 5101
+}

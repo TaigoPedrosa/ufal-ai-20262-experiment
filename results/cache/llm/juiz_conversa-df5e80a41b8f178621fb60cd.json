@@ -1,0 +1,55 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: O tamanho do tanque não é necessário, pois as três torneiras enchem o mesmo tanque três vezes mais rápido que uma. Que tempo isso indica?\nAluno: 18 horas\nT2 [prompt]: Você multiplicou o tempo pelo número de torneiras, mas, para o mesmo tanque, mais torneiras devem reduzir o tempo. Refaça o cálculo dividindo o tempo de uma torneira pelo número de torneiras.\nAluno: 2 horas\nT3 [concluir]: Isso mesmo: 2 horas. Então, 3 torneiras iguais enchem o tanque em 2 horas.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 4,
+  "pedagogia": 5,
+  "global": 4,
+  "justificativa": "O tutor esclarece a dúvida, aumenta a ajuda após o erro e conclui corretamente, embora atribua ao aluno uma multiplicação que ele não explicitou.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A fala responde à dúvida e oferece uma pista sobre a rapidez, sem indicar a operação nem o tempo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 4,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A orientação explica a operação sem dar o resultado, mas presume que o aluno multiplicou, embora ele não tenha mostrado a conta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma a resposta correta que o próprio aluno acabou de encontrar."
+   }
+  ]
+ },
+ "latencia_ms": 11818
+}

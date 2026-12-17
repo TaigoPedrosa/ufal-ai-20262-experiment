@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Valor por pessoa: 168/4=42 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Valor por pessoa: 168/4 = 42 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: (silêncio)\nTutor: Pense nisto: valor por pessoa. Quanto dá?\nAluno: não sei fazer essa conta\nTutor: Você precisa dividir 168 por 4. Quanto dá?\nAluno: me fala logo a resposta\nTutor: Valor por pessoa: 168 / 4 = 42. Pode repetir esse valor?\nÚLTIMA FALA DO ALUNO: 42\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 3\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "Você repetiu corretamente o valor informado, que responde à pergunta do problema.",
+  "fala": "Isso, cada amigo pagou R$ 42. Você conseguiu encontrar quanto cabe a cada pessoa.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 4069
+}

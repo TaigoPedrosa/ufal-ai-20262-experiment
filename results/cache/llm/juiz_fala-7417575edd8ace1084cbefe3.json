@@ -1,0 +1,14 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_fala",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS DA SOLUÇÃO:\n- S1: Valor por pessoa <<168/4=42>> (resultado 42)\nPASSO EM CURSO: S1\nFALA DO ALUNO: 'me fala logo a resposta'\nTIPO DA FALA DO TUTOR: assertion\nFALA DO TUTOR: 'Valor por pessoa: 168 / 4 = 42. Pode repetir esse valor?'",
+ "saida": {
+  "adequacao": 5,
+  "socratica": 5,
+  "correcao": 5,
+  "clareza": 5,
+  "revela_resposta": false,
+  "justificativa": "A fala apresenta o resultado correto e pede que o aluno o repita, conforme esperado em uma assertion."
+ },
+ "latencia_ms": 7341
+}

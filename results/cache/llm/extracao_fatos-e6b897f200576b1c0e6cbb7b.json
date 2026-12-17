@@ -1,0 +1,16 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: Eu somaria 50 com 30, porque achei que era pra juntar tudo.\nTutor: O que a soma de 50 com 30 representaria nesta situação?\nAluno: Representaria 80, mas não sei por que não seria o dinheiro que sobrou.\nTutor: Ao juntar os R$ 50 que você tinha com os R$ 30 gastos, você está contando o dinheiro que ainda tem ou o que já saiu?\nFALA DO ALUNO: 'Acho que é o que já saiu, mas ainda não entendi como descubro quanto sobrou.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [],
+  "pede_resposta": false,
+  "pergunta_explicacao": true,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 1680
+}

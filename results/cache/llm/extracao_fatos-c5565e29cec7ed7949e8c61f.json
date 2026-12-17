@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nCONVERSA RECENTE:\nAluno: Multiplico 15 por 6, mas não sei quanto dá.\nTutor: Você pode separar os 15 litros em 10 e 5. Quanto custa cada grupo, se cada litro custa R$ 6?\nAluno: O grupo de 10 custa R$ 60, e o de 5 custa R$ 30.\nTutor: Agora junte os custos dos dois grupos para descobrir quanto custa a viagem toda.\nFALA DO ALUNO: 'Juntando dá 60 mais 30, então a viagem custa R$ 90.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 90,
+   "trecho": "então a viagem custa R$ 90",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 60,
+    "trecho": "60 mais 30",
+    "negado": false
+   },
+   {
+    "valor": 30,
+    "trecho": "60 mais 30",
+    "negado": false
+   },
+   {
+    "valor": 90,
+    "trecho": "R$ 90",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 60,
+    "operacao": "+",
+    "b": 30,
+    "resultado": 90,
+    "trecho": "Juntando dá 60 mais 30, então a viagem custa R$ 90."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 4022
+}

@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nESTADO: caminho A, passo S1, degrau prompt; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 100), T1 (resultado 25), T2 (resultado 100)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 1, 1, 1, 1, 1, 1]\nDIÁLOGO RECENTE:\naluno: dá 1000\ntutor: Confira se 1000 faz sentido: 40% é menos ou mais que a metade dos 250 alunos?\naluno: É menos que a metade, mas ainda acho que dá 1000.\ntutor: Vamos testar com um grupo menor: se houvesse 10 alunos e 40% preferissem futebol, quantos seriam?\nFALA DO ALUNO: 'Seriam 4, mas não entendi como isso muda os 1000.'",
+ "saida": {
+  "classe": "correto",
+  "acao": "pedir_conta",
+  "diagnostico": "nenhum",
+  "confianca": 0.97,
+  "fala": "Você acertou: no grupo de 10, seriam 4. Esse exemplo não muda os 1000; ele ajuda a pensar em grupos. Quantos grupos de 10 há em 250, e quantos preferem futebol se forem 4 em cada grupo?",
+  "justificativa": "Você respondeu corretamente à pergunta auxiliar do caso simples. Como o aluno também pede uma explicação, esclareço a função do exemplo e peço que aplique essa ideia ao problema original, sem revelar o resultado do passo atual.",
+  "citacoes": [
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   },
+   {
+    "secao": "P6.8",
+    "trecho": "O resultado do passo em curso só pode aparecer na fala do tutor em resposta dada, ou ao responder a uma pergunta depois que a resposta já foi dada."
+   }
+  ]
+ },
+ "latencia_ms": 10151
+}

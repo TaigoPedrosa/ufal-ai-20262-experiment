@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 2)\nHISTÓRICO DO ALUNO (1 = acerto): []\nDIÁLOGO RECENTE:\ntutor: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nFALA DO ALUNO: 'mas qual é o tamanho do tanque?'",
+ "saida": {
+  "classe": "sem_resposta",
+  "acao": "hint",
+  "diagnostico": "indeterminado",
+  "confianca": 0.99,
+  "fala": "Você não precisa conhecer o tamanho do tanque, porque as 6 horas já se referem a encher esse mesmo tanque. Que cálculo você faria com 6 e 3 para encontrar o tempo com as três torneiras?",
+  "justificativa": "A fala pergunta sobre um dado do problema, sem afirmar um valor, então é classificada como sem resposta. Como é um erro no degrau pump, avanço para hint e respondo à pergunta sem revelar o resultado do passo.",
+  "citacoes": [
+   {
+    "secao": "P3.4",
+    "trecho": "Sem resposta: a fala não afirma nenhum valor (\"não sei\", fala vazia, só hesitação, pergunta sobre um dado). Trata-se como erro para a escada (P2.5)."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 13866
+}

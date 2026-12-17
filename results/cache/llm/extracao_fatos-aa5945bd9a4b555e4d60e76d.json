@@ -1,0 +1,61 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nCONVERSA RECENTE:\nAluno: Primeiro somo os preços: 450\nTutor: Certo, o custo total é R$ 450. Como você encontra 20% desse valor?\nAluno: Eu multiplico 450 por 0,20, mas não sei se dá 90.\nTutor: Confira pela ideia de que 20% é o dobro de 10%: quanto é 10% de R$ 450 e, então, 20%?\nFALA DO ALUNO: '10% de 450 é 45, então 20% dá 90 reais.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 90,
+   "trecho": "20% dá 90 reais",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 10,
+    "trecho": "10%",
+    "negado": false
+   },
+   {
+    "valor": 450,
+    "trecho": "450",
+    "negado": false
+   },
+   {
+    "valor": 45,
+    "trecho": "45",
+    "negado": false
+   },
+   {
+    "valor": 20,
+    "trecho": "20%",
+    "negado": false
+   },
+   {
+    "valor": 90,
+    "trecho": "90 reais",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 450,
+    "operacao": "*",
+    "b": 0.1,
+    "resultado": 45,
+    "trecho": "10% de 450 é 45"
+   },
+   {
+    "a": 450,
+    "operacao": "*",
+    "b": 0.2,
+    "resultado": 90,
+    "trecho": "20% dá 90 reais"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 5267
+}

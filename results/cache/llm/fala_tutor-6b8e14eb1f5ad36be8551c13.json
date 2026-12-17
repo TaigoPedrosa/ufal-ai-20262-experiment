@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nESTRATÉGIA SEGUIDA: multiplicar pela taxa\nPASSO EM CURSO: Alunos que preferem futebol: 250*0.4 = 100 (este resultado só pode aparecer em resposta_dada)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: dá 1000\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: porcentagem sem base: 1000 trata a porcentagem como número absoluto (P5.2)\nTIPO DA FALA: dica",
+ "saida": {
+  "fala": "Os 250 alunos representam 100% da pesquisa. Como 40% é apenas uma parte desse total, o número de alunos pode ser maior que 250?"
+ },
+ "latencia_ms": 9585
+}

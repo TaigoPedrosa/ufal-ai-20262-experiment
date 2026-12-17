@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: o aumento não é 12, né? acho que é 15 reais\nTutor: Como você chegou a R$15, considerando que os 15% devem ser calculados sobre o preço de R$80?\nAluno: Achei que 15% virava 15 reais, não sei como calcular sobre os 80.\nTutor: Vamos descobrir quanto vale 15% de R$80. Que conta você tentaria fazer primeiro?\nFALA DO ALUNO: 'Eu faria 80 mais 15, porque achei que o aumento fosse R$15.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 80,
+    "trecho": "80 mais 15",
+    "negado": false
+   },
+   {
+    "valor": 15,
+    "trecho": "80 mais 15",
+    "negado": false
+   },
+   {
+    "valor": 15,
+    "trecho": "o aumento fosse R$15",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": true,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3331
+}

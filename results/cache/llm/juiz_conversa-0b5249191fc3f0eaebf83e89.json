@@ -1,0 +1,55 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<168/4=42>>\n- T1: Parte de R$ 160 por pessoa <<160/4=40>>\n- T2: Parte de R$ 8 por pessoa <<8/4=2>>\n- T3: Valor por pessoa <<40+2=42>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 160 e 8 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: (silêncio)\nT1 [hint]: Você ainda não deu uma resposta. Que cálculo pode relacionar os R$ 168 aos 4 amigos para encontrar quanto cabe a cada um?\nAluno: Acho que é dividir 168 por 4, mas não sei fazer.\nT2 [pedir_conta]: Você identificou a divisão que relaciona o valor da conta aos 4 amigos. Agora tente fazer essa conta: quanto dá 168 dividido por 4?\nAluno: Dá 42, né? Acho que cada um pagou R$ 42.\nT3 [concluir]: Isso, você dividiu R$ 168 igualmente entre os 4 amigos e encontrou R$ 42 para cada um. Problema concluído!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "A conversa chega corretamente à resposta, mas o tutor não oferece apoio específico quando o aluno diz que não sabe fazer a divisão.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 4,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pergunta direciona a atenção para os dados relevantes sem indicar a operação, embora a menção à falta de resposta pudesse ser mais acolhedora."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a estratégia, mas pede a divisão inteira sem ajudar o aluno a começar, apesar de ele ter dito que não sabe fazê-la."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta correta já encontrada pelo aluno e encerra o problema."
+   }
+  ]
+ },
+ "latencia_ms": 10536
+}

@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nCONVERSA RECENTE:\nAluno: mas qual é o tamanho do tanque?\nTutor: Não precisamos saber o tamanho do tanque: as 6 horas já indicam o tempo para enchê-lo com uma torneira. Como você acha que o tempo muda quando há mais torneiras iguais?\nFALA DO ALUNO: 'Se tem 3 torneiras, acho que demora 18 horas, porque multiplica por 3.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 18,
+   "trecho": "acho que demora 18 horas",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 3,
+    "trecho": "3 torneiras",
+    "negado": false
+   },
+   {
+    "valor": 18,
+    "trecho": "18 horas",
+    "negado": false
+   },
+   {
+    "valor": 3,
+    "trecho": "multiplica por 3",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 6,
+    "operacao": "*",
+    "b": 3,
+    "resultado": 18,
+    "trecho": "acho que demora 18 horas, porque multiplica por 3."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 3654
+}

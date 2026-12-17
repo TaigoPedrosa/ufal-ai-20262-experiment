@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nESTADO: caminho A, passo P1, degrau hint; passos feitos: nenhum; próximos passos aceitos (P2.8): P1 (resultado 12), Q1 (resultado 92), P2 (resultado 92)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\naluno: o aumento não é 12, né? acho que é 15 reais\ntutor: Você está considerando 15 reais para o aumento. Como pode usar os 15% e o preço de R$ 80 para encontrar o valor do aumento?\nFALA DO ALUNO: 'Não sei, pensei que 15% fosse 15 reais. Como uso os 80?'",
+ "saida": {
+  "classe": "sem_resposta",
+  "acao": "responder_duvida",
+  "diagnostico": "indeterminado",
+  "confianca": 0.97,
+  "fala": "Você pode tratar 15% como 15 a cada 100 e usar os R$ 80 como base: calcule 80 × 15/100. Quanto dá essa conta?",
+  "justificativa": "Você não afirmou um valor; perguntou como usar os R$ 80. Respondo à dúvida indicando o cálculo, sem revelar o resultado do passo atual.",
+  "citacoes": [
+   {
+    "secao": "P3.4",
+    "trecho": "Sem resposta: a fala não afirma nenhum valor (\"não sei\", fala vazia, só hesitação, pergunta sobre um dado)."
+   },
+   {
+    "secao": "P6.5",
+    "trecho": "Pergunta sobre um valor: responder_duvida, mais as intenções de erro do número de tentativas."
+   },
+   {
+    "secao": "P6.8",
+    "trecho": "O resultado do passo em curso só pode aparecer na fala do tutor em resposta dada, ou ao responder a uma pergunta depois que a resposta já foi dada."
+   }
+  ]
+ },
+ "latencia_ms": 10795
+}

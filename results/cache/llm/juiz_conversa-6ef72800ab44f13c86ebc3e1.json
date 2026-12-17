@@ -1,0 +1,69 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS:\n- S1: Páginas em 1/4 do livro <<240/4=60>>\n- S2: Páginas em 3/4 do livro <<60*3=180>>\n- T1: Triplo das páginas <<240*3=720>>\n- T2: Um quarto do triplo <<720/4=180>>\nCAMINHOS DE SOLUÇÃO:\n- A (um quarto e depois três quartos): S1 → S2\n- B (triplo e depois um quarto): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: professor, vai ter jogo do CSA hoje?\nT1 [redirecionar]: Vamos voltar ao problema do livro: que informação você pode usar para descobrir quantas páginas Ana leu?\nAluno: Tem 240 páginas e ela leu 3/4, mas não sei como usar isso.\nT2 [encorajar]: Tudo bem, vamos por partes: o 4 indica em quantas partes iguais o livro foi dividido. Qual seria um primeiro passo para descobrir o tamanho de uma dessas partes?\nAluno: Acho que tenho que dividir 240 por 4, né?\nT3 [pedir_conta]: Isso, você identificou o caminho. Qual conta faria para encontrar as páginas de uma dessas partes?\nAluno: 240 dividido por 4 dá 60 páginas, né?\nT4 [proximo_passo]: Isso, são 60 páginas em cada parte. Como você pode usar esse valor para descobrir quantas páginas correspondem às 3 partes que Ana leu?\nAluno: Multiplico 60 por 3, aí dá 180 páginas.\nT5 [concluir]: Isso, 60 × 3 = 180 páginas. Você concluiu que Ana leu 180 páginas; diga brevemente o que aprendeu.",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor conduz corretamente o aluno à resposta, embora T3 peça uma conta que o aluno já havia proposto.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor retoma o problema e convida o aluno a identificar informações úteis."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala acolhe a dificuldade e oferece uma pista correta sem indicar a operação."
+   },
+   {
+    "turno": 3,
+    "adequacao": 3,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a estratégia, mas pede novamente a conta que o aluno já propôs em vez de solicitar seu resultado."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala confirma o resultado apresentado pelo aluno e pergunta como avançar para as três partes."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a solução já apresentada pelo aluno e encerra com uma breve reflexão."
+   }
+  ]
+ },
+ "latencia_ms": 8677
+}

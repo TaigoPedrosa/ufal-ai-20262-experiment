@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSO EM FOCO: Valor por pessoa: 215/5 = 43 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: posso separar em 200 e 15 e dividir mais fácil\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 0\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_conta",
+  "justificativa": "O aluno propôs uma estratégia útil, e pedir a primeira conta permite que ele a coloque em prática.",
+  "fala": "Boa estratégia. Qual é a primeira conta que você faria ao separar 215 em 200 e 15?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 12529
+}

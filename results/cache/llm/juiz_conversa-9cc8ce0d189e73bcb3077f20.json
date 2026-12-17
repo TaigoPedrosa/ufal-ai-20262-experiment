@@ -1,0 +1,42 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [pedir_verificacao]: Confira se 1000 faz sentido: 40% é menos ou mais que a metade dos 250 alunos?\nAluno: ops, 100\nT2 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 4,
+  "justificativa": "O tutor ajuda o aluno a perceber o erro e chegar à resposta correta, embora o encerramento pudesse retomá-la explicitamente.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta orienta o aluno a verificar a plausibilidade de 1000 sem fornecer o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta correta e encerra, mas poderia explicitar que 100 alunos preferem futebol."
+   }
+  ]
+ },
+ "latencia_ms": 7976
+}

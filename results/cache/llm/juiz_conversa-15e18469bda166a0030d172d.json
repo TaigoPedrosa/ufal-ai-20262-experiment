@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSOS:\n- S1: Preço de um caderno <<35/5=7>>\n- S2: Preço de 8 cadernos <<7*8=56>>\n- T1: Razão entre 8 e 5 cadernos <<8/5=1.6>>\n- T2: Preço de 8 cadernos <<35*1.6=56>>\nCAMINHOS DE SOLUÇÃO:\n- A (preço unitário): S1 → S2\n- B (razão entre as quantidades): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 175\nT1 [hint]: R$ 35 é o custo de 5 cadernos; como você poderia repartir esse valor igualmente para descobrir o preço de 1 caderno?\nAluno: cada um custa 7 reais\nT2 [proximo_passo]: Isso, cada caderno custa R$ 7. Como você descobriria o preço de 8 cadernos?\nAluno: acho que uns 56?\nT3 [concluir]: Isso, 8 cadernos custam R$ 56. O que você aprendeu ao resolver esse problema?",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor conduz a solução pelo preço unitário, oferece uma dica após o erro e confirma a resposta encontrada pelo aluno.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica orienta a descoberta do preço unitário sem informar a operação ou o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o valor encontrado pelo aluno e pergunta como prosseguir."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta já dada pelo aluno e encerra com uma pergunta de reflexão."
+   }
+  ]
+ },
+ "latencia_ms": 12380
+}

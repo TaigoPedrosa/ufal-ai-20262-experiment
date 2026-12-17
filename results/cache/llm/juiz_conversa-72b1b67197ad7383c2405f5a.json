@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nT1 [pedir_justificativa]: O enunciado diz que cada galinha recebe 3 copos no dia, divididos em 3 refeições. Como você interpretou essa divisão ao montar sua conta?\nAluno: Achei que eram 3 copos em cada refeição, por isso fiz 60 vezes 3.\nT2 [hint]: Os 3 copos são para o dia inteiro, não para cada refeição. Como você pode considerar esses 3 copos para as 20 galinhas?\nAluno: Então são 20 vezes 3, que dá 60 copos no dia?\nT3 [proximo_passo]: Isso, são 60 copos no dia. Sabendo que já foram servidos 15 de manhã e 25 à tarde, quantos copos faltam para completar o total?\nAluno: Faltam 60 menos 15 menos 25, então 20 copos.\nT4 [concluir]: Isso, faltam 20 copos para a última refeição. O que você aprendeu sobre dividir a quantidade diária entre as refeições?",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor identifica a interpretação equivocada, ajuda o aluno a corrigi-la e acompanha seu caminho válido até a resposta.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Retoma corretamente o enunciado e pede ao aluno que explique sua interpretação."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica esclarece o equívoco e orienta o próximo passo sem dizer a operação ou o resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma o total encontrado pelo aluno e pergunta pelo restante, permitindo a subtração direta das duas porções."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma a resposta já encontrada e encerra com uma pergunta de reflexão pertinente."
+   }
+  ]
+ },
+ "latencia_ms": 9415
+}

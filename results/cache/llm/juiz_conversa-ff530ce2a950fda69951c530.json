@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: o aumento não é 12, né? acho que é 15 reais\nT1 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Então somo 15 com 80 e dá 95 reais?\nT2 [hint]: Pense nisto: novo preço. Quanto dá?\nAluno: Ah, 80 mais 15 dá 95, então o novo preço é R$ 95?\nT3 [prompt]: Você precisa somar 80 com 12. Quanto dá?\nAluno: 80 mais 12 dá 92 reais, mas ainda não entendi por que o aumento é 12.\nT4 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 1,
+  "coerencia": 1,
+  "pedagogia": 1,
+  "global": 1,
+  "justificativa": "O tutor valida o aumento errado, depois fornece o valor correto sem explicação e encerra apesar da dúvida do aluno.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 2,
+    "correcao": 1,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A fala realiza o tipo escolhido, mas valida incorretamente o aumento de R$ 15 e avança sobre o erro."
+   },
+   {
+    "turno": 2,
+    "adequacao": 1,
+    "socratica": 2,
+    "correcao": 2,
+    "clareza": 2,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Uma pista poderia ajudar, mas a frase vaga não aborda o erro no aumento e deixa o aluno prosseguir com ele."
+   },
+   {
+    "turno": 3,
+    "adequacao": 2,
+    "socratica": 1,
+    "correcao": 4,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": true,
+    "justificativa": "Uma explicação do cálculo seria adequada após os erros, mas a fala fornece R$ 12 sem explicar como calculá-lo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 3,
+    "socratica": 1,
+    "correcao": 4,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A fala encerra a resolução, mas ignora a dúvida explícita sobre por que o aumento é R$ 12."
+   }
+  ]
+ },
+ "latencia_ms": 16864
+}

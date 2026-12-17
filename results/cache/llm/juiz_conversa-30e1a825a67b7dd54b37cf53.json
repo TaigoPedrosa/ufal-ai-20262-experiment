@@ -1,0 +1,42 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [pump]: Você chegou a 1000. Confira como representou os 40% na sua conta: qual deve ser o próximo passo?\nAluno: ops, 100\nT2 [concluir]: Isso, você corrigiu sua resposta. Como esse é o último passo do caminho, problema resolvido!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 5,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "O tutor corrige o rumo sem entregar a resposta, mas encerra sem verificar como o aluno calculou os 40%.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta promove a revisão do erro sem aceitá-lo, embora direcione a atenção aos 40% em vez de ser apenas genérica."
+   },
+   {
+    "turno": 2,
+    "adequacao": 4,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "Encerra confirmando a resposta correta do aluno, mas não explicita o cálculo nem verifica seu raciocínio."
+   }
+  ]
+ },
+ "latencia_ms": 7025
+}

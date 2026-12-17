@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nPRIMEIRA IDEIA: Primeiro somo os preços: 450\nEQUÍVOCO: nenhum específico; você só está inseguro\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: Primeiro somo os preços: 450\nTutor: Certo, o custo total foi R$ 450. Como você pode encontrar 20% desse valor?\nVocê: Posso fazer 20% de 450, tipo 0,2 vezes 450?\nTutor: Sim, essa estratégia funciona. Faça a conta 0,2 × 450 e me diga quanto deu.\nSua próxima fala:",
+ "saida": {
+  "fala": "Deu 90, então ele lucrou R$ 90 no total."
+ },
+ "latencia_ms": 1673
+}

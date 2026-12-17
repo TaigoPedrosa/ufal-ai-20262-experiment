@@ -1,0 +1,78 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 80\nT1 [pedir_justificativa]: Como você chegou a 80 e quais valores do enunciado usou?\nAluno: Somei 50, 18 e 12, porque achei que era pra somar tudo.\nT2 [pedir_conta]: Entendi que você somou os três valores. Qual conta você fez primeiro?\nAluno: Fiz 50 + 18 primeiro, que deu 68.\nT3 [hint]: Para descobrir quanto foi gasto ao todo, quais valores do enunciado representam gastos?\nAluno: Os gastos são 18 do lanche e 12 do ônibus.\nT4 [prompt]: Agora junte os valores do lanche e do ônibus para descobrir quanto Pedro gastou ao todo. Quanto dá?\nAluno: 18 + 12 dá 30.\nT5 [proximo_passo]: Isso, os gastos somam 30 reais. Qual conta permite descobrir quanto restou dos 50 reais?\nAluno: Faço 50 menos 30, então sobrou R$ 20.\nT6 [concluir]: Isso, sobraram R$ 20. Que bom que você identificou quanto foi gasto e calculou o que restou.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor investiga o raciocínio inicial, ajuda a corrigir a escolha dos valores e conduz o aluno até a resposta sem antecipá-la.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem indicar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta investiga como o aluno chegou a 80, sem validar o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a estratégia relatada e pede a primeira conta, sem afirmá-la correta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica leva o aluno a identificar os gastos sem dizer a operação nem o resultado."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala orienta a juntar os gastos e deixa o cálculo para o aluno."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o total encontrado pelo aluno e pergunta qual conta fazer em seguida."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma a resposta já encontrada pelo aluno e retoma o raciocínio usado."
+   }
+  ]
+ },
+ "latencia_ms": 11998
+}

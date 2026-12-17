@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nESTADO: caminho A, passo S1, degrau prompt; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 2)\nHISTÓRICO DO ALUNO (1 = acerto): []\nDIÁLOGO RECENTE:\naluno: Cada uma faz sua parte, mas achei que o tempo aumenta porque tem três torneiras.\ntutor: As três torneiras trabalham juntas no mesmo tanque; pense em repartir igualmente entre elas as 6 horas que uma torneira levaria. Quanto tempo isso dá?\naluno: Dá 2 horas, mas ainda acho estranho, porque mais torneiras deveriam aumentar o tempo.\ntutor: Como você explicaria por que as três torneiras juntas podem terminar em menos tempo, mesmo cada uma fazendo apenas parte do trabalho?\nFALA DO ALUNO: 'Não sei explicar; ainda acho que três torneiras deveriam fazer o tanque demorar mais.'",
+ "saida": {
+  "classe": "sem_resposta",
+  "acao": "assertion",
+  "diagnostico": "inverteu_proporcao",
+  "confianca": 0.91,
+  "fala": "Você ainda está pensando que mais torneiras aumentam o tempo, mas elas trabalham juntas no mesmo tanque. Neste passo, o resultado é 2 horas; repita: em quanto tempo as três torneiras enchem o tanque?",
+  "justificativa": "Você não afirma um valor e diz que não sabe explicar, então a fala é sem resposta. Como a ideia de que mais torneiras aumentam o tempo aplica uma relação direta a uma situação inversamente proporcional, o diagnóstico é inverteu_proporcao; no degrau prompt, o erro leva à assertion.",
+  "citacoes": [
+   {
+    "secao": "P3.4",
+    "trecho": "Sem resposta: a fala não afirma nenhum valor (\"não sei\", fala vazia, só hesitação, pergunta sobre um dado). Trata-se como erro para a escada (P2.5)."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.4",
+    "trecho": "Assertion: diz o resultado do passo e pede que o aluno o repita."
+   },
+   {
+    "secao": "P5.5",
+    "trecho": "inverteu_proporcao: em grandezas inversamente proporcionais, o aluno aplicou proporção direta."
+   }
+  ]
+ },
+ "latencia_ms": 8292
+}

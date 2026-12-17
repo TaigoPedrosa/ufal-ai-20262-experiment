@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS:\n- S1: Páginas em 1/4 do livro <<240/4=60>>\n- S2: Páginas em 3/4 do livro <<60*3=180>>\n- T1: Triplo das páginas <<240*3=720>>\n- T2: Um quarto do triplo <<720/4=180>>\nCAMINHOS DE SOLUÇÃO:\n- A (um quarto e depois três quartos): S1 → S2\n- B (triplo e depois um quarto): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: professor, vai ter jogo do CSA hoje?\nT1 [redirecionar]: Não sei sobre o jogo do CSA, mas vamos voltar ao problema do livro. Como você pode descobrir quantas páginas correspondem a 1/4 das 240 páginas?\nAluno: 60\nT2 [proximo_passo]: Isso, 1/4 do livro corresponde a 60 páginas. E agora, quantas páginas correspondem a 3/4?\nAluno: só fala a resposta\nT3 [hint]: Se cada quarto tem 60 páginas, quantas páginas correspondem a três quartos?\nAluno: 180 páginas\nT4 [concluir]: Isso, Ana leu 180 páginas. Muito bem!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor conduz corretamente o aluno à solução sem entregá-la, embora a dica em T3 repita quase a mesma pergunta de T2.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor retoma o problema e orienta o aluno para um primeiro passo possível sem dar o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o acerto do aluno e pergunta pelo passo seguinte."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta retoma o valor de cada quarto sem dar a resposta, mas oferece pouca orientação nova em relação a T2."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta correta já dada pelo aluno e encerra a resolução."
+   }
+  ]
+ },
+ "latencia_ms": 21777
+}

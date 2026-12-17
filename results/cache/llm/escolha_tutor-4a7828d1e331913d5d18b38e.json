@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSO EM FOCO: Valor do aumento: 200*0.1 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: volta pra 200, né? sobe 10 e desce 10\nTutor: Pense nisto: valor do aumento. Quanto dá?\nÚLTIMA FALA DO ALUNO: 22\nAVALIAÇÃO DO SISTEMA: parcial; equívoco: resultado intermediário: 22 é o resultado do passo S3 (P5.3); tentativas neste passo: 1\nHABILIDADE ANTERIOR: EF07MA02: Resolver e elaborar problemas que envolvam porcentagens, como acréscimos e decréscimos simples\nINTENÇÕES LIBERADAS: hint, prompt, caso_simples",
+ "saida": {
+  "intencao": "prompt",
+  "justificativa": "A resposta do aluno não corresponde ao passo em foco, então é melhor orientar o cálculo sem revelar o resultado.",
+  "fala": "Para encontrar 10% de 200, pense em quanto vale um décimo de 200; como você calcula esse décimo?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 12458
+}

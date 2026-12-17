@@ -1,0 +1,75 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [pedir_verificacao]: Confira se 1000 faz sentido: 40% é menos ou mais que a metade dos 250 alunos?\nAluno: É menos que a metade, mas ainda acho que dá 1000.\nT2 [caso_simples]: Se fossem 10 alunos e 40% preferissem futebol, quantos alunos seriam?\nAluno: Seriam 4, mas com 250 ainda acho que dá 1000.\nT3 [pedir_justificativa]: Como você chegou a 1000 ao aplicar a ideia de 40% aos 250 alunos?\nAluno: Fiz 250 vezes 40, sem dividir por 100, por isso deu 1000.\nT4 [assertion]: Para calcular 40% de 250, faça 250 × 40 ÷ 100 = 100 alunos. Você pode repetir esse cálculo?\nAluno: 250 vezes 40 dividido por 100 dá 100 alunos.\nT5 [concluir]: Isso, 100 alunos preferem futebol. Você explicou corretamente o cálculo; bom trabalho!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 4,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor investiga o erro e aumenta a ajuda após a persistência da dificuldade, mas poderia ter abordado explicitamente a multiplicação incorreta do aluno.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A comparação com a metade propõe uma estimativa pertinente para verificar a resposta errada."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O caso com 10 alunos torna o mesmo raciocínio mais acessível sem fornecer o resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Pedir a explicação ajuda a identificar por que o aluno mantém a resposta incorreta."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após a persistência do erro, apresenta corretamente o cálculo e pede sua repetição, embora não destaque o erro em 250 vezes 40."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 4,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma o resultado correto, mas diz que o aluno explicou o cálculo quando ele apenas o repetiu."
+   }
+  ]
+ },
+ "latencia_ms": 15610
+}

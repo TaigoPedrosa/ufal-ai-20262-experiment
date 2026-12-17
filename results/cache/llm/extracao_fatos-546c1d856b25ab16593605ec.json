@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nCONVERSA RECENTE:\nAluno: É menos que a metade, mas ainda acho que dá 1000.\nTutor: Vamos testar com um grupo menor: se houvesse 10 alunos e 40% preferissem futebol, quantos seriam?\nAluno: Seriam 4, mas não entendi como isso muda os 1000.\nTutor: Você encontrou 4 para um grupo de 10 alunos. Qual seria a primeira conta para relacionar esse grupo aos 250 alunos?\nFALA DO ALUNO: 'Eu dividiria 250 por 10 pra ver quantos grupos tem, mas ainda acho que dá 1000.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 1000,
+   "trecho": "mas ainda acho que dá 1000",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 250,
+    "trecho": "250 por 10",
+    "negado": false
+   },
+   {
+    "valor": 10,
+    "trecho": "250 por 10",
+    "negado": false
+   },
+   {
+    "valor": 1000,
+    "trecho": "mas ainda acho que dá 1000",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 5577
+}

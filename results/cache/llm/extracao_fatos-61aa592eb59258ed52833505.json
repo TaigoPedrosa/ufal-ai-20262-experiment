@@ -1,0 +1,23 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPERGUNTA DO TUTOR: Pense nisto: valor do aumento. Quanto dá?\nFALA DO ALUNO: '12 reais'",
+ "saida": {
+  "resposta_final": {
+   "valor": 12,
+   "trecho": "12 reais",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 12,
+    "trecho": "12 reais",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2973
+}

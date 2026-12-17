@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSO EM FOCO: Ração já servida: 15+25 = 40 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nTutor: O enunciado diz que cada galinha recebe 3 copos no dia, divididos em 3 refeições. Como você interpretou essa divisão ao montar sua conta?\nAluno: Achei que eram 3 copos em cada refeição, por isso fiz 60 vezes 3.\nTutor: Se fossem 2 galinhas e cada uma recebesse 3 copos no dia, quantos copos seriam ao todo nesse dia?\nAluno: Seriam 18 copos, porque cada uma receberia 3 copos em cada refeição.\nTutor: São 3 copos por galinha no dia, não em cada refeição. Para as 20 galinhas, o total é 3 × 20 = 60 copos; repita esse cálculo.\nÚLTIMA FALA DO ALUNO: 3 vezes 20 dá 60 copos no dia.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 3\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa, caso_simples, assertion\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "O aluno acertou o total diário e agora pode avançar para calcular quanto já foi servido.",
+  "fala": "Isso, são 60 copos no dia. Quantos copos já foram servidos entre a manhã e a tarde?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 4829
+}

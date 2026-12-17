@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: o aumento não é 12, né? acho que é 15 reais\nT1 [hint]: Pense nisto: valor do aumento. Quanto dá?\nAluno: 12 reais\nT2 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: então fica 92\nT3 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor acompanha o caminho do aluno até a solução, mas a dica não oferece orientação concreta para calcular o aumento.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 3,
+    "revela_resposta": false,
+    "justificativa": "A fala pede o valor do aumento, mas não dá uma pista que ajude o aluno a calculá-lo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o aumento correto e pergunta pelo próximo passo sem entregá-lo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor encerra confirmando a solução correta do aluno, embora não retome explicitamente o preço final."
+   }
+  ]
+ },
+ "latencia_ms": 7063
+}

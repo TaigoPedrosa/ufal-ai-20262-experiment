@@ -1,0 +1,87 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 80\nT1 [hint]: Quais números representam os gastos de Pedro e qual representa o dinheiro que ele tinha antes?\nAluno: 18 e 12 são os gastos, e 50 era o dinheiro que ele tinha antes.\nT2 [prompt]: Para achar o total gasto, reúna o valor do lanche e o do ônibus. Que conta representa isso?\nAluno: 18 + 12, que dá 30.\nT3 [proximo_passo]: Isso, os gastos somam R$ 30. Como você pode usar esse total para descobrir quanto sobrou dos R$ 50?\nAluno: Somando os 30 aos 50, dá R$ 80, né?\nT4 [pedir_verificacao]: Se tivessem sobrado R$ 80, ao tirar os R$ 30 gastos você voltaria aos R$ 50 iniciais?\nAluno: Aí voltaria sim... mas achei que era pra somar tudo.\nT5 [pedir_justificativa]: O que fez você pensar que deveria somar os R$ 50 aos gastos?\nAluno: Porque somei todos os números, mas não sei por que teria que subtrair.\nT6 [prompt]: Os R$ 50 eram o total que Pedro tinha, e os R$ 30 já foram gastos. Para saber o que sobrou, pense em quanto resta do total depois de separar o que foi gasto.\nAluno: Ah, então tiro os 30 dos 50: sobram R$ 20.\nT7 [concluir]: Isso mesmo, sobraram R$ 20. O que você aprendeu sobre como descobrir quanto resta depois de um gasto?",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 3,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O tutor conduz o aluno à resposta, mas propõe uma verificação invertida que reforça temporariamente o erro de somar os gastos ao valor inicial.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica orienta o aluno a identificar os valores relevantes sem indicar uma operação."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor explica que os gastos devem ser reunidos e pede a conta sem fornecer o resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala confirma o total encontrado pelo aluno e pergunta como usá-lo no próximo passo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 2,
+    "socratica": 1,
+    "correcao": 2,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "Embora 80 menos 30 seja 50, essa verificação inverte a relação entre sobra e gastos e acaba reforçando a resposta errada."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor pergunta pelo raciocínio do aluno sem validar a soma equivocada."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala explica a relação entre o valor inicial e o gasto sem entregar a resposta."
+   },
+   {
+    "turno": 7,
+    "adequacao": 4,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a solução já encontrada pelo aluno e propõe reflexão, embora a pergunta adicional não encerre diretamente a conversa."
+   }
+  ]
+ },
+ "latencia_ms": 12831
+}

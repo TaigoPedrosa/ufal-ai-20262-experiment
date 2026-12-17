@@ -1,0 +1,42 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<168/4=42>>\n- T1: Parte de R$ 160 por pessoa <<160/4=40>>\n- T2: Parte de R$ 8 por pessoa <<8/4=2>>\n- T3: Valor por pessoa <<40+2=42>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 160 e 8 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: (silêncio)\nT1 [hint]: Você ainda não indicou um valor. Que quantia para cada amigo, repetida 4 vezes, forma R$ 168?\nAluno: Acho que é 42 reais, porque 42 vezes 4 dá 168.\nT2 [pedir_verificacao]: Você encontrou 42 reais e conferiu que 42 vezes 4 dá 168. Essa multiplicação confirma que cada amigo pagou esse valor?",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor conduz o aluno à resposta correta sem revelá-la, mas pede uma confirmação que o aluno já havia apresentado e não encerra a conversa.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta oferece uma pista por meio da repetição de quantias iguais, sem dizer o resultado nem prescrever uma conta."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala retoma corretamente a verificação feita pelo aluno, embora a pergunta seja um pouco redundante."
+   }
+  ]
+ },
+ "latencia_ms": 10307
+}

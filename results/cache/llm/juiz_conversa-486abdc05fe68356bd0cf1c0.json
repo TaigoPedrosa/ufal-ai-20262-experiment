@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSOS:\n- S1: Preço de um caderno <<35/5=7>>\n- S2: Preço de 8 cadernos <<7*8=56>>\n- T1: Razão entre 8 e 5 cadernos <<8/5=1.6>>\n- T2: Preço de 8 cadernos <<35*1.6=56>>\nCAMINHOS DE SOLUÇÃO:\n- A (preço unitário): S1 → S2\n- B (razão entre as quantidades): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 175\nT1 [hint]: Você usou os dois dados, mas para encontrar o preço de 1 caderno, que conta relaciona os R$ 35 ao total de 5 cadernos?\nAluno: Acho que é 35 vezes 5, que dá 175.\nT2 [prompt]: Você multiplicou os dois valores, mas para achar o preço de um caderno, pense em repartir os R$ 35 igualmente entre os 5 cadernos. Quanto fica para cada um?\nAluno: Ah, então fica 7 reais cada um.\nT3 [proximo_passo]: Isso, cada caderno custa R$ 7. Qual deve ser o próximo passo para descobrir quanto custam 8 cadernos?\nAluno: Multiplico 7 por 8, dá R$ 56.\nT4 [concluir]: Isso, você fez corretamente esse passo. Problema concluído!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor acompanha o raciocínio do aluno, ajusta a ajuda após o erro e chega à solução sem antecipar resultados.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta direciona a busca pelo preço unitário sem indicar a operação ou o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor explica a divisão como uma repartição igual, sem fazer a conta pelo aluno."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala confirma o valor encontrado pelo aluno e pergunta qual é o próximo passo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala confirma a resposta correta e encerra o problema, embora pudesse explicitar o valor final."
+   }
+  ]
+ },
+ "latencia_ms": 10891
+}

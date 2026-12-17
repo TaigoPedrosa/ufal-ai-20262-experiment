@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: Então faço 15% de 80? Mas ainda não sei como calcular isso.\nTutor: Isso, você quer encontrar 15% de 80. Qual conta faria primeiro para representar que 15% são 15 partes de cada 100?\nAluno: Faço 15 dividido por 100 e depois multiplico por 80?\nTutor: Essa estratégia faz sentido. Qual é a primeira conta que você faria?\nFALA DO ALUNO: '15 dividido por 100 dá 0,15, né?'",
+ "saida": {
+  "resposta_final": {
+   "valor": 0.15,
+   "trecho": "15 dividido por 100 dá 0,15, né?",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 15,
+    "trecho": "15 dividido por 100",
+    "negado": false
+   },
+   {
+    "valor": 100,
+    "trecho": "15 dividido por 100",
+    "negado": false
+   },
+   {
+    "valor": 0.15,
+    "trecho": "dá 0,15",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 15,
+    "operacao": "/",
+    "b": 100,
+    "resultado": 0.15,
+    "trecho": "15 dividido por 100 dá 0,15"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 4342
+}

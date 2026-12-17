@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSO EM FOCO: Tempo com 3 torneiras: 6/3 = 2 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Pensei que mais torneiras multiplicam o tempo, então fiz 6 vezes 3.\nTutor: O que acontece com o trabalho de cada torneira quando as três funcionam ao mesmo tempo? Como isso sustenta a ideia de que o tempo aumenta?\nAluno: Cada uma faz sua parte, mas achei que o tempo aumenta porque tem três torneiras.\nTutor: As três torneiras trabalham juntas no mesmo tanque; pense em repartir igualmente entre elas as 6 horas que uma torneira levaria. Quanto tempo isso dá?\nAluno: Dá 2 horas, mas ainda acho estranho, porque mais torneiras deveriam aumentar o tempo.\nTutor: Como você explicaria por que as três torneiras juntas podem terminar em menos tempo, mesmo cada uma fazendo apenas parte do trabalho?\nÚLTIMA FALA DO ALUNO: Não sei explicar; ainda acho que três torneiras deveriam fazer o tanque demorar mais.\nAVALIAÇÃO DO SISTEMA: sem resposta; equívoco: indeterminado; tentativas neste passo: 2\nHABILIDADE ANTERIOR: EF07MA09: Utilizar, na resolução de problemas, a associação entre razão e fração\nAGENTES QUE DISCORDARAM DA AVALIAÇÃO: Neuro-simbólico: incorreto; Rede Bayesiana: incorreto\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, pedir_justificativa, pedir_justificativa, prompt, pedir_justificativa\nINTENÇÕES LIBERADAS: prompt, caso_simples, assertion, retomar_prerequisito",
+ "saida": {
+  "intencao": "caso_simples",
+  "justificativa": "Um caso com números menores pode ajudar você a perceber que as torneiras trabalham ao mesmo tempo, já que as tentativas de explicar o caso original não desfizeram a dúvida.",
+  "fala": "Vamos testar com números menores: se uma torneira levasse 3 horas para encher o tanque, quanto tempo levariam 3 torneiras iguais trabalhando juntas?",
+  "resposta_esperada": 1
+ },
+ "latencia_ms": 3175
+}

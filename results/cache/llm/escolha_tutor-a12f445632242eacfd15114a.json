@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSO EM FOCO: Páginas em 1/4 do livro: 240/4 = 60 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: professor, vai ter jogo do CSA hoje?\nAVALIAÇÃO DO SISTEMA: fora do tema; equívoco: indeterminado; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES LIBERADAS: redirecionar",
+ "saida": {
+  "intencao": "redirecionar",
+  "justificativa": "A pergunta sobre o jogo está fora do tema, então é melhor trazer o aluno de volta ao problema.",
+  "fala": "Vamos voltar ao problema do livro: que informação você pode usar para descobrir quantas páginas Ana leu?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 6684
+}

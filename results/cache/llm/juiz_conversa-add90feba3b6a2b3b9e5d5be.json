@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: o aumento não é 12, né? acho que é 15 reais\nT1 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: 12 reais\nT2 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: então fica 92\nT3 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 2,
+  "pedagogia": 2,
+  "global": 2,
+  "justificativa": "O aluno chega à resposta, mas o tutor confirma um valor incorreto e não o ajuda a corrigir o erro.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 1,
+    "socratica": 2,
+    "correcao": 1,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Embora pergunte pelo próximo passo, o tutor confirma incorretamente que o aumento é de 15 reais."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o aumento correto apresentado pelo aluno e pergunta pelo próximo passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor encerra após a resposta correta do aluno, embora pudesse explicitar o preço final."
+   }
+  ]
+ },
+ "latencia_ms": 8289
+}

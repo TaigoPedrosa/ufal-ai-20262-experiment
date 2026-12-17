@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSO EM FOCO: Preço de um caderno: 35/5 = 7 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: 175\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: operação trocada: 175 sai dos operandos 35 e 5 com outra operação (P5.1); tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES LIBERADAS: hint, pedir_justificativa, pedir_verificacao, repetir_passo, encorajar",
+ "saida": {
+  "intencao": "hint",
+  "justificativa": "O aluno ainda não tentou este passo corretamente; uma pergunta pode ajudá-lo a pensar no preço de apenas um caderno.",
+  "fala": "Se 5 cadernos juntos custam R$ 35, como você descobriria o preço de apenas 1?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 11152
+}

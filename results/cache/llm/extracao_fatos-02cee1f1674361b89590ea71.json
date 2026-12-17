@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nCONVERSA RECENTE:\nAluno: Faltam 60 menos 15 menos 25, então 20 copos.\nTutor: Como você considerou os copos servidos de manhã e à tarde na sua conta?\nAluno: Subtraí os 15 da manhã e os 25 da tarde do total de 60 copos.\nTutor: Para descobrir quantos copos já foram servidos, como você pode juntar as quantidades da manhã e da tarde?\nFALA DO ALUNO: 'Somando 15 com 25, já foram servidos 40 copos.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 40,
+   "trecho": "Somando 15 com 25, já foram servidos 40 copos.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 15,
+    "trecho": "Somando 15 com 25",
+    "negado": false
+   },
+   {
+    "valor": 25,
+    "trecho": "Somando 15 com 25",
+    "negado": false
+   },
+   {
+    "valor": 40,
+    "trecho": "já foram servidos 40 copos",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 15,
+    "operacao": "+",
+    "b": 25,
+    "resultado": 40,
+    "trecho": "Somando 15 com 25, já foram servidos 40 copos."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3364
+}

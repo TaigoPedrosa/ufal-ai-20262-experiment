@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nPASSO EM FOCO: Lucro de 20% sobre o custo: 450*0.2 = 90 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Primeiro somo os preços: 450\nTutor: Certo, o custo total foi R$ 450. Como você pode encontrar 20% desse valor?\nAluno: Posso fazer 20% de 450, tipo 0,2 vezes 450?\nTutor: Sim, essa é uma boa forma de encontrar 20%; quanto dá essa conta?\nÚLTIMA FALA DO ALUNO: Dá 90 reais, né?\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 1\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES JÁ USADAS NESTE PASSO: hint\nINTENÇÕES LIBERADAS: concluir",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "O aluno encontrou corretamente o lucro total e a intenção concluir está liberada.",
+  "fala": "Isso, Miguel lucrou R$ 90 no total. O que você aprendeu com esse problema?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 5399
+}

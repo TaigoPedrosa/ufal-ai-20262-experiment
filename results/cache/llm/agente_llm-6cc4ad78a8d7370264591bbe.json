@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nPASSOS:\n- S1: Total de alunos <<3*32=96>>\n- S2: Total de cadernos <<96*2=192>>\n- T1: Cadernos por turma <<32*2=64>>\n- T2: Total de cadernos <<64*3=192>>\nCAMINHOS DE SOLUÇÃO:\n- A (alunos e depois cadernos): S1 → S2\n- B (cadernos por turma e depois turmas): T1 → T2\nESTADO: caminho A, passo S2, degrau pump; passos feitos: S1; próximos passos aceitos (P2.8): S2 (resultado 192), T1 (resultado 64), T2 (resultado 192)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 1, 0]\nDIÁLOGO RECENTE:\ntutor: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\naluno: são 96 alunos\ntutor: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: 'acho que 190'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "hint",
+  "diagnostico": "indeterminado",
+  "confianca": 0.98,
+  "fala": "Você propôs 190, mas esse valor não corresponde ao resultado do passo. Como você pode representar os 2 cadernos para cada um dos 96 alunos em uma conta?",
+  "justificativa": "O passo S2 está aberto e espera 192; 190 não corresponde a nenhum dos resultados aceitos. Como é um erro no pump, subo um degrau para hint; não há conta apresentada que permita identificar a origem do erro.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   },
+   {
+    "secao": "P5.8",
+    "trecho": "conta_errada: uma conta que o aluno mostra, explícita ou implícita, está errada"
+   }
+  ]
+ },
+ "latencia_ms": 6089
+}

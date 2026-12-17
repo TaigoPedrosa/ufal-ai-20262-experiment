@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSO EM FOCO: Alunos que preferem futebol: 250*0.4 = 100 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: dá 1000\nTutor: Como você chegou a 1000 a partir dos 40% e dos 250 alunos?\nÚLTIMA FALA DO ALUNO: Multipliquei 40 por 250 e deu 1000.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: conta errada: 1000 trata a porcentagem como número absoluto (P5.2); tentativas neste passo: 1\nCONTAS ERRADAS DO ALUNO: 40 × 250 = 1000 (o certo é 10000)\nINTENÇÕES LIBERADAS: apontar_conta, hint, prompt, caso_simples",
+ "saida": {
+  "intencao": "prompt",
+  "justificativa": "O aluno tratou 40% como o número 40; explicar a porcentagem como fração do total pode ajudá-lo a montar a conta correta.",
+  "fala": "Pense em 40% como 40 partes de cada 100 e aplique essa fração ao total de 250 alunos. Que conta representa isso?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 4964
+}

@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: Não precisamos saber o tamanho do tanque: as 6 horas já indicam o tempo para enchê-lo com uma torneira. Como você acha que o tempo muda quando há mais torneiras iguais?\nAluno: 18 horas\nT2 [hint]: Se mais torneiras iguais trabalham ao mesmo tempo, o tanque leva mais ou menos tempo para encher?\nAluno: 2 horas\nT3 [pedir_justificativa]: Como você chegou a esse tempo? Explique também por que três torneiras levam menos tempo que uma.",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 4,
+  "justificativa": "O tutor conduz o aluno até a resposta sem entregá-la e pede justificativa, mas a conversa termina antes da confirmação e do encerramento.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo de forma clara."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala esclarece a dúvida sobre o tamanho do tanque e dá uma pista sem indicar a operação ou o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta leva o aluno a reconsiderar o efeito de aumentar o número de torneiras sem entregar a resposta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala pede que o aluno explique o resultado que ele próprio encontrou e a relação entre as grandezas."
+   }
+  ]
+ },
+ "latencia_ms": 8558
+}

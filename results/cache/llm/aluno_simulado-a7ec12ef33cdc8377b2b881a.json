@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPRIMEIRA IDEIA: volta pra 200, né? sobe 10 e desce 10\nEQUÍVOCO: porcentagem sem base\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: volta pra 200, né? sobe 10 e desce 10\nTutor: Pense nisto: valor do aumento. Quanto dá?\nSua próxima fala:",
+ "saida": {
+  "fala": "10% de 200 dá 20, então fica 220."
+ },
+ "latencia_ms": 2562
+}

@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nESTRATÉGIA SEGUIDA: subtrair um gasto de cada vez\nPASSO EM CURSO: Sobra depois do ônibus: 32-12 = 20 (este resultado só pode aparecer em resposta_dada)\nCONVERSA ATÉ AQUI:\nAluno: 80\nTutor: Pense nisto: total gasto. Quanto dá?\nÚLTIMA FALA DO ALUNO: sobraram 32 depois do lanche\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum\nTIPO DA FALA: proximo_passo",
+ "saida": {
+  "fala": "Isso, depois do lanche sobraram R$ 32. E quanto sobra depois de pagar os R$ 12 do ônibus?"
+ },
+ "latencia_ms": 6095
+}

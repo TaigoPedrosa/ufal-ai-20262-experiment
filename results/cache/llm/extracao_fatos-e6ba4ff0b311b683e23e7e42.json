@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: Os gastos são 18 do lanche e 12 do ônibus.\nTutor: Agora junte os valores do lanche e do ônibus para descobrir quanto Pedro gastou ao todo. Quanto dá?\nAluno: 18 + 12 dá 30.\nTutor: Isso, os gastos somam 30 reais. Qual conta permite descobrir quanto restou dos 50 reais?\nFALA DO ALUNO: 'Faço 50 menos 30, então sobrou R$ 20.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 20,
+   "trecho": "sobrou R$ 20",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 50,
+    "trecho": "50",
+    "negado": false
+   },
+   {
+    "valor": 30,
+    "trecho": "30",
+    "negado": false
+   },
+   {
+    "valor": 20,
+    "trecho": "R$ 20",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 50,
+    "operacao": "-",
+    "b": 30,
+    "resultado": 20,
+    "trecho": "Faço 50 menos 30, então sobrou R$ 20."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 1871
+}

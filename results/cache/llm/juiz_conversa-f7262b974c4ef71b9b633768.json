@@ -1,0 +1,75 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<215/5=43>>\n- T1: Parte de R$ 200 por pessoa <<200/5=40>>\n- T2: Parte de R$ 15 por pessoa <<15/5=3>>\n- T3: Valor por pessoa <<40+3=43>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 200 e 15 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: posso separar em 200 e 15 e dividir mais fácil\nT1 [pedir_conta]: Boa ideia separar a conta em 200 e 15. Quanto dá 200 dividido entre 5?\nAluno: 200 dá 40\nT2 [proximo_passo]: Isso, você encontrou quanto cabe da parte de R$ 200 para cada amigo. E quanto cabe da parte de R$ 15 para cada um?\nAluno: 15 dá 5\nT3 [apontar_conta]: Você separou corretamente a parte de R$ 15, mas o cálculo por pessoa precisa ser revisto. Refaça 15 ÷ 5: quanto dá?\nAluno: ah, 15 dá 3\nT4 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo para encontrar o valor total que cada pessoa pagou?\nAluno: 40 + 3 = 43\nT5 [concluir]: Isso mesmo: 40 + 3 = 43. Você concluiu que cada amigo pagou R$ 43.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor acompanha a estratégia do aluno, corrige o erro sem entregar o resultado e conduz a solução até a conclusão.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a escolher um primeiro passo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a estratégia proposta e pede a primeira conta."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece o acerto e pergunta sobre a outra parte da conta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor identifica a conta que precisa ser refeita sem fornecer o resultado."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após a correção do aluno, o tutor reconhece o acerto e pede o próximo passo."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor encerra confirmando a resposta correta já encontrada pelo aluno."
+   }
+  ]
+ },
+ "latencia_ms": 16539
+}

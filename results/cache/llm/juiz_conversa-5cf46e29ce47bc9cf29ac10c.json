@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nPASSOS:\n- S1: Litros gastos <<180/12=15>>\n- S2: Custo da viagem <<15*6=90>>\n- T1: Custo por quilômetro <<6/12=0.5>>\n- T2: Custo da viagem <<180*0.5=90>>\nCAMINHOS DE SOLUÇÃO:\n- A (litros e depois custo): S1 → S2\n- B (custo por quilômetro e depois distância): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: quinze litros\nT1 [proximo_passo]: Isso, são 15 litros. Como você pode usar o preço de R$ 6 por litro para descobrir o custo da viagem?\nAluno: Multiplico 15 por 6, acho que dá 90 reais.\nT2 [pedir_verificacao]: Como você pode conferir esse custo dividindo o valor que encontrou pelo preço de cada litro?\nAluno: Dividindo 90 por 6 dá 15 litros, então parece certo.\nT3 [concluir]: Isso, a viagem custa R$ 90. O que você aprendeu sobre como calcular o custo usando o preço por litro?",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor acompanha o caminho do aluno, confirma os resultados e propõe uma verificação antes de concluir.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor o primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece corretamente os 15 litros informados pelo aluno e pergunta como avançar para o custo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Propõe uma verificação adequada por divisão, sem fazer a conta pelo aluno."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma o custo já encontrado e incentiva a reflexão, embora a pergunta final prolongue o encerramento."
+   }
+  ]
+ },
+ "latencia_ms": 9908
+}

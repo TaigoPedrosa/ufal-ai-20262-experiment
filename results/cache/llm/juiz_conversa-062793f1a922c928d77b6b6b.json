@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [pump]: Você chegou a 1000; confira como o valor de 40% deve ser relacionado aos 250 alunos. Qual cálculo representa essa porcentagem do total?\nAluno: Eu fiz 250 vezes 40, dá 1000, mas não sei como colocar o %.\nT2 [apontar_conta]: Você percebeu que precisa representar o percentual na conta. Em 250 × 40, o 40 foi usado sem o símbolo de porcentagem; como você pode reescrever 40% como um número decimal antes de refazer o cálculo?\nAluno: Acho que 40% vira 0,4, então faço 250 vezes 0,4?\nT3 [pedir_conta]: Você representou 40% como 0,4. Agora faça a conta 250 × 0,4: quanto dá?\nAluno: Dá 100 alunos.\nT4 [concluir]: Isso mesmo: 250 × 0,4 = 100, então 100 alunos preferem futebol. Você concluiu corretamente.",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor conduz o aluno até a resposta correta, embora a primeira intervenção após o erro pudesse oferecer uma orientação mais específica.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 3,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "Após a resposta errada, uma pista seria mais adequada que um pump, e a pergunta já orienta o aluno para a relação entre porcentagem e total."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A fala aponta o uso inadequado de 40 sem representar a porcentagem e pede que o aluno refaça a conta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a representação correta proposta pelo aluno e pede que ele execute a conta."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma o resultado já encontrado pelo aluno e responde corretamente ao problema."
+   }
+  ]
+ },
+ "latencia_ms": 11567
+}

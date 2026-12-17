@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSO EM FOCO: Sobra depois do ônibus: 32-12 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 80\nTutor: Pense nisto: total gasto. Quanto dá?\nÚLTIMA FALA DO ALUNO: sobraram 32 depois do lanche\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 1\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "O aluno acertou quanto sobrou após o lanche, então pode avançar para considerar o gasto com o ônibus.",
+  "fala": "Isso, sobraram R$ 32 depois do lanche. Como você pode descobrir quanto restou depois de pagar o ônibus?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 10885
+}

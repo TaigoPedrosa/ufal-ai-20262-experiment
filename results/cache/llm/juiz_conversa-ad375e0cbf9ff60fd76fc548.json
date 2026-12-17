@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: o aumento não é 12, né? acho que é 15 reais\nT1 [hint]: Você está considerando 15 reais para o aumento. Como pode usar os 15% e o preço de R$ 80 para encontrar o valor do aumento?\nAluno: Não sei, pensei que 15% fosse 15 reais. Como uso os 80?\nT2 [responder_duvida]: Você pode tratar 15% como 15 a cada 100 e usar os R$ 80 como base: calcule 80 × 15/100. Quanto dá essa conta?\nAluno: Dá 12 reais, então o aumento é R$ 12.\nT3 [proximo_passo]: Isso mesmo, o aumento é R$ 12. Agora, qual deve ser o próximo passo para encontrar o novo preço?\nAluno: Somar os R$ 12 aos R$ 80, então fica R$ 92.\nT4 [concluir]: Isso mesmo: somando os R$ 12 de aumento aos R$ 80, você encontrou o novo preço de R$ 92. Problema resolvido!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor esclarece a dúvida, acompanha os acertos do aluno e chega ao preço final sem antecipar resultados.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pergunta direciona o aluno a relacionar a porcentagem ao preço, sem indicar a operação ou o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor responde à dúvida explicando como usar os R$ 80 e pede que o aluno faça a conta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o aumento calculado pelo aluno e pergunta pelo próximo passo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma corretamente o preço e a soma já apresentados pelo aluno."
+   }
+  ]
+ },
+ "latencia_ms": 8598
+}

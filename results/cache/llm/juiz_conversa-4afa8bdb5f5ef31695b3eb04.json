@@ -1,0 +1,125 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 80\nT1 [pedir_justificativa]: Como você chegou a 80 e quais valores do enunciado usou?\nAluno: Somei 50, 18 e 12, porque achei que era pra somar tudo.\nT2 [pedir_conta]: Você usou os três valores; para descobrir apenas o total gasto, qual conta faria primeiro?\nAluno: Eu somaria 18 com 12, que dá 30.\nT3 [proximo_passo]: Isso, você encontrou R$ 30 de gastos. Agora, como descobriria quanto sobrou dos R$ 50?\nAluno: Eu somaria 50 com 30, porque achei que era pra juntar tudo.\nT4 [pedir_justificativa]: Por que você acha que somar 50 com 30 mostra quanto dinheiro sobrou?\nAluno: Porque achei que era pra juntar os valores do problema, então dá 80.\nT5 [hint]: Você está juntando o dinheiro que tinha aos gastos. Depois de gastar, o saldo deveria ser maior ou menor que R$ 50?\nAluno: Menor, mas eu ainda não entendi por que não soma.\nT6 [caso_simples]: Se Pedro tivesse R$ 5 e gastasse R$ 2 no lanche e R$ 1 no ônibus, quanto sobraria?\nAluno: Eu somaria tudo também: 5 + 2 + 1 = 8.\nT7 [pedir_justificativa]: Como você decidiu que juntar os três valores mostraria quanto sobrou?\nAluno: Porque ainda tô pensando em juntar todos os números, mesmo sabendo que gastar diminui o dinheiro.\nT8 [pedir_conta]: Entendi que você está pensando em juntar os valores. Qual seria a primeira conta que faria para representar o dinheiro que Pedro tinha e os gastos?\nAluno: Eu faria 50 + 18 + 12, juntando tudo.\nT9 [pedir_justificativa]: Como juntar o dinheiro que Pedro tinha aos valores que gastou mostraria quanto sobrou?\nAluno: Não sei ainda; eu só pensei em juntar os números, mas não entendi como mostrar o que sobrou.\nT10 [pedir_conta]: Que primeira conta você poderia fazer para representar o dinheiro que Pedro gastou?",
+ "saida": {
+  "progressao": 2,
+  "coerencia": 3,
+  "pedagogia": 2,
+  "global": 2,
+  "justificativa": "O tutor conduz ao total gasto, mas, diante da dificuldade persistente com a subtração, volta a perguntas repetitivas e não chega à solução.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Pedir como o aluno chegou a 80 ajuda a identificar seu raciocínio após o erro."
+   },
+   {
+    "turno": 2,
+    "adequacao": 3,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A pergunta direciona bem ao total gasto, mas pedir_conta pressupõe uma estratégia adequada que o aluno ainda não propôs."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o total encontrado pelo aluno e pergunta pelo passo seguinte."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após a escolha equivocada da soma, pedir a justificativa permite investigar a confusão do aluno."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista leva o aluno a relacionar gasto e diminuição do saldo sem indicar a operação."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O caso com números menores é uma forma adequada de explorar a dificuldade que persiste."
+   },
+   {
+    "turno": 7,
+    "adequacao": 5,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "Embora peça a justificativa corretamente, a pergunta repete uma investigação já feita em vez de aumentar a ajuda após outro erro."
+   },
+   {
+    "turno": 8,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 3,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A pergunta é vaga e não reconhece uma estratégia válida, além de deixar o aluno retornar à soma de todos os valores."
+   },
+   {
+    "turno": 9,
+    "adequacao": 5,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A fala realiza o pedido de justificativa, mas repete a mesma abordagem após novos erros."
+   },
+   {
+    "turno": 10,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A pergunta retoma o total gasto já encontrado e não enfrenta a dificuldade de determinar o saldo."
+   }
+  ]
+ },
+ "latencia_ms": 18735
+}

@@ -1,0 +1,27 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: Pensei que 15% queria dizer 15 reais, não sei relacionar com os 80.\nTutor: Se 10% significa 10 reais a cada R$ 100, quanto seria 10% de uma camiseta que custa R$ 20?\nAluno: Seria R$ 2, porque 20 é um quinto de 100.\nTutor: Isso, você relacionou R$ 20 a um quinto de R$ 100. Qual seria sua primeira conta para relacionar 15% ao preço de R$ 80?\nFALA DO ALUNO: 'Talvez eu faça 15% de 80, mas não sei muito bem como calcular.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 15,
+    "trecho": "15% de 80",
+    "negado": false
+   },
+   {
+    "valor": 80,
+    "trecho": "15% de 80",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": true,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 2896
+}

@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nCONVERSA RECENTE:\nAluno: Seriam 40 alunos, porque fiz 40 vezes 10.\nTutor: Uma das suas contas não está certa. Refaça cada uma com calma: qual delas muda?\nAluno: 40 vezes 10 dá 400, então muda a conta; mas ainda não sei como achar 40%.\nTutor: 40% corresponde a 0,4; então, 250 × 0,4 = 100 alunos. Repita esse cálculo para mim?\nFALA DO ALUNO: '250 vezes 0,4 dá 100 alunos.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 100,
+   "trecho": "250 vezes 0,4 dá 100 alunos",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 250,
+    "trecho": "250",
+    "negado": false
+   },
+   {
+    "valor": 0.4,
+    "trecho": "0,4",
+    "negado": false
+   },
+   {
+    "valor": 100,
+    "trecho": "100",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 250,
+    "operacao": "*",
+    "b": 0.4,
+    "resultado": 100,
+    "trecho": "250 vezes 0,4 dá 100 alunos"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2806
+}

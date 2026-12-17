@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 80\nT1 [hint]: Você incluiu também os R$ 50 que Pedro tinha no início. Para este passo, considere apenas os valores dos dois gastos: quanto é 18 + 12?\nAluno: sobraram 32 depois do lanche\nT2 [proximo_passo]: Isso, você encontrou quanto sobra depois do lanche. Qual é o próximo passo para considerar também o ônibus?\nAluno: sobraram 20 reais\nT3 [concluir]: Isso mesmo, sobraram R$ 20. Você concluiu o problema pelo caminho de subtrair um gasto de cada vez.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 4,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor acompanha o caminho escolhido pelo aluno até a solução, mas a primeira dica explicita a operação e presume como o aluno chegou a 80.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 4,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica não dá o resultado, mas explicita a operação e presume, sem confirmação, como o aluno chegou a 80."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece corretamente o passo do aluno e pergunta como prosseguir pelo caminho que ele escolheu."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra corretamente, confirma o resultado já encontrado e reconhece o caminho usado pelo aluno."
+   }
+  ]
+ },
+ "latencia_ms": 18964
+}

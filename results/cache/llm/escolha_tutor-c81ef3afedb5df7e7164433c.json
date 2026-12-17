@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSO EM FOCO: Tempo com 3 torneiras: 6/3 = 2 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Se tem 3 torneiras, acho que demora 18 horas, porque multiplica por 3.\nTutor: Com três torneiras, a água entra três vezes mais rápido, então o tempo para encher o mesmo tanque fica dividido por 3. Que conta você faria com 6 e 3?\nAluno: Então faço 6 dividido por 3, que dá 2 horas?\nTutor: Como você explica que, com mais torneiras enchendo o mesmo tanque, o tempo diminui?\nAluno: Porque juntas elas colocam três vezes mais água por hora, então enchem mais rápido.\nTutor: Isso mesmo: o tempo fica dividido por 3, então 6 ÷ 3 = 2 horas. Repita esse cálculo para confirmar o tempo.\nÚLTIMA FALA DO ALUNO: 6 dividido por 3 dá 2 horas.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 3\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, prompt, pedir_justificativa, assertion\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "Você confirmou corretamente o cálculo depois de explicar por que mais torneiras diminuem o tempo.",
+  "fala": "Isso, 6 dividido por 3 dá 2 horas. Você mostrou que entendeu como o número de torneiras afeta o tempo.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 1514
+}

@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSO EM FOCO: Alunos que preferem futebol: 250*0.4 = 100 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: dá 1000\nTutor: Confira se 1000 faz sentido: 40% é menos ou mais que a metade dos 250 alunos?\nAluno: É menos que a metade, mas ainda acho que dá 1000.\nTutor: Se fossem 10 alunos e 40% preferissem futebol, quantos alunos seriam?\nÚLTIMA FALA DO ALUNO: Seriam 4, mas com 250 ainda acho que dá 1000.\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 2\nAGENTES QUE DISCORDARAM DA AVALIAÇÃO: Neuro-simbólico: incorreto\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_verificacao, caso_simples\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "O aluno acertou o caso simples, mas ainda sustenta um resultado incompatível com ele; vale entender o raciocínio usado.",
+  "fala": "Como você chegou a 1000 ao aplicar a ideia de 40% aos 250 alunos?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2019
+}

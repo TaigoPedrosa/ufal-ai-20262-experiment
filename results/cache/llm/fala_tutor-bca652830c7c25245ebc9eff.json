@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nESTRATÉGIA SEGUIDA: dividir a conta\nPASSO EM CURSO: Valor por pessoa: 215/5 = 43 (este resultado só pode aparecer em resposta_dada)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: posso separar em 200 e 15 e dividir mais fácil\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado\nTIPO DA FALA: pedir_conta",
+ "saida": {
+  "fala": "Boa ideia separar a conta em 200 e 15. Quanto dá 200 dividido por 5?"
+ },
+ "latencia_ms": 9100
+}

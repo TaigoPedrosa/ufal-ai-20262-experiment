@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPRIMEIRA IDEIA: volta pra 200, né? sobe 10 e desce 10\nEQUÍVOCO: porcentagem sem base\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: volta pra 200, né? sobe 10 e desce 10\nTutor: Os 10% do aumento são calculados sobre o preço inicial. Quanto representa essa parte de R$ 200?\nVocê: 10% de 200 dá 20 reais.\nTutor: Certo, o aumento é de R$ 20. Quanto fica o preço depois de acrescentar esse valor aos R$ 200?\nVocê: Fica R$ 220, mas aí tira 10% e volta pra R$ 200, né?\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nVocê: Tirar 10%, que dá 20, então fica R$ 200.\nTutor: Confira sua ideia pela operação inversa: se R$ 20 fossem 10% do preço novo, qual seria esse preço inteiro?\nVocê: Seria R$ 200, então ainda acho que volta pra 200.\nTutor: Como você concluiu que R$ 20 corresponde a 10% do preço novo?\nVocê: Porque 10% de 200 é 20; então achei que tirava os mesmos 20.\nTutor: O desconto de 10% é calculado sobre o preço novo, R$ 220, e não sobre o preço inicial. Quanto é uma décima parte de R$ 220?\nVocê: Ainda acho que dá 20, porque tava usando os 200 de base.\nTutor: Como o desconto é calculado sobre R$ 220, fazemos 220 × 0,1 = R$ 22. Repita esse valor para o desconto.\nVocê: O desconto é de R$ 22.\nTutor: Isso mesmo, o desconto é de R$ 22. Qual é o preço final depois de descontar esse valor dos R$ 220?\nSua próxima fala:",
+ "saida": {
+  "fala": "Fica R$ 198."
+ },
+ "latencia_ms": 914
+}

@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: Não precisamos saber o tamanho do tanque: as 6 horas já indicam o tempo para enchê-lo com uma torneira. Como você acha que o tempo muda quando há mais torneiras iguais?\nAluno: Se tem 3 torneiras, acho que demora 18 horas, porque multiplica por 3.\nT2 [prompt]: Com três torneiras, a água entra três vezes mais rápido, então o tempo para encher o mesmo tanque fica dividido por 3. Que conta você faria com 6 e 3?\nAluno: Então faço 6 dividido por 3, que dá 2 horas?\nT3 [pedir_justificativa]: Como você chegou a esse valor e por que o tempo diminui quando há mais torneiras iguais?\nAluno: Porque as três torneiras juntas enchem o triplo por hora, então leva um terço do tempo: 2 horas.\nT4 [concluir]: Isso, são 2 horas. Você explicou bem por que o tempo diminui quando há mais torneiras iguais.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor esclarece a dúvida inicial, corrige a estratégia após o erro e pede uma justificativa antes de concluir.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Esclarece que o tamanho do tanque não é necessário e orienta o raciocínio sem indicar a operação."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Explica corretamente a divisão após o erro e pede ao aluno que faça a conta, sem dar o resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Pede ao aluno que justifique tanto o valor encontrado quanto a diminuição do tempo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra corretamente, confirmando o resultado e valorizando a explicação já apresentada pelo aluno."
+   }
+  ]
+ },
+ "latencia_ms": 9525
+}

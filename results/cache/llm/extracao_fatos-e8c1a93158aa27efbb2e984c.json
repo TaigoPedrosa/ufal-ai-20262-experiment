@@ -1,0 +1,49 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nCONVERSA RECENTE:\nAluno: Acho que tenho que dividir 168 por 4, mas não sei fazer.\nTutor: Boa, você identificou a divisão. Qual seria a primeira conta para começar a calcular 168 dividido por 4?\nAluno: Posso começar dividindo 16 por 4, que dá 4?\nTutor: Você pode pensar em 16 dezenas repartidas entre 4 amigos e, depois, considerar o 8 que sobrou. Como você continuaria?\nFALA DO ALUNO: 'Aí divido o 8 por 4, dá 2. Então cada um pagou R$ 42?'",
+ "saida": {
+  "resposta_final": {
+   "valor": 42,
+   "trecho": "Então cada um pagou R$ 42?",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 8,
+    "trecho": "divido o 8 por 4",
+    "negado": false
+   },
+   {
+    "valor": 4,
+    "trecho": "divido o 8 por 4",
+    "negado": false
+   },
+   {
+    "valor": 2,
+    "trecho": "dá 2",
+    "negado": false
+   },
+   {
+    "valor": 42,
+    "trecho": "cada um pagou R$ 42?",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 8,
+    "operacao": "/",
+    "b": 4,
+    "resultado": 2,
+    "trecho": "divido o 8 por 4, dá 2"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 7026
+}

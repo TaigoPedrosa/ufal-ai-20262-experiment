@@ -1,0 +1,55 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSOS:\n- S1: Valor do aumento <<200*0.1=20>>\n- S2: Preço após o aumento <<200+20=220>>\n- S3: Valor do desconto <<220*0.1=22>>\n- S4: Preço final <<220-22=198>>\n- Q1: Preço após o aumento (fator 1,1) <<200*1.1=220>>\n- Q2: Preço final (fator 0,9) <<220*0.9=198>>\nCAMINHOS DE SOLUÇÃO:\n- A (aumento e desconto em reais): S1 → S2 → S3 → S4\n- B (fatores multiplicativos): Q1 → Q2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: volta pra 200, né? sobe 10 e desce 10\nT1 [hint]: Você percebeu que os percentuais são iguais, mas o desconto usa o preço novo como base. Para conferir o primeiro passo, quanto vale 10% de R$ 200?\nAluno: 10% de 200 dá 20, então sobe pra 220.\nT2 [proximo_passo]: Você encontrou o valor do aumento e o preço após o aumento. Qual deve ser o próximo passo?\nAluno: Aí tiro 10% de 220, que dá 22, então fica 198.\nT3 [concluir]: Isso mesmo: depois do desconto de 10% sobre o novo preço, o preço final é R$ 198. Você considerou corretamente que o desconto usa R$ 220 como base.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor corrige a ideia inicial com uma pista, acompanha o caminho do aluno e conclui após a resposta correta.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista destaca corretamente a mudança de base e pede o cálculo inicial sem fornecer a operação ou o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Reconhece os dois acertos do aluno e pergunta qual é o próximo passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Encerra corretamente, confirmando o resultado e a base do desconto já encontrados pelo aluno."
+   }
+  ]
+ },
+ "latencia_ms": 7383
+}

@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<215/5=43>>\n- T1: Parte de R$ 200 por pessoa <<200/5=40>>\n- T2: Parte de R$ 15 por pessoa <<15/5=3>>\n- T3: Valor por pessoa <<40+3=43>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 200 e 15 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 43), T1 (resultado 40), T2 (resultado 3), T3 (resultado 43)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\naluno: posso separar em 200 e 15 e dividir mais fácil\ntutor: Boa ideia separar 215 em 200 e 15. Qual seria sua primeira conta para dividir essas partes entre os cinco amigos?\nFALA DO ALUNO: 'Divido 200 por 5 e 15 por 5.'",
+ "saida": {
+  "classe": "estrategia",
+  "acao": "pedir_conta",
+  "diagnostico": "indeterminado",
+  "confianca": 0.99,
+  "fala": "Boa, você propôs dividir cada parte entre os cinco amigos. Comece pela primeira conta: quanto é 200 dividido por 5?",
+  "justificativa": "Você propôs como calcular, mas ainda não afirmou um resultado. O protocolo orienta pedir que o aluno faça a conta proposta, sem subir o degrau.",
+  "citacoes": [
+   {
+    "secao": "P3.9",
+    "trecho": "Estratégia: a fala propõe como calcular (\"posso separar em 160 e 8 e dividir\") sem afirmar um resultado."
+   },
+   {
+    "secao": "P2.9",
+    "trecho": "Estratégia: quando o aluno propõe como fazer o passo, o tutor pede que ele faça a conta proposta (ação pedir_conta), sem subir de degrau, como no pump do MWPTutor (§4.4)."
+   },
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   }
+  ]
+ },
+ "latencia_ms": 9849
+}

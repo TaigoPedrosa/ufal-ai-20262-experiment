@@ -1,0 +1,23 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPERGUNTA DO TUTOR: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nFALA DO ALUNO: '175'",
+ "saida": {
+  "resposta_final": {
+   "valor": 175,
+   "trecho": "175",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 175,
+    "trecho": "175",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 6407
+}

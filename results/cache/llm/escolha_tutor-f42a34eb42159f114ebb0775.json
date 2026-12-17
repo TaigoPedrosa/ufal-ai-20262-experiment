@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO EM FOCO: Valor do aumento: 80*0.15 = 12 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: o aumento não é 12, né? acho que é 15 reais\nTutor: Como você chegou a R$ 15? Que relação fez entre 15% e os R$ 80?\nAluno: Pensei que 15% quer dizer 15 reais, não fiz relação com os 80.\nTutor: 15% significa 15 de cada 100 do preço, não R$ 15 fixos. Como você pode relacionar esses 15 de cada 100 aos R$ 80?\nÚLTIMA FALA DO ALUNO: Não sei direito... faço 15 dividido por 100 e depois multiplico por 80?\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 2\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa, prompt\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_conta",
+  "justificativa": "O aluno propôs uma estratégia válida e pode começar calculando a primeira parte.",
+  "fala": "Essa estratégia faz sentido. Quanto dá 15 dividido por 100?",
+  "resposta_esperada": 0.15
+ },
+ "latencia_ms": 7251
+}

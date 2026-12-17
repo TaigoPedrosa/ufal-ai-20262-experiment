@@ -1,0 +1,55 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 80\nT1 [pedir_justificativa]: Como você chegou a 80 e quais valores do enunciado usou?\nAluno: sobraram 32 depois do lanche\nT2 [proximo_passo]: Isso, sobraram R$ 32 depois do lanche. Quanto sobra depois de pagar os R$ 12 do ônibus?\nAluno: sobraram 20 reais\nT3 [concluir]: Isso, sobraram R$ 20. O que você aprendeu sobre como calcular o dinheiro que sobra?",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor investiga a resposta inicial, acompanha o caminho correto do aluno e conclui sem antecipar resultados.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a escolher um primeiro passo sem dar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pergunta investiga como o aluno chegou a 80 sem aceitar o valor nem entregar a resposta."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o saldo correto informado pelo aluno e pergunta pelo próximo passo desse caminho."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta correta já dada e encerra com uma pergunta de reflexão."
+   }
+  ]
+ },
+ "latencia_ms": 14183
+}

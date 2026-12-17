@@ -1,0 +1,39 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: Dá 0,15, né?\nTutor: Certo, 15 dividido por 100 dá 0,15. Qual conta você faria agora para relacionar essa parte aos R$ 80?\nAluno: Multiplico 0,15 por 80, mas acho que ainda dá R$ 15.\nTutor: A conta 0,15 × 80 = 15 não está correta. Refaz essa multiplicação com cuidado: quanto dá?\nFALA DO ALUNO: 'Dá 12, então o aumento é R$ 12.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 12,
+   "trecho": "Dá 12",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 12,
+    "trecho": "Dá 12",
+    "negado": false
+   },
+   {
+    "valor": 12,
+    "trecho": "R$ 12",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 0.15,
+    "operacao": "*",
+    "b": 80,
+    "resultado": 12,
+    "trecho": "Dá 12"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2742
+}

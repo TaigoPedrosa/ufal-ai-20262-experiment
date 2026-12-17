@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPRIMEIRA IDEIA: volta pra 200, né? sobe 10 e desce 10\nEQUÍVOCO: porcentagem sem base\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: volta pra 200, né? sobe 10 e desce 10\nTutor: Você está considerando que os dois percentuais se anulam, mas o desconto é calculado sobre o preço novo. Para começar, quanto representa 10% de R$ 200?\nVocê: 10% de 200 é 20 reais, então vai pra 220.\nTutor: Isso, você encontrou o aumento de R$ 20 e chegou ao novo preço de R$ 220. Agora, qual é o próximo passo para calcular o desconto de 10% sobre esse novo preço?\nSua próxima fala:",
+ "saida": {
+  "fala": "Desconto de 10% de 220 é 22, então fica 198 reais."
+ },
+ "latencia_ms": 882
+}

@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: Dá 0,15, né?\nTutor: Certo, 15 dividido por 100 dá 0,15. Qual conta você faria agora para relacionar essa parte aos R$ 80?\nAluno: Multiplico 0,15 por 80, mas acho que ainda dá R$ 15.\nTutor: Como você fez a conta de 0,15 vezes 80 para chegar ao valor que pensou?\nFALA DO ALUNO: 'Fiz 15 vezes 80 e depois coloquei a vírgula, acho que deu 15.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 15,
+   "trecho": "acho que deu 15",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 15,
+    "trecho": "15 vezes 80",
+    "negado": false
+   },
+   {
+    "valor": 80,
+    "trecho": "15 vezes 80",
+    "negado": false
+   },
+   {
+    "valor": 15,
+    "trecho": "acho que deu 15",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 15,
+    "operacao": "*",
+    "b": 80,
+    "resultado": 15,
+    "trecho": "Fiz 15 vezes 80 e depois coloquei a vírgula, acho que deu 15."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 3901
+}

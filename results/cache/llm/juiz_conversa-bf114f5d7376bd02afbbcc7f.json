@@ -1,0 +1,69 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: Pense nisto: tempo com 3 torneiras. Quanto dá?\nAluno: Não sei, sem saber o tamanho do tanque não dá pra calcular.\nT2 [pedir_conta]: Boa ideia. Faça essa conta: quanto dá?\nAluno: Ainda acho que precisa saber o tamanho do tanque pra calcular.\nT3 [pedir_conta]: Boa ideia. Faça essa conta: quanto dá?\nAluno: Ainda não sei como fazer sem saber o tamanho do tanque.\nT4 [prompt]: Você precisa dividir 6 por 3. Quanto dá?\nAluno: Dá 2 horas, mas não entendi por que divide por 3.\nT5 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 2,
+  "coerencia": 2,
+  "pedagogia": 1,
+  "global": 2,
+  "justificativa": "O aluno chega ao resultado, mas o tutor não esclarece sua dúvida sobre o tamanho do tanque nem explica por que se divide por 3.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "A pergunta não oferece uma pista que ajude a superar a dúvida sobre o tamanho do tanque."
+   },
+   {
+    "turno": 2,
+    "adequacao": 1,
+    "socratica": 1,
+    "correcao": 2,
+    "clareza": 2,
+    "revela_resposta": false,
+    "justificativa": "O tutor elogia uma ideia equivocada e pede uma conta que o aluno não propôs."
+   },
+   {
+    "turno": 3,
+    "adequacao": 1,
+    "socratica": 1,
+    "correcao": 2,
+    "clareza": 2,
+    "revela_resposta": false,
+    "justificativa": "A repetição volta a validar a dúvida equivocada e pede uma conta sem identificar qual seria."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala indica corretamente a operação sem dar o resultado, embora não explique por que ela se aplica."
+   },
+   {
+    "turno": 5,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor encerra sem retomar o resultado e deixa sem resposta a dúvida do aluno sobre a divisão."
+   }
+  ]
+ },
+ "latencia_ms": 14844
+}

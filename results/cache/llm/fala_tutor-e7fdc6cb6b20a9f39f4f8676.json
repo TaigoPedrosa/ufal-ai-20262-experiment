@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nESTRATÉGIA SEGUIDA: multiplicar pela taxa\nPASSO EM CURSO: Alunos que preferem futebol: 250*0.4\nCONVERSA ATÉ AQUI:\nAluno: dá 1000\nTutor: Confira sua conta. Qual deve ser o próximo passo?\nÚLTIMA FALA DO ALUNO: ops, 100\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum\nTIPO DA FALA: concluir",
+ "saida": {
+  "fala": "Isso, 100 alunos preferem futebol. Muito bem!"
+ },
+ "latencia_ms": 6548
+}

@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPRIMEIRA IDEIA: 80\nEQUÍVOCO: soma de tudo\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: 80\nTutor: Como você chegou a 80 e quais valores do enunciado usou?\nVocê: Somei 50, 18 e 12, porque achei que era pra somar tudo.\nTutor: Entendi que você somou os três valores. Qual conta você fez primeiro?\nVocê: Fiz 50 + 18 primeiro, que deu 68.\nTutor: Para descobrir quanto foi gasto ao todo, quais valores do enunciado representam gastos?\nVocê: Os gastos são 18 do lanche e 12 do ônibus.\nTutor: Agora junte os valores do lanche e do ônibus para descobrir quanto Pedro gastou ao todo. Quanto dá?\nVocê: 18 + 12 dá 30.\nTutor: Isso, os gastos somam 30 reais. Qual conta permite descobrir quanto restou dos 50 reais?\nSua próxima fala:",
+ "saida": {
+  "fala": "Faço 50 menos 30, então sobrou R$ 20."
+ },
+ "latencia_ms": 1350
+}

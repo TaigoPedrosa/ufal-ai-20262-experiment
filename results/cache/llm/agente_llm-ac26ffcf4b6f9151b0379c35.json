@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nESTADO: caminho A, passo S1, degrau hint; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 2)\nHISTÓRICO DO ALUNO (1 = acerto): []\nDIÁLOGO RECENTE:\ntutor: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\naluno: mas qual é o tamanho do tanque?\ntutor: O tamanho não foi informado, mas não precisamos dele. Com três torneiras iguais funcionando ao mesmo tempo, o tanque enche mais rápido ou mais devagar?\nFALA DO ALUNO: 'Mais rápido, mas ainda preciso saber o tamanho do tanque pra calcular.'",
+ "saida": {
+  "classe": "sem_resposta",
+  "acao": "prompt",
+  "diagnostico": "indeterminado",
+  "confianca": 0.94,
+  "fala": "Você percebeu que o tanque enche mais rápido; não é preciso saber o tamanho dele, porque as três torneiras juntas têm três vezes a vazão de uma. Para encontrar o tempo, reparta as 6 horas igualmente entre as 3 torneiras: quanto dá?",
+  "justificativa": "Você não afirmou o resultado numérico do passo, então a fala é sem resposta e não há valor para diagnosticar. Como a resposta não avançou o passo no degrau hint, subo para prompt e esclareço por que o tamanho do tanque não é necessário.",
+  "citacoes": [
+   {
+    "secao": "P3.4",
+    "trecho": "Sem resposta: a fala não afirma nenhum valor (\"não sei\", fala vazia, só hesitação, pergunta sobre um dado). Trata-se como erro para a escada (P2.5)."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.3",
+    "trecho": "Prompt: explica em linguagem natural o cálculo a fazer, sem dizer o resultado."
+   },
+   {
+    "secao": "P3.8",
+    "trecho": "Um número dentro de uma pergunta sobre ele (\"por que 42?\", \"de onde veio o 12?\") não é uma afirmação desse número: é um pedido de explicação, tratado como sem resposta (P3.4), e o tutor responde à pergunta."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   }
+  ]
+ },
+ "latencia_ms": 8534
+}

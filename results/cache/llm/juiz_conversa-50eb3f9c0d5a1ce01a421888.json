@@ -1,0 +1,85 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSOS:\n- S1: Valor do aumento <<200*0.1=20>>\n- S2: Preço após o aumento <<200+20=220>>\n- S3: Valor do desconto <<220*0.1=22>>\n- S4: Preço final <<220-22=198>>\n- Q1: Preço após o aumento (fator 1,1) <<200*1.1=220>>\n- Q2: Preço final (fator 0,9) <<220*0.9=198>>\nCAMINHOS DE SOLUÇÃO:\n- A (aumento e desconto em reais): S1 → S2 → S3 → S4\n- B (fatores multiplicativos): Q1 → Q2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: volta pra 200, né? sobe 10 e desce 10\nT1 [hint]: Pense nisto: valor do aumento. Quanto dá?\nAluno: 22\nT2 [prompt]: Você precisa multiplicar 200 por 0,1. Quanto dá?\nAluno: 20\nT3 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: 220\nT4 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: 22\nT5 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: 198\nT6 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor conduz a solução corretamente e aumenta a ajuda após o erro, embora pudesse explorar melhor por que aumento e desconto não se anulam.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a identificar o primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 4,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista direciona a atenção ao aumento sem fornecer a operação ou o resultado, embora a formulação seja um pouco truncada."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após o erro, o tutor indica a operação correta e deixa o resultado para o aluno."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece o aumento correto e pede o próximo passo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma corretamente o preço após o aumento e convida o aluno a avançar."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma corretamente o valor do desconto e pede o passo seguinte."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor encerra a conversa após o aluno apresentar o preço final correto."
+   }
+  ]
+ },
+ "latencia_ms": 23284
+}

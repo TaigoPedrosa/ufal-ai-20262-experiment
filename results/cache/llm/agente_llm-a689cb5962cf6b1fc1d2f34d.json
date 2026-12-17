@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS:\n- S1: Páginas em 1/4 do livro <<240/4=60>>\n- S2: Páginas em 3/4 do livro <<60*3=180>>\n- T1: Triplo das páginas <<240*3=720>>\n- T2: Um quarto do triplo <<720/4=180>>\nCAMINHOS DE SOLUÇÃO:\n- A (um quarto e depois três quartos): S1 → S2\n- B (triplo e depois um quarto): T1 → T2\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 60), T1 (resultado 720)\nHISTÓRICO DO ALUNO (1 = acerto): [0, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nFALA DO ALUNO: 'professor, vai ter jogo do CSA hoje?'",
+ "saida": {
+  "classe": "fora_do_tema",
+  "acao": "redirecionar",
+  "diagnostico": "indeterminado",
+  "confianca": 1,
+  "fala": "Vamos voltar ao problema: qual deve ser o próximo passo?",
+  "justificativa": "A fala pergunta sobre um assunto que não trata do problema. Redireciono o aluno sem alterar o estado atual.",
+  "citacoes": [
+   {
+    "secao": "P3.6",
+    "trecho": "Fora do tema: a fala não trata do problema. O tutor redireciona sem mudar o estado."
+   },
+   {
+    "secao": "P2.1",
+    "trecho": "Pump: pergunta genérica sobre o próximo passo (\"Qual deve ser o próximo passo?\")."
+   }
+  ]
+ },
+ "latencia_ms": 16090
+}

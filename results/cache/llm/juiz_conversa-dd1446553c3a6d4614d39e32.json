@@ -1,0 +1,45 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [pump]: Confira sua conta. Qual deve ser o próximo passo?\nAluno: ops, 100\nT2 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 4,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O aluno chegou à resposta correta, mas o tutor ofereceu pouca orientação após o erro e não explorou o cálculo realizado.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo, sem antecipar o cálculo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 4,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A pergunta genérica realiza o tipo escolhido, mas, após a resposta errada, seria melhor orientar a revisão da conta em vez de pedir o próximo passo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Encerrar é adequado após o aluno corrigir a resposta para 100, embora também fosse possível pedir que explicasse o cálculo."
+   }
+  ]
+ },
+ "latencia_ms": 8534
+}

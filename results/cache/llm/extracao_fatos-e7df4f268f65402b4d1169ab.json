@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nCONVERSA RECENTE:\nAluno: Também acho que 9 horas, porque multiplica o tempo por 3.\nTutor: Você pensou em multiplicar o tempo por 3; que conta mostraria quanto tempo cada torneira corresponde quando as três trabalham juntas?\nAluno: Acho que 3 × 3, uma pra cada torneira, então dá 9 horas.\nTutor: As três torneiras dividem igualmente o tempo de 6 horas: 6 ÷ 3 = 2 horas. Repita essa conta e diga o tempo.\nFALA DO ALUNO: '6 dividido por 3 dá 2 horas.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 2,
+   "trecho": "6 dividido por 3 dá 2 horas.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 6,
+    "trecho": "6 dividido por 3 dá 2 horas.",
+    "negado": false
+   },
+   {
+    "valor": 3,
+    "trecho": "6 dividido por 3 dá 2 horas.",
+    "negado": false
+   },
+   {
+    "valor": 2,
+    "trecho": "6 dividido por 3 dá 2 horas.",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 6,
+    "operacao": "/",
+    "b": 3,
+    "resultado": 2,
+    "trecho": "6 dividido por 3 dá 2 horas."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 1865
+}

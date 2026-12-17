@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: o aumento não é 12, né? acho que é 15 reais\nT1 [hint]: Você está tratando os 15% como se fossem R$ 15; quanto representam 15% dos R$ 80?\nAluno: Não sei direito, mas 15% de 80 deve dar 15 reais, né?\nT2 [prompt]: Você ainda está tratando os 15% como se fossem R$ 15. Use os R$ 80 como base e transforme 15% em decimal para calcular o valor correspondente; quanto você encontra?\nAluno: Acho que é 0,15 vezes 80, então dá R$ 12.\nT3 [proximo_passo]: Isso mesmo: você transformou 15% em 0,15 e usou R$ 80 como base. Qual deve ser o próximo passo para encontrar o novo preço?\nAluno: Somar os R$ 12 de aumento aos R$ 80: fica R$ 92.\nT4 [concluir]: Correto: você somou o aumento de R$ 12 ao preço inicial de R$ 80. O novo preço da camiseta é R$ 92.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor identifica a confusão, aumenta a ajuda após o erro repetido e conduz o aluno até a resposta sem entregá-la.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista aponta a confusão entre porcentagem e reais sem indicar a operação nem o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após o erro repetido, a fala oferece mais orientação sem dar o resultado, embora não explicite toda a operação."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A fala reconhece o cálculo correto e pede que o aluno pense no próximo passo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma corretamente a soma e o preço já encontrados pelo aluno."
+   }
+  ]
+ },
+ "latencia_ms": 8890
+}

@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSO EM FOCO: Tempo com 3 torneiras: 6/3 = 2 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: mas qual é o tamanho do tanque?\nTutor: O tamanho não foi informado, mas não precisamos dele. Com três torneiras iguais funcionando ao mesmo tempo, o tanque enche mais rápido ou mais devagar?\nAluno: Mais rápido, mas ainda preciso saber o tamanho do tanque pra calcular.\nTutor: Três torneiras iguais enchem o tanque três vezes mais rápido, então o tempo de uma torneira fica repartido igualmente entre as três. Como você calcularia esse tempo?\nÚLTIMA FALA DO ALUNO: Então seria 6 vezes 3, porque são três torneiras?\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 2\nHABILIDADE ANTERIOR: EF07MA09: Utilizar, na resolução de problemas, a associação entre razão e fração\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, prompt\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "O aluno propôs uma conta que pode estar invertendo a relação entre quantidade de torneiras e tempo; entender o raciocínio ajuda a trabalhar o equívoco.",
+  "fala": "Como você pensou para chegar a 6 vezes 3?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2883
+}

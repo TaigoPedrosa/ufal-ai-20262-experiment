@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nESTADO: caminho A, passo P1, degrau prompt; passos feitos: nenhum; próximos passos aceitos (P2.8): P1 (resultado 12), Q1 (resultado 92), P2 (resultado 92)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\naluno: Não sei direito... faço 15 dividido por 100 e depois multiplico por 80?\ntutor: Essa estratégia faz sentido. Quanto dá 15 dividido por 100?\naluno: Dá 0,15, né?\ntutor: Certo, 15 dividido por 100 dá 0,15. Qual conta você faria agora para relacionar essa parte aos R$ 80?\nFALA DO ALUNO: 'Multiplico 0,15 por 80, mas acho que ainda dá R$ 15.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "apontar_conta",
+  "diagnostico": "conta_errada",
+  "confianca": 0.99,
+  "fala": "Você escolheu a conta adequada, mas o resultado de 0,15 × 80 não confere. Refaça essa multiplicação: quanto dá?",
+  "justificativa": "O passo P1 está aberto, e o valor afirmado não é o resultado correto; além disso, a conta indicada está errada. O protocolo permite apontar a conta e pedir que você a refaça, sem usar o valor errado.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P5.8",
+    "trecho": "conta_errada: uma conta que o aluno mostra, explícita ou implícita, está errada (\"8 dá 4\" ao dividir por 4). O tutor aponta essa conta e pede que o aluno a refaça, sem usar o valor errado."
+   },
+   {
+    "secao": "P6.4",
+    "trecho": "apontar_conta é liberada sempre que há conta errada verificada."
+   }
+  ]
+ },
+ "latencia_ms": 7547
+}

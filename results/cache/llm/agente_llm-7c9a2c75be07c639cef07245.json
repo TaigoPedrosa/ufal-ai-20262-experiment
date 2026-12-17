@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nESTADO: caminho A, passo S1, degrau hint; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 100), T1 (resultado 25), T2 (resultado 100)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 1, 1, 1, 1, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\naluno: dá 1000\ntutor: Confira se 1000 faz sentido: 40% é menos ou mais que a metade dos 250 alunos?\nFALA DO ALUNO: 'É menos que a metade, mas ainda acho que dá 1000.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "prompt",
+  "diagnostico": "indeterminado",
+  "confianca": 0.97,
+  "fala": "Você percebeu que o resultado deveria ser menor que a metade, mas 1000 não combina com isso. Refaça o cálculo usando 250 como total e representando 40% por 0,4: que cálculo mostra essa parte?",
+  "justificativa": "Você afirma 1000, que não é o resultado do passo aberto, então a fala é incorreta. Como o passo está no degrau hint, o erro leva ao prompt; sem uma conta mostrada, não dá para identificar com segurança um equívoco específico.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 7304
+}

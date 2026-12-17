@@ -1,0 +1,46 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nCONVERSA RECENTE:\nAluno: volta pra 200, né? sobe 10 e desce 10\nTutor: O segundo 10% é calculado sobre os mesmos R$ 200 ou sobre o preço depois do aumento?\nAluno: Acho que sobre o preço depois do aumento, mas pensei que os 10% se anulam.\nTutor: Lembre que 10% representa uma décima parte do valor usado como base. Qual é uma décima parte de R$ 200?\nFALA DO ALUNO: 'É R$ 20. Então o preço vai pra R$ 220, né?'",
+ "saida": {
+  "resposta_final": {
+   "valor": 220,
+   "trecho": "Então o preço vai pra R$ 220, né?",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 20,
+    "trecho": "É R$ 20.",
+    "negado": false
+   },
+   {
+    "valor": 220,
+    "trecho": "Então o preço vai pra R$ 220, né?",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 200,
+    "operacao": "/",
+    "b": 10,
+    "resultado": 20,
+    "trecho": "É R$ 20."
+   },
+   {
+    "a": 200,
+    "operacao": "+",
+    "b": 20,
+    "resultado": 220,
+    "trecho": "Então o preço vai pra R$ 220, né?"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 4670
+}

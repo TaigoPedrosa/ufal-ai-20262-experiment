@@ -1,0 +1,26 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPERGUNTA DO TUTOR: Pense nisto: total gasto. Quanto dá?\nFALA DO ALUNO: 'sobraram 32 depois do lanche'",
+ "saida": {
+  "resposta_final": {
+   "valor": 32,
+   "trecho": "sobraram 32 depois do lanche",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 32,
+    "trecho": "sobraram 32 depois do lanche",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 8759
+}

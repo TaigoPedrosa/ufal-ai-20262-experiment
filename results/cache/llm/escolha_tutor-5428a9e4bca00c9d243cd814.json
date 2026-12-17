@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nPASSO EM FOCO: Custo da viagem: 15*6 = 90 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: quinze litros\nTutor: Isso, são 15 litros. Como você pode calcular o custo se cada litro custa R$ 6?\nAluno: Multiplico 15 por 6, mas não sei quanto dá.\nTutor: Você identificou que deve multiplicar 15 por 6. Que conta você consegue fazer primeiro para calcular esse produto?\nÚLTIMA FALA DO ALUNO: Faço 15 vezes 3, que dá 45, e dobro: 90 reais.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF07MA09: Utilizar, na resolução de problemas, a associação entre razão e fração\nINTENÇÕES LIBERADAS: concluir",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "O aluno calculou corretamente o custo e a intenção concluir está liberada; evito repetir o resultado, que só pode aparecer em assertion.",
+  "fala": "Seu raciocínio está certo: você dobrou 45 para obter o custo da viagem. Bom trabalho; o que você aprendeu sobre calcular o custo a partir dos litros e do preço por litro?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 5068
+}

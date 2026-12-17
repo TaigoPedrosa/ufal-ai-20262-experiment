@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSO EM FOCO: Quanto sobrou: 50-30 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 18 e 12 são os gastos, e 50 era o dinheiro que ele tinha antes.\nTutor: Como você pode juntar os gastos do lanche e do ônibus para descobrir quanto Pedro gastou ao todo?\nAluno: Somando 18 com 12, dá 30.\nTutor: Isso, os gastos somam R$ 30. Como você pode usar esse total e os R$ 50 que Pedro tinha para descobrir quanto sobrou?\nAluno: Somando 50 com 30, dá 80.\nTutor: Como Pedro gastou parte dos R$ 50, o que sobrou deve ser maior ou menor que R$ 50?\nÚLTIMA FALA DO ALUNO: Menor, mas eu ainda acho que soma tudo dá 80.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: operação trocada: 80 sai dos operandos 50 e 30 com outra operação (P5.1); tentativas neste passo: 1\nINTENÇÕES LIBERADAS: hint, prompt, caso_simples, retomar_prerequisito",
+ "saida": {
+  "intencao": "caso_simples",
+  "justificativa": "Um exemplo com números menores pode ajudar você a perceber por que gastar reduz o dinheiro disponível.",
+  "fala": "Vamos testar com números menores: se Pedro tivesse R$ 5 e gastasse R$ 2, quanto sobraria?",
+  "resposta_esperada": 3
+ },
+ "latencia_ms": 3027
+}

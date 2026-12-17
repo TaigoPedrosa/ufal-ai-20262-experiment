@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSO EM FOCO: Páginas em 1/4 do livro: 240/4 = 60 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: professor, vai ter jogo do CSA hoje?\nTutor: Vamos voltar ao problema do livro: que informação você pode usar para descobrir quantas páginas Ana leu?\nAluno: Tem 240 páginas e ela leu 3/4, mas não sei como usar isso.\nTutor: Tudo bem, vamos por partes: o 4 em 3/4 indica em quantas partes iguais o livro foi dividido?\nÚLTIMA FALA DO ALUNO: Em 4 partes iguais, né? Mas ainda não sei o que fazer.\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 1\nINTENÇÕES JÁ USADAS NESTE PASSO: encorajar\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_conta",
+  "justificativa": "Ele percebeu que o livro foi dividido em quatro partes iguais, então vale pedir a primeira conta da estratégia.",
+  "fala": "Isso: são 4 partes iguais. Qual conta você faria para descobrir quantas páginas há em uma dessas partes?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3382
+}

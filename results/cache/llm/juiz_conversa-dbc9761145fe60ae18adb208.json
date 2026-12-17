@@ -1,0 +1,78 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nT1 [proximo_passo]: Você encontrou 60 copos por refeição. Quanto já foi servido de manhã e à tarde?\nAluno: Já foram 15 mais 25, então 40 copos.\nT2 [proximo_passo]: Isso, já foram servidos 40 copos. Como você pode descobrir quantos copos faltam para completar o total do dia?\nAluno: Faço 180 menos 40, então faltam 140 copos.\nT3 [pedir_justificativa]: Os 3 copos são para cada galinha ao longo do dia. Como você chegou a 180 copos no total diário?\nAluno: Ah, cada galinha come 3 copos no dia, então são 20 vezes 3: 60 copos ao todo.\nT4 [pedir_verificacao]: Como você pode conferir os 60 copos do dia somando o que foi servido de manhã, à tarde e na última refeição?\nAluno: 15 mais 25 mais 20 dá 60 copos no dia.\nT5 [pedir_verificacao]: Confira sua conta: quanto dá 15 + 25?\nAluno: Dá 40. Então 60 menos 40 dá 20 copos na última refeição.\nT6 [concluir]: Isso mesmo: são 20 copos na última refeição. Bom trabalho ao conferir o total do dia!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 2,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O tutor chega à resposta e esclarece o total diário, mas inicialmente aceita a interpretação errada e depois pede uma verificação redundante.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 1,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Pergunta pelo próximo passo, mas aceita incorretamente que 60 copos sejam a quantidade por refeição."
+   },
+   {
+    "turno": 2,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 4,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece corretamente os 40 copos e pergunta pelo restante, mas deixa sem correção o total diário errado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Esclarece o significado dos 3 copos e pede ao aluno que justifique o total que calculou."
+   },
+   {
+    "turno": 4,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Propõe uma verificação pertinente, embora pudesse apontar que os 140 copos anteriores precisam ser revistos."
+   },
+   {
+    "turno": 5,
+    "adequacao": 4,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Pede uma verificação correta, mas repete uma soma já acertada e não reconhece a conferência feita pelo aluno."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra corretamente, confirmando o resultado já encontrado pelo aluno."
+   }
+  ]
+ },
+ "latencia_ms": 18741
+}

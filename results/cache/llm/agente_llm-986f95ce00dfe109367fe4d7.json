@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nESTADO: caminho A, passo P1, degrau prompt; passos feitos: nenhum; próximos passos aceitos (P2.8): P1 (resultado 12), Q1 (resultado 92), P2 (resultado 92)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\naluno: Fiz 15 vezes 80 e depois coloquei a vírgula, acho que deu 15.\ntutor: Para calcular com números naturais, você pode separar 15 × 8 em 10 × 8 e 5 × 8. Quanto dá 15 × 8?\naluno: Dá 120.\ntutor: Como você chegou a 120 em 15 × 8?\nFALA DO ALUNO: 'Fiz 10 vezes 8, que dá 80, mais 5 vezes 8, que dá 40. Aí deu 120.'",
+ "saida": {
+  "classe": "correto",
+  "acao": "pedir_conta",
+  "diagnostico": "nenhum",
+  "confianca": 0.86,
+  "fala": "Você calculou corretamente 15 × 8. Agora use esse cálculo para encontrar 80 × 0,15: como o fator 0,15 se relaciona com 15 × 8?",
+  "justificativa": "Você respondeu corretamente à pergunta auxiliar sobre como obteve 120. Peço agora que aplique essa conta ao cálculo do aumento, sem antecipar o resultado do passo.",
+  "citacoes": [
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 17014
+}

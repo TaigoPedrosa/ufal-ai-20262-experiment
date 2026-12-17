@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nPASSOS DA SOLUÇÃO:\n- A1: Custo total dos casacos <<200+250=450>> (resultado 450)\n- A2: Lucro de 20% sobre o custo <<450*0.2=90>> (resultado 90)\nESTADO: passo A1, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nFALA DO ALUNO: 'Primeiro somo os preços: 450'",
+ "saida": {
+  "classe": "correto",
+  "acao": "proximo_passo",
+  "diagnostico": "nenhum",
+  "confianca": 0.99,
+  "fala": "Agora, qual deve ser o próximo passo para encontrar o lucro total?",
+  "justificativa": "O aluno afirmou corretamente o resultado do passo A1, então avançamos ao passo seguinte com um pump.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado do passo atual, mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte (ação proximo_passo); acerto no último passo conclui (ação concluir)."
+   },
+   {
+    "secao": "P2.1",
+    "trecho": "Pump: pergunta genérica sobre o próximo passo (\"Qual deve ser o próximo passo?\")."
+   }
+  ]
+ },
+ "latencia_ms": 2427
+}

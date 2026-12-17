@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO EM FOCO: Valor do aumento: 80*0.15 = 12 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Pensei que 15% queria dizer 15 reais, não sei relacionar com os 80.\nTutor: Se 10% significa 10 reais a cada R$ 100, quanto seria 10% de uma camiseta que custa R$ 20?\nAluno: Seria R$ 2, porque 20 é um quinto de 100.\nTutor: Isso, você relacionou R$ 20 a um quinto de R$ 100. Qual seria sua primeira conta para relacionar 15% ao preço de R$ 80?\nAluno: Talvez eu faça 15% de 80, mas não sei muito bem como calcular.\nTutor: Boa, essa é a ideia. Como você escreveria 15% em forma de número para montar essa conta com 80?\nÚLTIMA FALA DO ALUNO: Acho que 15% vira 15, então seria 15 × 80? Confundi.\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 2\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa, caso_simples, pedir_conta, pedir_conta\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "O aluno percebeu que está confuso sobre como representar 15%, então vale entender de onde veio a ideia de usar 15.",
+  "fala": "Como você pensou que 15% viraria 15?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2576
+}

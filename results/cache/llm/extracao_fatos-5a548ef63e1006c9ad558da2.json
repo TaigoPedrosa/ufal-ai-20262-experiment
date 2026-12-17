@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nCONVERSA RECENTE:\nAluno: Primeiro somo os preços: 450\nTutor: Certo, o custo total é R$ 450. Como você encontra 20% desse valor?\nAluno: Eu multiplico 450 por 0,20, mas não sei se dá 90.\nTutor: Como você pode conferir se esse valor faz sentido lembrando que 20% é um quinto de 450?\nFALA DO ALUNO: 'Um quinto de 450 é 450 dividido por 5, que dá 90.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 90,
+   "trecho": "Um quinto de 450 é 450 dividido por 5, que dá 90.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 450,
+    "trecho": "Um quinto de 450 é 450 dividido por 5, que dá 90.",
+    "negado": false
+   },
+   {
+    "valor": 5,
+    "trecho": "Um quinto de 450 é 450 dividido por 5, que dá 90.",
+    "negado": false
+   },
+   {
+    "valor": 90,
+    "trecho": "Um quinto de 450 é 450 dividido por 5, que dá 90.",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 450,
+    "operacao": "/",
+    "b": 5,
+    "resultado": 90,
+    "trecho": "450 dividido por 5, que dá 90."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2792
+}

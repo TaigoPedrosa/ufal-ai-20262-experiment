@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSO EM FOCO: Tempo com 3 torneiras: 6/3 = 2 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: mas qual é o tamanho do tanque?\nTutor: Não precisamos saber o tamanho do tanque: as 6 horas já indicam o tempo para enchê-lo com uma torneira. Como você acha que o tempo muda quando há mais torneiras iguais?\nAluno: Se tem 3 torneiras, acho que demora 18 horas, porque multiplica por 3.\nTutor: Como você pensou para concluir que as 3 torneiras demorariam 18 horas?\nAluno: Pensei que mais torneiras multiplicam o tempo, então fiz 6 vezes 3.\nTutor: O que acontece com o trabalho de cada torneira quando as três funcionam ao mesmo tempo? Como isso sustenta a ideia de que o tempo aumenta?\nÚLTIMA FALA DO ALUNO: Cada uma faz sua parte, mas achei que o tempo aumenta porque tem três torneiras.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: operação trocada: 3 sai dos operandos 6 e 3 com outra operação (P5.1); tentativas neste passo: 1\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nAGENTES QUE DISCORDARAM DA AVALIAÇÃO: Regras: sem resposta; LLM direto: sem resposta\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, pedir_justificativa, pedir_justificativa\nINTENÇÕES LIBERADAS: hint, prompt, caso_simples, retomar_prerequisito",
+ "saida": {
+  "intencao": "prompt",
+  "justificativa": "O aluno ainda associa mais torneiras a mais tempo; explicar que o tempo deve ser repartido entre elas pode corrigir essa ideia sem revelar o resultado.",
+  "fala": "As três torneiras trabalham juntas no mesmo tanque; pense em repartir igualmente entre elas as 6 horas que uma torneira levaria. Quanto tempo isso dá?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 6918
+}

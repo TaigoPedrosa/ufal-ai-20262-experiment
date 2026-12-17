@@ -1,0 +1,55 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: Não precisamos saber o tamanho do tanque: as 6 horas já indicam o tempo para enchê-lo com uma torneira. Como você acha que o tempo muda quando há mais torneiras iguais?\nAluno: 18 horas\nT2 [retomar_prerequisito]: Uma torneira enche 1/6 do tanque em uma hora. Que fração do tanque 3 torneiras iguais enchem juntas em uma hora?\nAluno: 2 horas\nT3 [pedir_justificativa]: Como você chegou a esse tempo? Explique também por que três torneiras levam menos tempo que uma.",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor esclarece a dúvida e conduz o aluno à resposta correta, embora a conversa termine antes de confirmar e concluir a solução.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor responde à dúvida sobre o tamanho do tanque e oferece uma pista qualitativa sem indicar a operação."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": true,
+    "justificativa": "Após o erro, retoma adequadamente a ideia de taxa, embora forneça o valor intermediário de um sexto do tanque por hora."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Diante da resposta correta após um erro, pedir que o aluno explique seu raciocínio é apropriado."
+   }
+  ]
+ },
+ "latencia_ms": 10697
+}

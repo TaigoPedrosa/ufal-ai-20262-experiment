@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nESTADO: caminho A, passo S2, degrau hint; passos feitos: S1; próximos passos aceitos (P2.8): S2 (resultado 20), T1 (resultado 32), T2 (resultado 20)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: Somando os 30 com os 50, sobra 80 reais.\ntutor: Como Pedro gastou parte dos R$ 50, o dinheiro que sobrou deveria ser maior ou menor que R$ 50?\naluno: Menor, mas achei que era pra somar porque juntava os valores.\ntutor: O que fez você pensar que deveria juntar os R$ 30 gastos aos R$ 50 que Pedro tinha?\nFALA DO ALUNO: 'Porque pensei que era só juntar os valores; ainda não entendi como saber quanto sobrou.'",
+ "saida": {
+  "classe": "sem_resposta",
+  "acao": "prompt",
+  "diagnostico": "operacao_trocada",
+  "confianca": 0.96,
+  "fala": "Você pensou em juntar os valores, mas isso não mostra quanto restou depois dos gastos. Para montar a conta do passo atual, use os R$ 50 que Pedro tinha e os R$ 30 que gastou; que expressão representa o dinheiro que ficou?",
+  "justificativa": "Você explicou seu raciocínio, mas não afirmou um resultado para o passo atual, então a fala é sem resposta. Como já houve um erro no passo, avanço do hint para o prompt; a explicação aponta a troca entre as operações.",
+  "citacoes": [
+   {
+    "secao": "P3.4",
+    "trecho": "A fala não afirma nenhum valor"
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion"
+   },
+   {
+    "secao": "P2.3",
+    "trecho": "Prompt: explica em linguagem natural o cálculo a fazer, sem dizer o resultado."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   },
+   {
+    "secao": "P5.1",
+    "trecho": "operacao_trocada: o valor afirmado resulta de aplicar outra operação aos mesmos operandos do passo."
+   }
+  ]
+ },
+ "latencia_ms": 9432
+}

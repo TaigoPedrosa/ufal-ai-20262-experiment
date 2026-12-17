@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSO EM FOCO: Ração total do dia: 3*20 = 60 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Juntando os dois horários, dá 15 + 25 = 40 copos servidos.\nTutor: Isso, já foram servidos 40 copos. Quantos copos as 20 galinhas precisam ao todo no dia, se cada uma recebe 3?\nAluno: São 60 por refeição, então no dia todo elas precisam de 180 copos.\nTutor: Confira esse total: se 180 copos fossem divididos igualmente entre as 20 galinhas, quantos copos caberiam a cada uma?\nAluno: Dariam 9 copos pra cada uma; acho que tá certo porque são 3 por refeição.\nTutor: Como você chegou a 9 copos por galinha, e como isso combina com os 3 copos que cada uma recebe no dia?\nÚLTIMA FALA DO ALUNO: Eu pensei que eram 3 copos em cada refeição, então 9 no dia.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: chute: nenhuma regra de equívoco casa com o valor; tentativas neste passo: 0\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_verificacao, pedir_justificativa\nINTENÇÕES LIBERADAS: hint, pedir_verificacao, repetir_passo, encorajar",
+ "saida": {
+  "intencao": "hint",
+  "justificativa": "O aluno confundiu a quantidade diária com a quantidade por refeição; uma pergunta sobre o enunciado pode ajudá-lo a corrigir essa leitura.",
+  "fala": "Releia “3 copos por dia, divididos em 3 refeições”: esses 3 copos são para cada refeição ou para o dia inteiro?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3147
+}

@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nESTADO: caminho A, passo S1, degrau hint; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 2)\nHISTÓRICO DO ALUNO (1 = acerto): []\nDIÁLOGO RECENTE:\ntutor: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\naluno: mas qual é o tamanho do tanque?\ntutor: Não precisamos saber o tamanho do tanque: as 6 horas já indicam o tempo para enchê-lo com uma torneira. Como você acha que o tempo muda quando há mais torneiras iguais?\nFALA DO ALUNO: 'Se tem 3 torneiras, acho que demora 18 horas, porque multiplica por 3.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "prompt",
+  "diagnostico": "operacao_trocada",
+  "confianca": 1,
+  "fala": "Você percebeu que são 3 torneiras, mas elas trabalham juntas, então o tanque enche mais rápido. Para encontrar o novo tempo, calcule 6 dividido por 3; quanto dá?",
+  "justificativa": "O aluno afirmou 18, que resulta de multiplicar os operandos, em vez de dividir como exige o passo aberto. Como é um erro no degrau hint, a ajuda sobe para prompt, sem revelar o resultado.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P5.1",
+    "trecho": "operacao_trocada: o valor afirmado resulta de aplicar outra operação aos mesmos operandos do passo."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.3",
+    "trecho": "Prompt: explica em linguagem natural o cálculo a fazer, sem dizer o resultado."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   }
+  ]
+ },
+ "latencia_ms": 4262
+}

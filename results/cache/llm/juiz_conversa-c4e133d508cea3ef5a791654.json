@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<168/4=42>>\n- T1: Parte de R$ 160 por pessoa <<160/4=40>>\n- T2: Parte de R$ 8 por pessoa <<8/4=2>>\n- T3: Valor por pessoa <<40+2=42>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 160 e 8 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: (silêncio)\nT1 [encorajar]: Tudo bem, vamos por partes. Como você pode representar a divisão de R$ 168 igualmente entre os quatro amigos?\nAluno: Acho que é fazer 168 dividido por 4, né?\nT2 [pedir_conta]: Isso, dividir igualmente é a estratégia. Quanto dá 168 dividido por 4?\nAluno: Dá 42 reais pra cada um.\nT3 [concluir]: Isso, cada um pagou R$ 42. Você resolveu a divisão igualmente entre os quatro amigos.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor oferece ajuda após o silêncio, segue a estratégia do aluno e confirma a solução correta sem antecipá-la.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem fornecer a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala acolhe o silêncio e orienta o aluno a representar a divisão sem fazer a conta por ele."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a estratégia correta e pede que o aluno calcule a divisão proposta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma com clareza o resultado correto que o próprio aluno encontrou."
+   }
+  ]
+ },
+ "latencia_ms": 7611
+}

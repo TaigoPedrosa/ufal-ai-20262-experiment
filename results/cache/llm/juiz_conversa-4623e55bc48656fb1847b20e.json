@@ -1,0 +1,78 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nT1 [pedir_justificativa]: O enunciado diz que cada galinha recebe 3 copos no dia, divididos em 3 refeições. Como você interpretou essa divisão ao montar sua conta?\nAluno: Achei que eram 3 copos em cada refeição, por isso fiz 60 vezes 3.\nT2 [caso_simples]: Se fossem 2 galinhas e cada uma recebesse 3 copos no dia, quantos copos seriam ao todo nesse dia?\nAluno: Seriam 18 copos, porque cada uma receberia 3 copos em cada refeição.\nT3 [assertion]: São 3 copos por galinha no dia, não em cada refeição. Para as 20 galinhas, o total é 3 × 20 = 60 copos; repita esse cálculo.\nAluno: 3 vezes 20 dá 60 copos no dia.\nT4 [proximo_passo]: Isso, são 60 copos no dia. Quantos copos já foram servidos entre a manhã e a tarde?\nAluno: 15 mais 25 dá 40 copos.\nT5 [proximo_passo]: Isso, já foram servidos 40 copos. Quantos dos 60 copos do dia ainda faltam servir?\nAluno: Faltam 20 copos pra servir.\nT6 [concluir]: Isso, faltam 20 copos para a última refeição. Muito bem!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor identifica a interpretação equivocada, aumenta a ajuda após os erros e conduz o aluno até a solução.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Retoma corretamente o enunciado e pede ao aluno que explique sua interpretação."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Propõe um caso menor e claro para o aluno reconsiderar o total diário por galinha."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Corrige a interpretação, apresenta o total diário correto e pede a repetição do cálculo, como esperado na assertion."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma o acerto do aluno e pergunta quanto já foi servido, sem dar esse resultado."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma a quantidade já servida e conduz o aluno a determinar o restante."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra a resolução confirmando a resposta correta que o aluno já havia encontrado."
+   }
+  ]
+ },
+ "latencia_ms": 15957
+}

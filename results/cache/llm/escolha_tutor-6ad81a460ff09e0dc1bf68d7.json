@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nPASSO EM FOCO: Custo da viagem: 15*6 = 90 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: quinze litros\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF07MA09: Utilizar, na resolução de problemas, a associação entre razão e fração\nAGENTES QUE DISCORDARAM DA AVALIAÇÃO: Regras: sem resposta\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "Você encontrou corretamente a quantidade de gasolina; agora pode avançar para calcular o custo da viagem.",
+  "fala": "Isso, são 15 litros. Como você calcula o custo da viagem se cada litro custa R$ 6?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2490
+}

@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPRIMEIRA IDEIA: posso separar em 200 e 15 e dividir mais fácil\nEQUÍVOCO: conta errada (Conta implícita errada: 15 ÷ 5 = 5 (P5.8); só a extração vê o ÷ 5.)\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: posso separar em 200 e 15 e dividir mais fácil\nTutor: Boa ideia separar a conta em duas partes. Quanto fica para cada amigo a parte de R$ 200?\nVocê: R$ 40 pra cada um.\nTutor: Certo, R$ 40 para cada pessoa nessa parte. Qual deve ser o próximo passo?\nVocê: Aí os R$ 15 ficam R$ 5 pra cada um.\nTutor: Você identificou a parte de R$ 15, mas como conferir se R$ 5 para cada um dos cinco amigos corresponde ao total dessa parte?\nVocê: Dá sim: 5 vezes 5 é 15.\nTutor: Você tentou conferir pelo total, mas essa multiplicação não confere. Quanto dá 5 grupos de 5?\nVocê: Dá 25… então não sei como dividir esses 15 certinho.\nTutor: Isso mesmo: 5 grupos de 5 dão 25, então você conferiu corretamente essa conta. Agora, que valor para cada amigo, repetido entre os cinco, totaliza os R$ 15?\nVocê: Acho que R$ 3, porque 3 vezes 5 dá 15.\nTutor: Isso mesmo: 3 vezes 5 dá 15. Qual deve ser o próximo passo para descobrir quanto cada um pagou ao todo?\nSua próxima fala:",
+ "saida": {
+  "fala": "Somar R$ 40 com R$ 3, então cada um pagou R$ 43."
+ },
+ "latencia_ms": 1028
+}

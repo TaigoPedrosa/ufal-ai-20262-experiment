@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS DA SOLUÇÃO:\n- S1: Ração total do dia <<3*20=60>> (resultado 60)\n- S2: Ração já servida <<15+25=40>> (resultado 40)\n- S3: Ração da última refeição <<60-40=20>> (resultado 20)\nESTADO: passo S2, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\ntutor: Pense nisto: ração total do dia. Quanto dá?\naluno: ah, então são 60 copos no dia todo\ntutor: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: '15 + 25 = 40'",
+ "saida": {
+  "classe": "correto",
+  "acao": "pump",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Qual deve ser o próximo passo?",
+  "justificativa": "A fala afirma o resultado correto do passo S2. Como é um acerto antes do último passo, avanço para o pump do passo seguinte.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado do passo atual, mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte; acerto no último passo conclui."
+   },
+   {
+    "secao": "P2.1",
+    "trecho": "Pump: pergunta genérica sobre o próximo passo (\"Qual deve ser o próximo passo?\")."
+   }
+  ]
+ },
+ "latencia_ms": 2818
+}

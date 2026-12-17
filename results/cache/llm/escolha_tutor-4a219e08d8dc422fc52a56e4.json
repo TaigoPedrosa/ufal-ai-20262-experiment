@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO EM FOCO: Valor do aumento: 80*0.15 = 12 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Achei que 15% virava 15 reais, não sei como calcular sobre os 80.\nTutor: Vamos descobrir quanto vale 15% de R$80. Que conta você tentaria fazer primeiro?\nAluno: Eu faria 80 mais 15, porque achei que o aumento fosse R$15.\nTutor: Os 15% representam 15 partes de cada 100 do preço; imagine dividir os R$80 em 100 partes iguais e considerar 15 delas. Como você poderia descobrir o valor dessas partes?\nAluno: Dá pra dividir 80 por 100 e depois multiplicar por 15, né?\nTutor: Isso mesmo. Qual é a primeira conta que você faria para descobrir quanto vale cada uma das 100 partes?\nÚLTIMA FALA DO ALUNO: Dividiria 80 por 100, que dá 0,80 por parte.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: indeterminado; tentativas neste passo: 2\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa, pedir_conta, prompt, pedir_conta\nINTENÇÕES LIBERADAS: prompt, caso_simples, assertion, retomar_prerequisito",
+ "saida": {
+  "intencao": "prompt",
+  "justificativa": "Você encontrou corretamente o valor de cada parte, então agora pode avançar para calcular o valor de 15 partes sem receber o resultado.",
+  "fala": "Isso, cada parte vale R$ 0,80. Para encontrar o valor de 15 partes, que cálculo você faria com 0,80 e 15?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 4832
+}

@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nESTADO: caminho A, passo S2, degrau hint; passos feitos: S1; próximos passos aceitos (P2.8): S2 (resultado 20), T1 (resultado 32), T2 (resultado 20)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: Eu somaria 50 com 30, porque achei que era pra juntar tudo.\ntutor: Por que você acha que somar 50 com 30 mostra quanto dinheiro sobrou?\naluno: Porque achei que era pra juntar os valores do problema, então dá 80.\ntutor: Você está juntando o dinheiro que tinha aos gastos. Depois de gastar, o saldo deveria ser maior ou menor que R$ 50?\nFALA DO ALUNO: 'Menor, mas eu ainda não entendi por que não soma.'",
+ "saida": {
+  "classe": "sem_resposta",
+  "acao": "responder_duvida",
+  "diagnostico": "indeterminado",
+  "confianca": 0.94,
+  "fala": "Você percebeu que o saldo fica menor: somar os R$ 50 aos R$ 30 gastos trataria os gastos como se aumentassem o dinheiro. Que cálculo representa tirar os R$ 30 gastos dos R$ 50 que você tinha?",
+  "justificativa": "Você não afirmou um resultado numérico do passo; respondeu qualitativamente e perguntou por que não somar. Respondo à dúvida sem revelar o resultado e peço que você represente a redução.",
+  "citacoes": [
+   {
+    "secao": "P3.4",
+    "trecho": "Sem resposta: a fala não afirma nenhum valor"
+   },
+   {
+    "secao": "P6.1",
+    "trecho": "responder_duvida (responder à pergunta do aluno, P3.8)"
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "parte do que o aluno disse"
+   }
+  ]
+ },
+ "latencia_ms": 13627
+}

@@ -1,0 +1,42 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nCONVERSA RECENTE:\nAluno: Pensei que tinha que multiplicar por 40, mas não sei por que isso ultrapassa o total.\nTutor: O que o número 40 representa nessa situação, e como você decidiu usá-lo junto aos 25?\nAluno: O 40 representa 40%, então achei que era multiplicar por 40.\nTutor: Como você relacionaria os 40% aos 10% que correspondem a 25 alunos?\nFALA DO ALUNO: '40% são quatro vezes 10%, então talvez eu tenha que multiplicar 25 por 4?'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 40,
+    "trecho": "40%",
+    "negado": false
+   },
+   {
+    "valor": 4,
+    "trecho": "quatro vezes",
+    "negado": false
+   },
+   {
+    "valor": 10,
+    "trecho": "10%",
+    "negado": false
+   },
+   {
+    "valor": 25,
+    "trecho": "25",
+    "negado": false
+   },
+   {
+    "valor": 4,
+    "trecho": "4",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": true,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 2854
+}

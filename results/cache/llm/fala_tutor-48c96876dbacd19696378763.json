@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nTIPO DA FALA: hint\nPASSO: Valor por pessoa <<168/4=42>> (resultado 42, só pode aparecer na assertion)\nÚLTIMA FALA DO ALUNO: ''",
+ "saida": {
+  "fala": "Se os R$ 168 foram repartidos igualmente entre os 4 amigos, que parte da conta cabe a cada um?"
+ },
+ "latencia_ms": 7015
+}

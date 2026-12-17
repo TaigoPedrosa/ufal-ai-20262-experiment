@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: 18 e 12 são os gastos, e 50 era o dinheiro que ele tinha antes.\nTutor: Junte os R$ 18 do lanche aos R$ 12 do ônibus. Que total você obtém?\nAluno: 30 reais.\nTutor: Isso, os gastos somam 30 reais. Agora, como você pode descobrir quanto restou dos 50 reais que Pedro tinha?\nFALA DO ALUNO: 'Faço 50 mais 30, então sobram 80 reais.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 80,
+   "trecho": "50 mais 30, então sobram 80 reais",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 50,
+    "trecho": "50",
+    "negado": false
+   },
+   {
+    "valor": 30,
+    "trecho": "30",
+    "negado": false
+   },
+   {
+    "valor": 80,
+    "trecho": "80 reais",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 50,
+    "operacao": "+",
+    "b": 30,
+    "resultado": 80,
+    "trecho": "50 mais 30, então sobram 80 reais"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2350
+}

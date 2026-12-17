@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSO EM FOCO: Tempo com 3 torneiras: 6/3 = 2 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: mas qual é o tamanho do tanque?\nTutor: O tamanho não foi informado, mas não precisamos dele. Com três torneiras iguais funcionando ao mesmo tempo, o tanque enche mais rápido ou mais devagar?\nAluno: Mais rápido, mas ainda preciso saber o tamanho do tanque pra calcular.\nTutor: O que faz você pensar que precisa saber o tamanho do tanque, se já sabe quanto tempo uma torneira leva para enchê-lo?\nAluno: Porque sem o tamanho não sei quanto cada torneira enche por hora.\nTutor: Pense no tanque inteiro como 1: se uma torneira enche 1 tanque em 6 horas, que fração do tanque ela enche em 1 hora?\nÚLTIMA FALA DO ALUNO: Não sei, depende do tamanho do tanque.\nAVALIAÇÃO DO SISTEMA: sem resposta; equívoco: indeterminado; tentativas neste passo: 2\nHABILIDADE ANTERIOR: EF06MA07: Compreender, comparar e ordenar frações associadas às ideias de partes de inteiros e resultado de divisão\nINTENÇÕES LIBERADAS: prompt, caso_simples, assertion, retomar_prerequisito",
+ "saida": {
+  "intencao": "retomar_prerequisito",
+  "justificativa": "Retomar a ideia de fração como parte de um inteiro ajuda a contornar a crença de que é preciso conhecer o tamanho físico do tanque.",
+  "fala": "Uma fração pode representar uma parte do tanque inteiro sem sabermos seu tamanho físico; podemos chamar o tanque todo de 1. Se essa parte é preenchida igualmente ao longo de 6 horas, que fração do tanque corresponde a 1 hora?",
+  "resposta_esperada": 0.1666667
+ },
+ "latencia_ms": 4889
+}

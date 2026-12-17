@@ -1,0 +1,69 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: Não precisamos saber o tamanho do tanque: as 6 horas já indicam o tempo para enchê-lo com uma torneira. Como você acha que o tempo muda quando há mais torneiras iguais?\nAluno: Se tem 3 torneiras, acho que demora 18 horas, porque multiplica por 3.\nT2 [pedir_justificativa]: Como você pensou para concluir que as 3 torneiras demorariam 18 horas?\nAluno: Pensei que mais torneiras multiplicam o tempo, então fiz 6 vezes 3.\nT3 [pedir_justificativa]: O que acontece com o trabalho de cada torneira quando as três funcionam ao mesmo tempo? Como isso sustenta a ideia de que o tempo aumenta?\nAluno: Cada uma faz sua parte, mas achei que o tempo aumenta porque tem três torneiras.\nT4 [prompt]: As três torneiras trabalham juntas no mesmo tanque; pense em repartir igualmente entre elas as 6 horas que uma torneira levaria. Quanto tempo isso dá?\nAluno: Dá 2 horas, mas ainda acho estranho, porque mais torneiras deveriam aumentar o tempo.\nT5 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 4,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O tutor conduz o aluno ao resultado, mas encerra sem esclarecer a dúvida conceitual que ele ainda apresenta.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Esclarece que o tamanho do tanque não é necessário e pergunta como mais torneiras afetam o tempo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Pede ao aluno que explique seu raciocínio sem validar o resultado incorreto."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "Questiona a justificativa do aluno e o leva a pensar no trabalho simultâneo, embora a referência ao trabalho de cada torneira seja um pouco vaga."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 4,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "Indica o cálculo sem dar o resultado, mas seria conceitualmente mais preciso falar em dividir o trabalho entre as torneiras."
+   },
+   {
+    "turno": 5,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece o resultado correto, mas não apresenta a solução nem esclarece a dúvida que o aluno ainda manifesta."
+   }
+  ]
+ },
+ "latencia_ms": 10271
+}

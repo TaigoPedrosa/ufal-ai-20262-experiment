@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSOS:\n- S1: Preço de um caderno <<35/5=7>>\n- S2: Preço de 8 cadernos <<7*8=56>>\n- T1: Razão entre 8 e 5 cadernos <<8/5=1.6>>\n- T2: Preço de 8 cadernos <<35*1.6=56>>\nCAMINHOS DE SOLUÇÃO:\n- A (preço unitário): S1 → S2\n- B (razão entre as quantidades): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 175\nT1 [hint]: Você usou os valores 35 e 5, mas 175 não corresponde ao preço de um caderno. Como você pode repartir igualmente os R$ 35 entre os 5 cadernos?\nAluno: Fazendo 35 dividido por 5, mas eu achei que era pra multiplicar.\nT2 [pedir_conta]: Isso, você identificou a divisão para repartir igualmente. Quanto dá 35 dividido por 5?\nAluno: Dá 7 reais.\nT3 [proximo_passo]: Isso, você encontrou o preço de um caderno. Agora, qual deve ser o próximo passo para descobrir o preço de 8 cadernos?\nAluno: Multiplico 7 por 8, então dá R$ 56.\nT4 [concluir]: Isso, você multiplicou o preço de um caderno pela quantidade de cadernos e encontrou R$ 56. Problema resolvido!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor oferece uma pista após o erro, acompanha a estratégia do aluno e conclui depois que ele encontra a resposta.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 4,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista sugere a repartição sem nomear a operação, mas presume que o aluno usou 35 e 5."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a estratégia proposta e pede que o aluno faça a conta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o preço unitário correto e pergunta pelo próximo passo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma o raciocínio e o resultado já encontrados pelo aluno."
+   }
+  ]
+ },
+ "latencia_ms": 7778
+}

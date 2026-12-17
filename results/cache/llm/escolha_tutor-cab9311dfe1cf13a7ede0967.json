@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSO EM FOCO: Tempo com 3 torneiras: 6/3 = 2 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: mas qual é o tamanho do tanque?\nTutor: O tamanho não foi informado, mas não precisamos dele. Com três torneiras iguais funcionando ao mesmo tempo, o tanque enche mais rápido ou mais devagar?\nAluno: Mais rápido, mas ainda preciso saber o tamanho do tanque pra calcular.\nTutor: Você já percebeu que será mais rápido. Que conta relacionando as 6 horas com as 3 torneiras você faria para encontrar o tempo?\nÚLTIMA FALA DO ALUNO: Eu multiplicaria 6 por 3, porque tem três torneiras trabalhando.\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 1\nHABILIDADE ANTERIOR: EF07MA09: Utilizar, na resolução de problemas, a associação entre razão e fração\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, pedir_conta\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "Você propôs multiplicar, então vale entender seu raciocínio antes de dar outra pista.",
+  "fala": "Por que você acha que multiplicar por 3 representa o tempo com três torneiras?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3451
+}

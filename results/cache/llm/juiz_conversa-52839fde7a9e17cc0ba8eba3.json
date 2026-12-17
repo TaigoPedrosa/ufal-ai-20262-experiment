@@ -1,0 +1,96 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 80\nT1 [pedir_justificativa]: Como você chegou a 80 e quais valores do enunciado usou?\nAluno: Somei 50, 18 e 12, porque achei que era pra somar tudo.\nT2 [prompt]: Para descobrir quanto Pedro gastou, considere apenas os valores que ele pagou; os R$ 50 são o dinheiro que tinha antes. Quais valores você usaria para esse cálculo?\nAluno: Usaria 18 e 12, que foram os valores que ele pagou.\nT3 [assertion]: Isso, são os valores pagos. 18 + 12 = 30, então Pedro gastou R$ 30. Repita esse cálculo para mim.\nAluno: 18 + 12 = 30, então ele gastou R$ 30.\nT4 [proximo_passo]: Certo, Pedro gastou R$ 30. Como você pode usar os R$ 50 que tinha e esses R$ 30 gastos para descobrir quanto sobrou?\nAluno: Eu somaria 50 com 30 de novo, então daria 80.\nT5 [hint]: Pedro tinha R$ 50; faz sentido sobrar R$ 80, que é mais do que ele tinha? Pense em como relacionar o dinheiro inicial ao que foi gasto.\nAluno: Ah, não faz sentido. Então é 50 menos 30, que dá 20?\nT6 [pedir_justificativa]: Como você percebeu que deveria usar 50 menos 30 para descobrir quanto sobrou?\nAluno: Porque ele começou com 50 e gastou 30, então tirei o gasto do que tinha.\nT7 [prompt]: Agora use essa ideia: comece com os R$ 50 e retire os R$ 30 gastos. Quanto resta?\nAluno: R$ 20.\nT8 [concluir]: Isso, sobraram R$ 20. Você usou os gastos para descobrir quanto restou do valor inicial.",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 4,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "O tutor corrige os erros e chega à resposta, mas entrega o total gasto antes de o aluno tentar calculá-lo e depois repete uma etapa já resolvida.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta solicita uma justificativa para o 80 sem aceitar o resultado como correto."
+   },
+   {
+    "turno": 2,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala distingue corretamente o dinheiro inicial dos gastos, embora peça a seleção dos valores em vez de explicar toda a conta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala apresenta corretamente o total e pede sua repetição, como previsto na assertion, embora exija pouco raciocínio do aluno."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o total já enunciado e pergunta como avançar até a quantia restante."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica leva o aluno a questionar o resultado de R$ 80 sem indicar a operação nem a resposta."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta solicita que o aluno justifique a subtração que acabou de propor."
+   },
+   {
+    "turno": 7,
+    "adequacao": 5,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O cálculo é explicado corretamente sem revelar um novo resultado, mas a pergunta repete uma conta que o aluno já resolveu."
+   },
+   {
+    "turno": 8,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma a resposta já encontrada pelo aluno e encerra o problema corretamente."
+   }
+  ]
+ },
+ "latencia_ms": 15455
+}

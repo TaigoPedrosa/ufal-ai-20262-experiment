@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSO EM FOCO: Preço de um caderno: 35/5 = 7 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 175\nTutor: R$ 35 é o custo de 5 cadernos; como você poderia repartir esse valor igualmente para descobrir o preço de 1 caderno?\nÚLTIMA FALA DO ALUNO: Ah, então divido 35 por 5, né?\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 1\nINTENÇÕES JÁ USADAS NESTE PASSO: hint\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_conta",
+  "justificativa": "O aluno identificou a estratégia adequada, então vale pedir que escreva a conta antes de avançar.",
+  "fala": "Isso, dividir o custo igualmente é a ideia. Qual conta você faria com 35 e 5?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2504
+}

@@ -1,0 +1,69 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: O tamanho do tanque não precisa ser conhecido, porque é o mesmo nos dois casos. Pense: com três torneiras iguais trabalhando juntas, o tempo fica maior ou menor do que com uma?\nAluno: Fica menor, mas não sei como calcular sem saber o tamanho do tanque.\nT2 [prompt]: Você já percebeu que o tempo fica menor. Como as três torneiras iguais trabalham juntas, que conta você pode fazer com as 6 horas para descobrir o tempo?\nAluno: Eu faria 6 vezes 3, porque tem três torneiras.\nT3 [pedir_conta]: Você propôs multiplicar as 6 horas por 3. Faça essa conta e me diga o resultado.\nAluno: 6 vezes 3 dá 18 horas.\nT4 [assertion]: Você multiplicou porque há três torneiras, mas para este passo o resultado correto é 2 horas. Repita esse resultado.\nAluno: 2 horas\nT5 [concluir]: Isso, você repetiu corretamente: 2 horas. Portanto, três torneiras iguais enchem o tanque em 2 horas.",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 2,
+  "pedagogia": 2,
+  "global": 3,
+  "justificativa": "O tutor chega à resposta, mas incentiva a estratégia errada de multiplicação e depois apresenta o resultado sem explicar a divisão.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Esclarece por que o tamanho do tanque não é necessário e orienta o raciocínio sem indicar a operação."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta é clara e estimula o raciocínio, mas não explica o cálculo como pedido pelo tipo prompt."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 2,
+    "correcao": 2,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece a estratégia e pede a conta, conforme o tipo, mas incentiva uma multiplicação inadequada para o problema."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Apresenta corretamente o resultado e pede sua repetição, como previsto para assertion, embora não esclareça por que a multiplicação falhou."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra de forma clara e correta, retomando o resultado que o aluno acabou de repetir."
+   }
+  ]
+ },
+ "latencia_ms": 12479
+}

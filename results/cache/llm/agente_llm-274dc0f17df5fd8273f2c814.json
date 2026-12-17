@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<215/5=43>>\n- T1: Parte de R$ 200 por pessoa <<200/5=40>>\n- T2: Parte de R$ 15 por pessoa <<15/5=3>>\n- T3: Valor por pessoa <<40+3=43>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 200 e 15 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 43), T1 (resultado 40), T2 (resultado 3), T3 (resultado 43)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\naluno: posso separar em 200 e 15 e dividir mais fácil\ntutor: Boa ideia separar a conta em R$ 200 e R$ 15. Quais contas você faria para descobrir quanto cada pessoa paga em cada parte?\nFALA DO ALUNO: 'Divido 200 por 5 e 15 por 5; acho que dá 40 e 5.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "apontar_conta",
+  "diagnostico": "conta_errada",
+  "confianca": 0.99,
+  "fala": "Você acertou a parte de R$ 200; agora refaça a conta 15 ÷ 5. Como você pode conferir essa divisão usando a multiplicação?",
+  "justificativa": "Você afirmou corretamente o resultado de T1, mas o resultado apresentado para T2 está errado. Como há uma conta errada identificável, aponto a conta e peço que você a refaça.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P2.8",
+    "trecho": "é correto afirmar o resultado do próximo passo de qualquer caminho cujos passos anteriores já foram feitos; o tutor passa a seguir o caminho escolhido pelo aluno."
+   },
+   {
+    "secao": "P5.8",
+    "trecho": "conta_errada: uma conta que o aluno mostra, explícita ou implícita, está errada (\"8 dá 4\" ao dividir por 4). O tutor aponta essa conta e pede que o aluno a refaça, sem usar o valor errado."
+   },
+   {
+    "secao": "P6.4",
+    "trecho": "apontar_conta é liberada sempre que há conta errada verificada."
+   }
+  ]
+ },
+ "latencia_ms": 12067
+}

@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO EM FOCO: Valor do aumento: 80*0.15 = 12 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: o aumento não é 12, né? acho que é 15 reais\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: porcentagem sem base: 15 trata a porcentagem como número absoluto (P5.2); tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF06MA13: Resolver e elaborar problemas que envolvam porcentagens, com base na ideia de proporcionalidade\nAGENTES QUE DISCORDARAM DA AVALIAÇÃO: Regras: correto\nINTENÇÕES LIBERADAS: hint, pedir_justificativa, pedir_verificacao, repetir_passo, encorajar",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "Como há discordância na avaliação e você demonstrou dúvida, vale entender seu raciocínio antes de avançar.",
+  "fala": "Como você chegou a R$ 15? Que relação fez entre 15% e os R$ 80?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3735
+}

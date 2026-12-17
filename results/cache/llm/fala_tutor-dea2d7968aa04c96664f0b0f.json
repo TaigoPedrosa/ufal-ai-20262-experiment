@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nESTRATÉGIA SEGUIDA: calcular o aumento e somar\nPASSO EM CURSO: Novo preço: 80+12\nCONVERSA ATÉ AQUI:\nAluno: o aumento não é 12, né? acho que é 15 reais\nTutor: Pense nisto: valor do aumento. Quanto dá?\nAluno: 12 reais\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nÚLTIMA FALA DO ALUNO: então fica 92\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum\nTIPO DA FALA: concluir",
+ "saida": {
+  "fala": "Isso, o novo preço é R$ 92. Bom trabalho!"
+ },
+ "latencia_ms": 8769
+}

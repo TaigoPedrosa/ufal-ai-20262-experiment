@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: Eu faria 80 dividido por 100 e depois multiplicaria por 15, mas não dá 15 reais.\nTutor: 80 ÷ 100 = 0,80 e 0,80 × 15 = R$ 12 de aumento. Você pode repetir esse cálculo com suas palavras?\nAluno: Divido 80 por 100, dá 0,80, e multiplico por 15: o aumento é R$ 12.\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: 'Agora somo o aumento ao preço: 80 mais 12, então fica R$ 92.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 92,
+   "trecho": "80 mais 12, então fica R$ 92",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 80,
+    "trecho": "80",
+    "negado": false
+   },
+   {
+    "valor": 12,
+    "trecho": "12",
+    "negado": false
+   },
+   {
+    "valor": 92,
+    "trecho": "R$ 92",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 80,
+    "operacao": "+",
+    "b": 12,
+    "resultado": 92,
+    "trecho": "80 mais 12, então fica R$ 92"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 1886
+}

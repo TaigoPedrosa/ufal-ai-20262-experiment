@@ -1,0 +1,35 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPERGUNTA DO TUTOR: Boa ideia. Faça essa conta: quanto dá?\nFALA DO ALUNO: '200 dá 40'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 200,
+    "trecho": "200",
+    "negado": false
+   },
+   {
+    "valor": 40,
+    "trecho": "40",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 200,
+    "operacao": "/",
+    "b": 5,
+    "resultado": 40,
+    "trecho": "200 dá 40"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 12235
+}

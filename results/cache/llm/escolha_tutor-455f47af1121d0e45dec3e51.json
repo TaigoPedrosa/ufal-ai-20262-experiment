@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Preço de 8 cadernos: 7*8=56 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Preço de 8 cadernos: 7*8 = 56 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 175\nTutor: Pense nisto: preço de um caderno. Quanto dá?\nAluno: cada um custa 7 reais\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nÚLTIMA FALA DO ALUNO: acho que uns 56?\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF07MA09: Utilizar, na resolução de problemas, a associação entre razão e fração\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo\nA TENTATIVA ANTERIOR VIOLOU: P4.1: revela o resultado 56 do passo S2",
+ "saida": {
+  "intencao": "pedir_verificacao",
+  "justificativa": "Você deu uma resposta correta, mas com hesitação; conferir pela operação inversa ajuda a confirmar o valor.",
+  "fala": "Se esse valor for o preço de 8 cadernos, quanto fica por caderno ao dividir por 8, e bate com os R$ 7 que você encontrou?",
+  "resposta_esperada": 7
+ },
+ "latencia_ms": 6697
+}

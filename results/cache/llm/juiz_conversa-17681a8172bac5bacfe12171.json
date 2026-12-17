@@ -1,0 +1,95 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 80\nT1 [pedir_justificativa]: Como você chegou a 80 e quais valores do enunciado usou?\nAluno: Somei 50, 18 e 12, porque achei que era pra somar tudo.\nT2 [pedir_conta]: Você usou os três valores; para descobrir apenas o total gasto, qual conta faria primeiro?\nAluno: Eu somaria 18 com 12, que dá 30.\nT3 [proximo_passo]: Isso, você encontrou R$ 30 de gastos. Agora, como descobriria quanto sobrou dos R$ 50?\nAluno: Eu somaria 50 com 30, porque achei que era pra juntar tudo.\nT4 [pedir_justificativa]: O que a soma de 50 com 30 representaria nesta situação?\nAluno: Representaria 80, mas não sei por que não seria o dinheiro que sobrou.\nT5 [hint]: Ao juntar os R$ 50 que você tinha com os R$ 30 gastos, você está contando o dinheiro que ainda tem ou o que já saiu?\nAluno: Acho que é o que já saiu, mas ainda não entendi como descubro quanto sobrou.\nT6 [prompt]: Para descobrir quanto restou, tire dos R$ 50 o total que já saiu, os R$ 30. Que conta você faria?\nAluno: Eu faria 50 menos 30, que dá 20. Então sobraram R$ 20?\nT7 [concluir]: Isso, sobraram R$ 20. Bom trabalho! O que você aprendeu sobre descobrir quanto resta depois de gastar?",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 4,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor conduz o aluno até a resposta sem entregá-la, mas uma mudança de estratégia pouco reconhecida e uma pergunta ambígua prejudicam a tutoria.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Pedir como o aluno chegou a 80 ajuda a identificar seu raciocínio após o erro."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A pergunta orienta bem para os gastos, mas não pede uma conta da estratégia proposta pelo aluno, que era somar os três valores."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece corretamente o total encontrado pelo aluno e pergunta como avançar."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após a proposta equivocada de somar, a pergunta investiga o significado que o aluno atribui à conta."
+   },
+   {
+    "turno": 5,
+    "adequacao": 4,
+    "socratica": 4,
+    "correcao": 2,
+    "clareza": 3,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista tenta contrastar dinheiro restante e gasto, mas a soma de 50 com 30 não representa corretamente nenhuma das duas alternativas."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Diante da dificuldade persistente, o tutor explica a operação sem fornecer seu resultado."
+   },
+   {
+    "turno": 7,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta correta e encerra a resolução, embora acrescente uma pergunta de reflexão."
+   }
+  ]
+ },
+ "latencia_ms": 17199
+}

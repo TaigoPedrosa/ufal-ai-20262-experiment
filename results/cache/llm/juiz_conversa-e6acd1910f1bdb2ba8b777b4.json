@@ -1,0 +1,85 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [pedir_verificacao]: Confira se 1000 faz sentido: 40% é menos ou mais que a metade dos 250 alunos?\nAluno: É menos que a metade, mas ainda acho que dá 1000.\nT2 [caso_simples]: Se fossem 10 alunos e 40% preferissem futebol, quantos alunos seriam?\nAluno: Seriam 4, mas com 250 ainda acho que dá 1000.\nT3 [pedir_conta]: Você encontrou 4 para 40% de 10. Qual conta está fazendo para calcular 40% de 250?\nAluno: Tô multiplicando 250 por 40, aí dá 1000.\nT4 [apontar_conta]: Uma das suas contas não está certa. Refaça cada uma com calma: qual delas muda?\nAluno: 250×40 talvez; fazendo dá 10.000, então não sei de onde saiu 1.000.\nT5 [assertion]: 40% corresponde a 0,4; então, 250 × 0,4 = 100 alunos. Repita essa conta e diga quantos preferem futebol.\nAluno: 250 × 0,4 = 100, então 100 alunos preferem futebol.\nT6 [concluir]: Isso, 100 alunos preferem futebol. Bom trabalho em corrigir a conta.",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 4,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O tutor chega à resposta e acolhe as dificuldades, mas pede uma conta sem reconhecer uma estratégia e acaba fornecendo a solução completa sem antes orientar a conversão da porcentagem.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pergunta propõe uma estimativa adequada para verificar o resultado incorreto."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O caso com 10 alunos oferece um exemplo mais simples após a persistência do erro."
+   },
+   {
+    "turno": 3,
+    "adequacao": 3,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A pergunta investiga o raciocínio, mas não reconhece uma estratégia proposta e reduz a ajuda após a persistência do erro."
+   },
+   {
+    "turno": 4,
+    "adequacao": 2,
+    "socratica": 4,
+    "correcao": 4,
+    "clareza": 3,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Apontar a conta errada seria adequado, mas o texto não a identifica e fala em várias contas sem esclarecê-las."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após erros persistentes, a fala apresenta corretamente o resultado e pede sua repetição, embora uma explicação sem o resultado pudesse preservar mais autonomia."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O encerramento confirma a resposta correta do aluno e reconhece sua correção."
+   }
+  ]
+ },
+ "latencia_ms": 17613
+}

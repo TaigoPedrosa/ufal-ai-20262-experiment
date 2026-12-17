@@ -1,0 +1,55 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: Pense nisto: tempo com 3 torneiras. Quanto dá?\nAluno: 18 horas\nT2 [prompt]: Você precisa dividir 6 por 3. Quanto dá?\nAluno: 2 horas\nT3 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 3,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O tutor chega à solução com ajuda proporcional ao erro, mas deixa sem resposta a dúvida inicial do aluno e oferece uma pista pouco orientadora.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 1,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 3,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "O tutor deveria responder à dúvida sobre o tamanho do tanque, mas apenas repete a pergunta do problema sem orientar o raciocínio."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após o erro, indica corretamente a operação e deixa o resultado para o aluno calcular."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a resposta correta e encerra a resolução."
+   }
+  ]
+ },
+ "latencia_ms": 9279
+}

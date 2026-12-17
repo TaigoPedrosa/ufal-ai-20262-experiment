@@ -1,0 +1,114 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<215/5=43>>\n- T1: Parte de R$ 200 por pessoa <<200/5=40>>\n- T2: Parte de R$ 15 por pessoa <<15/5=3>>\n- T3: Valor por pessoa <<40+3=43>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 200 e 15 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: posso separar em 200 e 15 e dividir mais fácil\nT1 [pedir_conta]: Boa ideia separar 215 em 200 e 15. Qual seria sua primeira conta para dividir essas partes entre os cinco amigos?\nAluno: Divido 200 por 5 e 15 por 5.\nT2 [pedir_conta]: Boa estratégia. Que valor você encontra ao dividir 200 por 5?\nAluno: 40\nT3 [proximo_passo]: Isso, 200 dividido por 5 dá 40. Agora, quanto dá 15 dividido por 5?\nAluno: Dá 5, acho.\nT4 [apontar_conta]: A conta 15 ÷ 5 não está correta. Você pode refazê-la pensando em quantos grupos de 5 cabem em 15?\nAluno: Eu pensei que dava 5, mas não sei como contar esses grupos.\nT5 [caso_simples]: Vamos testar com números menores: quantos grupos de 2 cabem em 6?\nAluno: Cabem 3 grupos de 2 em 6.\nT6 [proximo_passo]: Isso, você contou os grupos corretamente nesse caso. Agora use essa ideia para descobrir quantos grupos de 5 cabem em 15.\nAluno: Acho que cabem 3 grupos de 5 em 15, então dá 3.\nT7 [hint]: Você encontrou R$ 40 para os primeiros R$ 200 e R$ 3 para os R$ 15 restantes. Como juntar esses valores para descobrir o total que cada um pagou?\nAluno: Junto 40 com 3, então cada um pagou R$ 43.\nT8 [pedir_justificativa]: Como você sabe que juntar esses dois valores representa o total que cada pessoa pagou?\nAluno: Porque os R$ 200 e os R$ 15 formam a conta toda, aí somo as partes por pessoa.\nT9 [caso_simples]: Vamos conferir essa ideia com números menores: se 2 amigos dividissem R$ 10, separados em R$ 6 e R$ 4, quanto caberia a cada um?\nAluno: R$ 3 dos 6 e R$ 2 dos 4, então cada um pagaria R$ 5.\nT10 [pedir_conta]: No caso menor, você dividiu cada parte entre os amigos e juntou os resultados. Qual seria a primeira conta para aplicar essa ideia à conta de R$ 215 entre cinco amigos?",
+ "saida": {
+  "progressao": 2,
+  "coerencia": 3,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O tutor conduz bem a decomposição e corrige o erro sem revelar o resultado, mas, após o aluno resolver e justificar o problema, propõe outro caso e retorna desnecessariamente ao início, sem concluir.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece a decomposição proposta e pede a primeira conta dessa estratégia."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece as contas propostas e pede o resultado da primeira delas."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma o acerto do aluno e pergunta pelo resultado da divisão seguinte."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 4,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "Aponta o erro e sugere uma forma de refazer a divisão, embora fosse mais preciso dizer que o resultado proposto, e não a conta em si, está incorreto."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Usa um exemplo menor e análogo para ajudar o aluno a pensar em grupos."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece o acerto no exemplo e pede a aplicação da mesma ideia ao problema."
+   },
+   {
+    "turno": 7,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Retoma os valores já encontrados pelo aluno e pergunta como combiná-los, sem explicitar a operação nem o resultado."
+   },
+   {
+    "turno": 8,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Pede uma justificativa para a soma, incentivando o aluno a explicar seu raciocínio."
+   },
+   {
+    "turno": 9,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Propõe corretamente um caso menor, mas ele é pouco necessário depois de uma justificativa correta."
+   },
+   {
+    "turno": 10,
+    "adequacao": 4,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece a estratégia e pede uma primeira conta, mas retorna ao início de um problema que o aluno já resolveu e justificou."
+   }
+  ]
+ },
+ "latencia_ms": 15263
+}

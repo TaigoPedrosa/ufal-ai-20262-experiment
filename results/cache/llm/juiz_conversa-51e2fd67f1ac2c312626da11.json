@@ -1,0 +1,75 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS:\n- S1: Páginas em 1/4 do livro <<240/4=60>>\n- S2: Páginas em 3/4 do livro <<60*3=180>>\n- T1: Triplo das páginas <<240*3=720>>\n- T2: Um quarto do triplo <<720/4=180>>\nCAMINHOS DE SOLUÇÃO:\n- A (um quarto e depois três quartos): S1 → S2\n- B (triplo e depois um quarto): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: professor, vai ter jogo do CSA hoje?\nT1 [redirecionar]: Não sei sobre o jogo do CSA. Vamos voltar ao problema: qual deve ser o próximo passo para descobrir quantas páginas Ana leu?\nAluno: Não sei, professor... como eu começo?\nT2 [hint]: Você pode começar pensando em dividir as 240 páginas igualmente em 4 partes. Quantas páginas ficam em cada parte?\nAluno: Acho que ficam 60 páginas em cada parte, né?\nT3 [proximo_passo]: Isso, ficam 60 páginas em cada parte. Qual deve ser o próximo passo para descobrir quantas páginas correspondem a 3/4 do livro?\nAluno: Aí eu pego 3 partes de 60, então faço 3 vezes 60?\nT4 [pedir_conta]: Isso, você identificou que precisa considerar 3 partes de 60. Quanto dá 3 vezes 60?\nAluno: Dá 180 páginas, então ela leu 180.\nT5 [concluir]: Isso, você calculou 3 partes de 60 e concluiu que Ana leu 180 páginas. Problema resolvido!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor conduz o aluno até a solução de forma coerente, mas a primeira pista explicita a operação que deveria deixar o aluno descobrir.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor responde brevemente ao desvio e retoma o problema com uma pergunta."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Uma pista é adequada à dificuldade apresentada, mas ela explicita a divisão em vez de deixar o aluno descobri-la."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o acerto do aluno e pergunta como avançar para três quartos."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a estratégia proposta e pede ao aluno que faça a conta."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta já encontrada pelo aluno e encerra corretamente."
+   }
+  ]
+ },
+ "latencia_ms": 10131
+}

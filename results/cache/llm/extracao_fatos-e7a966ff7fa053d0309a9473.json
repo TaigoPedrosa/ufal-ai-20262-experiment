@@ -1,0 +1,49 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: Representaria 80, mas não sei por que não seria o dinheiro que sobrou.\nTutor: Ao juntar os R$ 50 que você tinha com os R$ 30 gastos, você está contando o dinheiro que ainda tem ou o que já saiu?\nAluno: Acho que é o que já saiu, mas ainda não entendi como descubro quanto sobrou.\nTutor: Para descobrir quanto restou, tire dos R$ 50 o total que já saiu, os R$ 30. Que conta você faria?\nFALA DO ALUNO: 'Eu faria 50 menos 30, que dá 20. Então sobraram R$ 20?'",
+ "saida": {
+  "resposta_final": {
+   "valor": 20,
+   "trecho": "Então sobraram R$ 20?",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 50,
+    "trecho": "50 menos 30",
+    "negado": false
+   },
+   {
+    "valor": 30,
+    "trecho": "50 menos 30",
+    "negado": false
+   },
+   {
+    "valor": 20,
+    "trecho": "que dá 20",
+    "negado": false
+   },
+   {
+    "valor": 20,
+    "trecho": "Então sobraram R$ 20?",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 50,
+    "operacao": "-",
+    "b": 30,
+    "resultado": 20,
+    "trecho": "50 menos 30, que dá 20"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 3380
+}

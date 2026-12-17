@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nCONVERSA RECENTE:\nAluno: 175\nTutor: R$ 35 é o custo de 5 cadernos; como você poderia repartir esse valor igualmente para descobrir o preço de 1 caderno?\nAluno: Ah, então divido 35 por 5, né?\nTutor: Isso, dividir o custo igualmente é a ideia. Qual conta você faria com 35 e 5?\nFALA DO ALUNO: '35 dividido por 5, que dá 7 reais cada.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 7,
+   "trecho": "35 dividido por 5, que dá 7 reais cada.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 35,
+    "trecho": "35 dividido por 5",
+    "negado": false
+   },
+   {
+    "valor": 5,
+    "trecho": "35 dividido por 5",
+    "negado": false
+   },
+   {
+    "valor": 7,
+    "trecho": "que dá 7 reais cada",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 35,
+    "operacao": "/",
+    "b": 5,
+    "resultado": 7,
+    "trecho": "35 dividido por 5, que dá 7 reais cada."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3345
+}

@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nPASSOS:\n- S1: Total de alunos <<3*32=96>>\n- S2: Total de cadernos <<96*2=192>>\n- T1: Cadernos por turma <<32*2=64>>\n- T2: Total de cadernos <<64*3=192>>\nCAMINHOS DE SOLUÇÃO:\n- A (alunos e depois cadernos): S1 → S2\n- B (cadernos por turma e depois turmas): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: são 96 alunos\nT1 [proximo_passo]: Isso, são 96 alunos. E agora, como você descobre quantos cadernos serão necessários?\nAluno: acho que 190\nT2 [hint]: Como você pode usar o total de alunos e a quantidade de cadernos que cada um vai receber para descobrir o total?\nAluno: 192\nT3 [concluir]: Isso, a escola precisa comprar 192 cadernos. Você concluiu corretamente!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor acompanha o raciocínio do aluno, oferece uma dica após o erro e conclui corretamente.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece corretamente o total informado pelo aluno e pergunta como prosseguir."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica direciona a atenção aos dados relevantes sem indicar a operação ou o resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra a resolução confirmando a resposta correta já apresentada pelo aluno."
+   }
+  ]
+ },
+ "latencia_ms": 9229
+}

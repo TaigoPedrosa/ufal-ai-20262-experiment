@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSO EM FOCO: Preço após o aumento: 200+20 = 220 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: volta pra 200, né? sobe 10 e desce 10\nTutor: O segundo 10% é calculado sobre os mesmos R$ 200 ou sobre o preço depois do aumento?\nAluno: Acho que sobre o preço depois do aumento, mas pensei que os 10% se anulam.\nTutor: 10% representa 10 a cada 100, então depende do valor-base. Quantos grupos de R$ 100 há em R$ 200?\nÚLTIMA FALA DO ALUNO: Dois grupos, então 10% de 200 dá 20 reais.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 2\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, retomar_prerequisito\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "Você encontrou corretamente o aumento de R$ 20; agora pode usá-lo para avançar ao novo preço.",
+  "fala": "Isso, o aumento é de R$ 20. Como você encontra o preço depois de acrescentar esse aumento aos R$ 200?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2888
+}

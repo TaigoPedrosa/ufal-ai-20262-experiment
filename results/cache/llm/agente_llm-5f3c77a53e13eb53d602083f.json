@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<215/5=43>>\n- T1: Parte de R$ 200 por pessoa <<200/5=40>>\n- T2: Parte de R$ 15 por pessoa <<15/5=3>>\n- T3: Valor por pessoa <<40+3=43>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 200 e 15 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 43), T1 (resultado 40), T2 (resultado 3), T3 (resultado 43)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\naluno: posso separar em 200 e 15 e dividir mais fácil\ntutor: Boa ideia separar a conta em 200 e 15. Quanto dá 200 dividido entre 5?\nFALA DO ALUNO: 'Dá 40 pra cada.'",
+ "saida": {
+  "classe": "correto",
+  "acao": "proximo_passo",
+  "diagnostico": "nenhum",
+  "confianca": 0.99,
+  "fala": "Isso, 40 para cada na parte de R$ 200. Qual deve ser o próximo passo para descobrir quanto cabe a cada um dos R$ 15 restantes?",
+  "justificativa": "40 é o resultado do passo T1, aceito como próximo passo aberto; um acerto avança para o passo seguinte. A fala do aluno também responde corretamente ao cálculo auxiliar proposto.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado de um passo aberto (P2.8), mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte (ação proximo_passo); acerto no último passo conclui (ação concluir)."
+   },
+   {
+    "secao": "P2.8",
+    "trecho": "É correto afirmar o resultado do próximo passo de qualquer caminho cujos passos anteriores já foram feitos; o tutor passa a seguir o caminho escolhido pelo aluno."
+   },
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   }
+  ]
+ },
+ "latencia_ms": 8260
+}

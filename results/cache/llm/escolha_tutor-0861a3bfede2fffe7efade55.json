@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSO EM FOCO: Ração já servida: 15+25 = 40 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nÚLTIMA FALA DO ALUNO: Agora tenho que subtrair os 15 da manhã e os 25 da tarde de 180?\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 0\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_conta",
+  "justificativa": "A estratégia do aluno faz sentido; peça a primeira conta para calcular o que já foi servido, sem antecipar o resultado.",
+  "fala": "Sua ideia de tirar do total o que já foi servido faz sentido. Qual conta você faria primeiro com os 15 copos da manhã e os 25 da tarde?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 5251
+}

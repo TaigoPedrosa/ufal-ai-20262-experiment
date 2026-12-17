@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSO EM FOCO: Valor do desconto: 220*0.1 = 22 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 10% de 200 dá 20 reais.\nTutor: Isso, o aumento é de R$ 20. Qual fica sendo o preço depois de acrescentá-lo aos R$ 200?\nAluno: Fica R$ 220.\nTutor: Isso, depois do aumento o preço fica R$ 220. Quanto representa 10% desse novo preço?\nAluno: Também dá 20 reais, então volta pra R$ 200.\nTutor: Agora os 10% são calculados sobre o preço novo. Qual valor deve servir de base para encontrar esses 10%?\nÚLTIMA FALA DO ALUNO: Ué, não entendi… não é 200 que serve de base?\nAVALIAÇÃO DO SISTEMA: sem resposta; equívoco: indeterminado; tentativas neste passo: 1\nHABILIDADE ANTERIOR: EF07MA02: Resolver e elaborar problemas que envolvam porcentagens, como acréscimos e decréscimos simples\nINTENÇÕES JÁ USADAS NESTE PASSO: hint\nINTENÇÕES LIBERADAS: prompt, caso_simples",
+ "saida": {
+  "intencao": "prompt",
+  "justificativa": "A dúvida é sobre qual preço serve de base, então vou esclarecer a base do desconto sem dar o valor do passo.",
+  "fala": "Para calcular o desconto, use como base o preço depois do aumento, R$ 220. Quanto é 10% desse valor?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3328
+}

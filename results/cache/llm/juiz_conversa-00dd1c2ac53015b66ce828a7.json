@@ -1,0 +1,69 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: o aumento não é 12, né? acho que é 15 reais\nT1 [hint]: Você está conferindo o 12; quanto representam 15% dos R$ 80?\nAluno: Não sei... pensei que 15% fosse 15 reais, mas como calcula isso?\nT2 [prompt]: Você pensou em tratar 15% como R$ 15, mas a porcentagem depende do valor de R$ 80. Converta 15% para decimal e multiplique esse fator por R$ 80; que conta você faria?\nAluno: 15% vira 0,15, então faço 0,15 vezes 80?\nT3 [pedir_conta]: Isso mesmo, você propôs multiplicar 0,15 por 80. Quanto dá essa conta?\nAluno: Dá 12 reais.\nT4 [proximo_passo]: Isso, você calculou o valor do aumento. Qual deve ser o próximo passo para encontrar o novo preço?\nAluno: Agora somo os R$ 12 de aumento aos R$ 80, dando R$ 92.\nT5 [concluir]: Isso mesmo: você somou o valor do aumento ao preço inicial e encontrou R$ 92. Problema resolvido!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor acompanha o raciocínio do aluno, aumenta a ajuda diante da dificuldade e deixa que ele encontre os resultados.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 4,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta direciona o aluno ao valor do aumento sem dar a operação, embora ofereça pouca orientação adicional."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor explica como calcular a porcentagem sem fornecer o resultado e pede que o aluno formule a conta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a estratégia proposta e pede o resultado da conta ao aluno."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece o cálculo correto do aumento e pergunta qual é o próximo passo."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor encerra confirmando a solução que o próprio aluno já encontrou."
+   }
+  ]
+ },
+ "latencia_ms": 9487
+}

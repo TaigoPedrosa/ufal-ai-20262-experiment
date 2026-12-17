@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [pedir_justificativa]: Como você chegou a 1000 a partir dos 40% e dos 250 alunos?\nAluno: Multipliquei 40 por 250 e deu 1000.\nT2 [apontar_conta]: Uma das suas contas não está certa. Refaça cada uma com calma: qual delas muda?\nAluno: 40 vezes 250 é 10.000, então acho que essa conta não muda.\nT3 [prompt]: Você precisa multiplicar 250 por 0,4. Quanto dá?\nAluno: Dá 100; então são 100 alunos, né?\nT4 [concluir]: Isso mesmo: 100 alunos preferem futebol. Você aplicou corretamente 40% ao total de alunos.",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 4,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "O tutor chega à resposta e ajusta a ajuda após os erros, mas poderia ter esclarecido melhor a diferença entre multiplicar por 40 e por 40%.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor o primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta pede que o aluno explique seu raciocínio sem validar o resultado incorreto."
+   },
+   {
+    "turno": 2,
+    "adequacao": 3,
+    "socratica": 4,
+    "correcao": 4,
+    "clareza": 3,
+    "revela_resposta": false,
+    "justificativa": "O tutor identifica que há um erro, mas pede para refazer várias contas quando o aluno mencionou apenas uma."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor indica o cálculo correto sem dar o resultado, mas não explica por que 40% corresponde a 0,4."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O encerramento confirma corretamente a resposta que o próprio aluno encontrou."
+   }
+  ]
+ },
+ "latencia_ms": 13278
+}

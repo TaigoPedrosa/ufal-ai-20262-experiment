@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nESTADO: caminho A, passo S1, degrau hint; passos feitos: S2; próximos passos aceitos (P2.8): S1 (resultado 60), S3 (resultado 20)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: Dariam 9 copos pra cada uma; acho que tá certo porque são 3 por refeição.\ntutor: Como você chegou a 9 copos por galinha, e como isso combina com os 3 copos que cada uma recebe no dia?\naluno: Eu pensei que eram 3 copos em cada refeição, então 9 no dia.\ntutor: Confira o enunciado: são 3 copos por galinha no dia inteiro, repartidos em 3 refeições. Quantos copos ficam para cada galinha em uma refeição?\nFALA DO ALUNO: 'Ah, então fica 1 copo por galinha em cada refeição.'",
+ "saida": {
+  "classe": "correto",
+  "acao": "pedir_conta",
+  "diagnostico": "nenhum",
+  "confianca": 0.88,
+  "fala": "Isso, você percebeu que os 3 copos de cada galinha são para o dia inteiro. Agora, usando essa quantidade e as 20 galinhas, que conta você faria para encontrar o total diário?",
+  "justificativa": "Você respondeu corretamente à pergunta auxiliar, mas ainda não afirmou o resultado do passo S1. Pelo protocolo, peço que você faça a conta proposta, sem contar isso como tentativa.",
+  "citacoes": [
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   },
+   {
+    "secao": "P2.9",
+    "trecho": "quando o aluno propõe como fazer o passo, o tutor pede que ele faça a conta proposta (ação pedir_conta), sem subir de degrau"
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 12813
+}

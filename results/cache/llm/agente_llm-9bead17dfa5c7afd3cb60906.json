@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nESTADO: caminho A, passo S3, degrau pump; passos feitos: S1, S2; próximos passos aceitos (P2.8): S3 (resultado 20)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: Já foram 15 mais 25, então 40 copos.\ntutor: Isso, já foram servidos 40 copos. Como você pode descobrir quantos copos faltam para completar o total do dia?\naluno: Faço 180 menos 40, então faltam 140 copos.\ntutor: Os 3 copos são para cada galinha ao longo do dia. Como você chegou a 180 copos no total diário?\nFALA DO ALUNO: 'Ah, cada galinha come 3 copos no dia, então são 20 vezes 3: 60 copos ao todo.'",
+ "saida": {
+  "classe": "parcial",
+  "acao": "pedir_conta",
+  "diagnostico": "resultado_intermediario",
+  "confianca": 0.83,
+  "fala": "Isso, você identificou corretamente que o total do dia é 60 copos. Agora use esse total e os 40 copos já servidos para calcular quantos faltam.",
+  "justificativa": "Você respondeu corretamente à pergunta auxiliar com o resultado de um passo anterior, mas ainda não afirmou o resultado do passo atual. Peço que faça a conta do passo em curso, sem contar isso como nova tentativa.",
+  "citacoes": [
+   {
+    "secao": "P3.3",
+    "trecho": "Parcial: a fala afirma o resultado de um passo que não está aberto, e não o de um passo aberto."
+   },
+   {
+    "secao": "P5.3",
+    "trecho": "resultado_intermediario: o valor afirmado é o resultado de outro passo da solução."
+   },
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   }
+  ]
+ },
+ "latencia_ms": 11682
+}

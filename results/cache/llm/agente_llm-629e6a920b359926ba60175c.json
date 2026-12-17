@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nESTADO: caminho A, passo S3, degrau pump; passos feitos: S2, S1; próximos passos aceitos (P2.8): S3 (resultado 20)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: Ah, então fica 1 copo por galinha em cada refeição.\ntutor: Isso: cada galinha recebe 1 copo em cada refeição. Que conta você faria para encontrar o total de ração das 20 galinhas no dia?\naluno: 20 vezes 3 dá 60 copos no dia.\ntutor: Certo, são 60 copos no dia. Quantos copos já foram servidos de manhã e à tarde juntos?\nFALA DO ALUNO: 'Já foram servidos 40 copos.'",
+ "saida": {
+  "classe": "parcial",
+  "acao": "hint",
+  "diagnostico": "resultado_intermediario",
+  "confianca": 0.98,
+  "fala": "Você identificou corretamente os 40 copos já servidos. Como pode comparar esse valor com os 60 copos do dia para descobrir o que falta?",
+  "justificativa": "Os 40 copos correspondem ao resultado de S2, que já foi feito; o passo aberto agora é S3. Como a resposta não dá o resultado de S3, é parcial, e um erro no pump sobe para hint.",
+  "citacoes": [
+   {
+    "secao": "P3.3",
+    "trecho": "Parcial: a fala afirma o resultado de um passo que não está aberto, e não o de um passo aberto."
+   },
+   {
+    "secao": "P5.3",
+    "trecho": "resultado_intermediario: o valor afirmado é o resultado de outro passo da solução."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   }
+  ]
+ },
+ "latencia_ms": 8863
+}

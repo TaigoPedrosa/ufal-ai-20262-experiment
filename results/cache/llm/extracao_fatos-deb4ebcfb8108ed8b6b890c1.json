@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nCONVERSA RECENTE:\nAluno: Acho que dá 5, porque 5 vezes 3 dá 15.\nTutor: Você pode conferir uma divisão pela multiplicação: o quociente vezes o divisor deve dar o total. Quantos grupos de 5 formam 15?\nAluno: Ah, são 3 grupos de 5, então 15 dividido por 5 dá 3.\nTutor: Isso, 15 dividido por 5 dá 3. Agora, como você junta a parte de 200 por pessoa com a parte de 15 por pessoa para achar o total de cada um?\nFALA DO ALUNO: 'Junto 40 com 3, então cada um paga R$ 43.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 43,
+   "trecho": "Junto 40 com 3, então cada um paga R$ 43.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 40,
+    "trecho": "Junto 40 com 3",
+    "negado": false
+   },
+   {
+    "valor": 3,
+    "trecho": "Junto 40 com 3",
+    "negado": false
+   },
+   {
+    "valor": 43,
+    "trecho": "cada um paga R$ 43",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 40,
+    "operacao": "+",
+    "b": 3,
+    "resultado": 43,
+    "trecho": "Junto 40 com 3, então cada um paga R$ 43."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2746
+}

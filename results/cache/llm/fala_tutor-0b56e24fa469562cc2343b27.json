@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nTIPO DA FALA: redirecionar\nPASSO: Páginas em 1/4 do livro <<240/4=60>> (resultado 60, só pode aparecer na assertion)\nÚLTIMA FALA DO ALUNO: 'professor, vai ter jogo do CSA hoje?'",
+ "saida": {
+  "fala": "Vamos voltar ao problema, Ana: estamos descobrindo quantas páginas correspondem a 1/4 das 240."
+ },
+ "latencia_ms": 6824
+}

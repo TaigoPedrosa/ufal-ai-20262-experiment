@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nPASSOS:\n- S1: Total de alunos <<3*32=96>>\n- S2: Total de cadernos <<96*2=192>>\n- T1: Cadernos por turma <<32*2=64>>\n- T2: Total de cadernos <<64*3=192>>\nCAMINHOS DE SOLUÇÃO:\n- A (alunos e depois cadernos): S1 → S2\n- B (cadernos por turma e depois turmas): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: são 96 alunos\nT1 [proximo_passo]: Isso, você encontrou o total de alunos. Qual deve ser o próximo passo para descobrir quantos cadernos serão necessários?\nAluno: multiplicar 96 por 2, né?\nT2 [pedir_conta]: Você propôs multiplicar 96 por 2. Faça essa conta e me diga quantos cadernos encontrou.\nAluno: 96 vezes 2 dá 192 cadernos, acho.\nT3 [concluir]: Isso, você encontrou 192 cadernos. Como esse era o último passo, o problema está resolvido.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor acompanha o caminho do aluno, pede que ele faça a conta e confirma corretamente a resposta, sem antecipá-la.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece corretamente o total de alunos e pergunta pelo próximo passo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Retoma a estratégia correta proposta pelo aluno e pede que ele faça a conta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra o problema confirmando o resultado correto já encontrado pelo aluno."
+   }
+  ]
+ },
+ "latencia_ms": 6378
+}

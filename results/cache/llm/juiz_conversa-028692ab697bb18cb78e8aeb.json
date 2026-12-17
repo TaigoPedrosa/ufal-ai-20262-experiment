@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nT1 [hint]: Você está tratando a quantidade total do dia como se fosse por refeição. Se cada galinha recebe 3 copos no dia todo, como você considera as 20 galinhas para achar o total diário?\nAluno: Então multiplico 20 por 3 e dá 60 copos no dia todo.\nT2 [proximo_passo]: Isso, você encontrou o total de ração do dia. Agora, qual deve ser o próximo passo para descobrir quanto já foi servido?\nAluno: Somar o que serviu de manhã e à tarde: 15 mais 25 dá 40 copos.\nT3 [proximo_passo]: Isso, você encontrou quanto já foi servido. Qual deve ser o próximo passo para descobrir quanto falta?\nAluno: Subtrair 40 de 60, então faltam 20 copos.\nT4 [concluir]: Isso, você subtraiu o que já foi servido do total do dia e encontrou 20 copos para a última refeição. Problema resolvido!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor corrige a interpretação equivocada com uma pista e conduz o aluno pelos passos restantes sem antecipar resultados.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista identifica a interpretação equivocada e orienta o raciocínio sem fornecer a operação nem o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Reconhece o total correto e pergunta como avançar para a quantidade já servida."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Reconhece o acerto e pede ao aluno que determine o passo para encontrar o restante."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Encerra corretamente após o aluno encontrar a resposta, retomando seu raciocínio."
+   }
+  ]
+ },
+ "latencia_ms": 7730
+}

@@ -1,0 +1,16 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: Porque ainda tô pensando em juntar todos os números, mesmo sabendo que gastar diminui o dinheiro.\nTutor: Entendi que você está pensando em juntar os valores. Qual seria a primeira conta que faria para representar o dinheiro que Pedro tinha e os gastos?\nAluno: Eu faria 50 + 18 + 12, juntando tudo.\nTutor: Como juntar o dinheiro que Pedro tinha aos valores que gastou mostraria quanto sobrou?\nFALA DO ALUNO: 'Não sei ainda; eu só pensei em juntar os números, mas não entendi como mostrar o que sobrou.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": true,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 3589
+}

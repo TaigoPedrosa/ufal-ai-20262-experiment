@@ -1,0 +1,27 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: Somei 50, 18 e 12, porque achei que era pra somar tudo.\nTutor: Entendi que você somou os três valores. Qual conta você fez primeiro?\nAluno: Fiz 50 + 18 primeiro, que deu 68.\nTutor: Para descobrir quanto foi gasto ao todo, quais valores do enunciado representam gastos?\nFALA DO ALUNO: 'Os gastos são 18 do lanche e 12 do ônibus.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 18,
+    "trecho": "18 do lanche",
+    "negado": false
+   },
+   {
+    "valor": 12,
+    "trecho": "12 do ônibus",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 7823
+}

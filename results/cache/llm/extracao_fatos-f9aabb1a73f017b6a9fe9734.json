@@ -1,0 +1,39 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nCONVERSA RECENTE:\nAluno: 200 dá 40\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nAluno: 15 dá 5\nTutor: Pense nisto: parte de r$ 15 por pessoa. Quanto dá?\nFALA DO ALUNO: 'ah, 15 dá 3'",
+ "saida": {
+  "resposta_final": {
+   "valor": 3,
+   "trecho": "15 dá 3",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 15,
+    "trecho": "15 dá 3",
+    "negado": false
+   },
+   {
+    "valor": 3,
+    "trecho": "15 dá 3",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 15,
+    "operacao": "/",
+    "b": 5,
+    "resultado": 3,
+    "trecho": "15 dá 3"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 12486
+}

@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nESTADO: caminho A, passo P1, degrau prompt; passos feitos: nenhum; próximos passos aceitos (P2.8): P1 (resultado 12), Q1 (resultado 92), P2 (resultado 92)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\naluno: Achei que 15% virava 15 reais, não sei como calcular sobre os 80.\ntutor: Vamos descobrir quanto vale 15% de R$80. Que conta você tentaria fazer primeiro?\naluno: Eu faria 80 mais 15, porque achei que o aumento fosse R$15.\ntutor: Os 15% representam 15 partes de cada 100 do preço; imagine dividir os R$80 em 100 partes iguais e considerar 15 delas. Como você poderia descobrir o valor dessas partes?\nFALA DO ALUNO: 'Dá pra dividir 80 por 100 e depois multiplicar por 15, né?'",
+ "saida": {
+  "classe": "estrategia",
+  "acao": "pedir_conta",
+  "diagnostico": "indeterminado",
+  "confianca": 0.99,
+  "fala": "Sim, esse caminho pode funcionar. Faça essa conta e me diga quanto dá.",
+  "justificativa": "Você propôs um método sem afirmar um resultado, então a fala é uma estratégia. Pelo protocolo, devo pedir que você faça a conta proposta, sem subir de degrau.",
+  "citacoes": [
+   {
+    "secao": "P3.9",
+    "trecho": "Estratégia: a fala propõe como calcular (\"posso separar em 160 e 8 e dividir\") sem afirmar um resultado."
+   },
+   {
+    "secao": "P2.9",
+    "trecho": "Estratégia: quando o aluno propõe como fazer o passo, o tutor pede que ele faça a conta proposta (ação pedir_conta), sem subir de degrau, como no pump do MWPTutor (§4.4)."
+   },
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   }
+  ]
+ },
+ "latencia_ms": 2920
+}

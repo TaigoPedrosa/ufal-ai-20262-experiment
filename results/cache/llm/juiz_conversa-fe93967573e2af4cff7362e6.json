@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 80\nT1 [hint]: Você juntou os três valores do enunciado, incluindo o dinheiro inicial. Neste passo, considere apenas os valores do lanche e do ônibus: quanto dá o total desses dois gastos?\nAluno: 18 + 12 dá 30.\nT2 [proximo_passo]: Isso, você encontrou o total gasto. Agora, qual deve ser o próximo passo para descobrir quanto sobrou?\nAluno: Tiro os 30 gastos dos 50 que ele tinha.\nT3 [pedir_conta]: Boa, você escolheu tirar o total gasto do dinheiro inicial. Quanto dá 50 menos 30?\nAluno: Dá 20 reais.\nT4 [concluir]: Isso, você encontrou corretamente quanto sobrou. Problema resolvido!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 5,
+  "justificativa": "O tutor conduz o aluno até a resposta correta, acompanhando sua estratégia e oferecendo uma pista útil após o erro inicial.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 4,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista identifica a origem do erro e foca nos gastos, embora a palavra 'total' sugira a adição."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece o total correto e deixa o aluno decidir o próximo passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a estratégia proposta e pede que o aluno faça a conta."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O encerramento confirma a resposta correta que o próprio aluno encontrou."
+   }
+  ]
+ },
+ "latencia_ms": 10113
+}

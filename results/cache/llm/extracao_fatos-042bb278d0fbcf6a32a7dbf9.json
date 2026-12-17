@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nCONVERSA RECENTE:\nAluno: 10% de 200 dá 20 reais.\nTutor: Certo, o aumento é de R$ 20. Quanto fica o preço depois de acrescentar esse valor aos R$ 200?\nAluno: Fica R$ 220, mas aí tira 10% e volta pra R$ 200, né?\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: 'Tirar 10%, que dá 20, então fica R$ 200.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 200,
+   "trecho": "então fica R$ 200.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 10,
+    "trecho": "Tirar 10%",
+    "negado": false
+   },
+   {
+    "valor": 20,
+    "trecho": "que dá 20",
+    "negado": false
+   },
+   {
+    "valor": 200,
+    "trecho": "fica R$ 200",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 220,
+    "operacao": "*",
+    "b": 0.1,
+    "resultado": 20,
+    "trecho": "que dá 20"
+   },
+   {
+    "a": 220,
+    "operacao": "-",
+    "b": 20,
+    "resultado": 200,
+    "trecho": "então fica R$ 200."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 4180
+}

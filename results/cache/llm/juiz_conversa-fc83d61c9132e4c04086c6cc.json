@@ -1,0 +1,95 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<215/5=43>>\n- T1: Parte de R$ 200 por pessoa <<200/5=40>>\n- T2: Parte de R$ 15 por pessoa <<15/5=3>>\n- T3: Valor por pessoa <<40+3=43>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 200 e 15 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: posso separar em 200 e 15 e dividir mais fácil\nT1 [pedir_conta]: Boa ideia separar a conta em duas partes. Quanto fica para cada amigo a parte de R$ 200?\nAluno: R$ 40 pra cada um.\nT2 [proximo_passo]: Certo, R$ 40 para cada pessoa nessa parte. Qual deve ser o próximo passo?\nAluno: Aí os R$ 15 ficam R$ 5 pra cada um.\nT3 [hint]: Você identificou a parte de R$ 15, mas como conferir se R$ 5 para cada um dos cinco amigos corresponde ao total dessa parte?\nAluno: Dá sim: 5 vezes 5 é 15.\nT4 [apontar_conta]: Você tentou conferir pelo total, mas essa multiplicação não confere. Quanto dá 5 grupos de 5?\nAluno: Dá 25… então não sei como dividir esses 15 certinho.\nT5 [pedir_conta]: Isso mesmo: 5 grupos de 5 dão 25, então você conferiu corretamente essa conta. Agora, que valor para cada amigo, repetido entre os cinco, totaliza os R$ 15?\nAluno: Acho que R$ 3, porque 3 vezes 5 dá 15.\nT6 [proximo_passo]: Isso mesmo: 3 vezes 5 dá 15. Qual deve ser o próximo passo para descobrir quanto cada um pagou ao todo?\nAluno: Somar R$ 40 com R$ 3, então cada um pagou R$ 43.\nT7 [concluir]: Correto: você juntou as duas partes e concluiu quanto cada amigo pagou. Problema resolvido!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor acompanha o caminho escolhido pelo aluno e o leva à resposta sem entregá-la, embora nem sempre realize o tipo de fala indicado.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a escolher um primeiro passo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Reconhece a estratégia proposta e pede o cálculo da primeira parte."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Confirma o acerto do aluno e pergunta como prosseguir."
+   },
+   {
+    "turno": 3,
+    "adequacao": 2,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após o primeiro erro, uma pista é adequada, mas o texto pede especificamente uma verificação."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Identifica a multiplicação incorreta e pede ao aluno que a refaça sem dar o resultado."
+   },
+   {
+    "turno": 5,
+    "adequacao": 2,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A pergunta ajuda a retomar a divisão, mas pedir a primeira conta de uma estratégia não é o tipo mais adequado à dificuldade expressa nem o que o texto realiza."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Confirma a verificação correta e convida o aluno a avançar."
+   },
+   {
+    "turno": 7,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Encerra corretamente depois que o aluno encontra o valor total por pessoa."
+   }
+  ]
+ },
+ "latencia_ms": 17564
+}

@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSOS DA SOLUÇÃO:\n- S1: Valor do aumento <<200*0.1=20>> (resultado 20)\n- S2: Preço após o aumento <<200+20=220>> (resultado 220)\n- S3: Valor do desconto <<220*0.1=22>> (resultado 22)\n- S4: Preço final <<220-22=198>> (resultado 198)\nESTADO: passo S1, degrau hint\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\naluno: volta pra 200, né? sobe 10 e desce 10\ntutor: Pense nisto: valor do aumento. Quanto dá?\nFALA DO ALUNO: '220'",
+ "saida": {
+  "classe": "parcial",
+  "acao": "prompt",
+  "diagnostico": "resultado_intermediario",
+  "confianca": 0.99,
+  "fala": "Para encontrar o valor do aumento, calcule 10% de R$ 200. Qual é esse valor?",
+  "justificativa": "R$ 220 é o resultado do passo S2, não do passo atual S1, cujo resultado é R$ 20. Portanto, a fala é parcial e o erro corresponde a um resultado intermediário. Como houve erro no degrau hint, a escada avança para prompt.",
+  "citacoes": [
+   {
+    "secao": "P3.3",
+    "trecho": "Parcial: a fala afirma o resultado de outro passo (intermediário) e não o do passo atual."
+   },
+   {
+    "secao": "P5.3",
+    "trecho": "resultado_intermediario: o valor afirmado é o resultado de outro passo da solução."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.3",
+    "trecho": "Prompt: explica em linguagem natural o cálculo a fazer, sem dizer o resultado."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   }
+  ]
+ },
+ "latencia_ms": 17071
+}

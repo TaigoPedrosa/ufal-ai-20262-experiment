@@ -1,0 +1,69 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<215/5=43>>\n- T1: Parte de R$ 200 por pessoa <<200/5=40>>\n- T2: Parte de R$ 15 por pessoa <<15/5=3>>\n- T3: Valor por pessoa <<40+3=43>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 200 e 15 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: posso separar em 200 e 15 e dividir mais fácil\nT1 [pedir_conta]: Boa ideia separar 215 em 200 e 15. Qual seria sua primeira conta para dividir essas partes entre os cinco amigos?\nAluno: 200 dá 40\nT2 [proximo_passo]: Isso, os R$ 200 divididos entre 5 dão R$ 40 por pessoa. Quanto fica para cada um dos R$ 15 restantes?\nAluno: 15 dá 5\nT3 [apontar_conta]: A conta de 15 dividido por 5 precisa ser refeita. Pode tentar novamente?\nAluno: ah, 15 dá 3\nT4 [proximo_passo]: Certo, sua parte de 15 fica em 3 por pessoa. Como você junta isso aos 40 para encontrar o total por pessoa?\nAluno: 40 + 3 = 43\nT5 [concluir]: Isso, cada um pagou R$ 43. Você explicou bem como dividir a conta em partes.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor acompanha a estratégia do aluno, aponta o erro sem entregar a correção e conduz a solução até a resposta.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo sem direcioná-lo prematuramente."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece a decomposição proposta e pede ao aluno a primeira conta."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma o resultado já encontrado e pergunta pela divisão da parte restante."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Aponta a conta incorreta e pede uma nova tentativa sem fornecer o resultado."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma o resultado corrigido e pergunta como obter o total por pessoa."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra corretamente, confirmando a resposta já encontrada pelo aluno."
+   }
+  ]
+ },
+ "latencia_ms": 16967
+}

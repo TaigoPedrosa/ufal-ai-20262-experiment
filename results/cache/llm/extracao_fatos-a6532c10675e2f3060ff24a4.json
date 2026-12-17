@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nCONVERSA RECENTE:\nAluno: Acho que é 240 dividido por 4, né? Mas fico meio inseguro.\nTutor: Como você pensou para escolher essa conta?\nAluno: Porque as 240 páginas ficam divididas em 4 partes iguais, mas posso estar confundindo.\nTutor: Faz sentido pensar nas quatro partes iguais. Qual conta você faria para descobrir quantas páginas há em cada parte?\nFALA DO ALUNO: '240 dividido por 4 dá 60 páginas em cada parte, né?'",
+ "saida": {
+  "resposta_final": {
+   "valor": 60,
+   "trecho": "240 dividido por 4 dá 60 páginas em cada parte, né?",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 240,
+    "trecho": "240 dividido por 4",
+    "negado": false
+   },
+   {
+    "valor": 4,
+    "trecho": "dividido por 4",
+    "negado": false
+   },
+   {
+    "valor": 60,
+    "trecho": "dá 60 páginas em cada parte",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 240,
+    "operacao": "/",
+    "b": 4,
+    "resultado": 60,
+    "trecho": "240 dividido por 4 dá 60 páginas em cada parte"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 2760
+}

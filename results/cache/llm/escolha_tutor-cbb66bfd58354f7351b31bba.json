@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSO EM FOCO: Valor por pessoa: 168/4 = 42 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: (silêncio)\nAVALIAÇÃO DO SISTEMA: sem resposta; equívoco: indeterminado; tentativas neste passo: 0\nINTENÇÕES LIBERADAS: hint, encorajar",
+ "saida": {
+  "intencao": "encorajar",
+  "justificativa": "Como o aluno ainda não respondeu, é melhor acolher e sugerir um primeiro movimento simples.",
+  "fala": "Tudo bem, vamos por partes. Como você pode representar a divisão de R$ 168 igualmente entre os quatro amigos?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3780
+}

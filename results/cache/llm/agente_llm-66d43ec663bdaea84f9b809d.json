@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 2)\nHISTÓRICO DO ALUNO (1 = acerto): []\nDIÁLOGO RECENTE:\ntutor: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nFALA DO ALUNO: 'mas qual é o tamanho do tanque?'",
+ "saida": {
+  "classe": "sem_resposta",
+  "acao": "hint",
+  "diagnostico": "indeterminado",
+  "confianca": 0.94,
+  "fala": "O tamanho do tanque não precisa ser conhecido, porque é o mesmo nos dois casos. Pense: com três torneiras iguais trabalhando juntas, o tempo fica maior ou menor do que com uma?",
+  "justificativa": "A pergunta sobre o tamanho do tanque não afirma um resultado, então é tratada como sem resposta. Como o passo está no pump, avanço um degrau e dou uma dica sem revelar o resultado.",
+  "citacoes": [
+   {
+    "secao": "P3.4",
+    "trecho": "Sem resposta: a fala não afirma nenhum valor (\"não sei\", fala vazia, só hesitação, pergunta sobre um dado). Trata-se como erro para a escada (P2.5)."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   }
+  ]
+ },
+ "latencia_ms": 14218
+}

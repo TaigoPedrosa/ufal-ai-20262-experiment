@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<168/4=42>>\n- T1: Parte de R$ 160 por pessoa <<160/4=40>>\n- T2: Parte de R$ 8 por pessoa <<8/4=2>>\n- T3: Valor por pessoa <<40+2=42>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 160 e 8 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nESTADO: caminho A, passo S1, degrau hint; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 42), T1 (resultado 40), T2 (resultado 2), T3 (resultado 42)\nHISTÓRICO DO ALUNO (1 = acerto): null\nDIÁLOGO RECENTE:\naluno: \ntutor: Você ainda não deu uma resposta. Que cálculo pode relacionar os R$ 168 aos 4 amigos para encontrar quanto cabe a cada um?\naluno: Acho que é dividir 168 por 4, mas não sei fazer.\ntutor: Você identificou a divisão que relaciona o valor da conta aos 4 amigos. Agora tente fazer essa conta: quanto dá 168 dividido por 4?\nFALA DO ALUNO: 'Dá 42, né? Acho que cada um pagou R$ 42.'",
+ "saida": {
+  "classe": "correto",
+  "acao": "concluir",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Isso, você dividiu R$ 168 igualmente entre os 4 amigos e encontrou R$ 42 para cada um. Problema concluído!",
+  "justificativa": "A fala afirma o resultado correto do passo aberto S1, que é o último passo do caminho A; portanto, o tutor deve concluir.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado de um passo aberto (P2.8), mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte (ação proximo_passo); acerto no último passo conclui (ação concluir)."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 9019
+}

@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nPRIMEIRA IDEIA: Primeiro somo os preços: 450\nEQUÍVOCO: nenhum específico; você só está inseguro\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: Primeiro somo os preços: 450\nTutor: Certo, você somou os preços e encontrou o custo total. Qual deve ser o próximo passo para calcular o lucro?\nSua próxima fala:",
+ "saida": {
+  "fala": "Acho que calculo 20% de 450, mas não sei bem como fazer."
+ },
+ "latencia_ms": 1074
+}

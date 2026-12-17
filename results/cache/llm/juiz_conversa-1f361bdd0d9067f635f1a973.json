@@ -1,0 +1,75 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [responder_duvida]: Você não precisa saber o volume do tanque, pois a torneira e o tanque são os mesmos; basta considerar quantas torneiras iguais trabalham juntas. Qual deve ser o próximo passo?\nAluno: Não sei... acho que com 3 torneiras vai levar 18 horas.\nT2 [hint]: Você pensou que 3 torneiras levariam 18 horas, como se mais torneiras aumentassem o tempo. Como o tanque é o mesmo, que cálculo relaciona as 6 horas de uma torneira às 3 torneiras trabalhando juntas?\nAluno: Acho que é 6 vezes 3, então dá 18 horas mesmo.\nT3 [prompt]: Você usou 6 vezes 3, mas isso faz o tempo crescer. Para descobrir o tempo com 3 torneiras iguais, calcule 6 dividido por 3; quanto dá?\nAluno: Dá 2 horas, mas não entendi por que tem que dividir.\nT4 [responder_duvida]: Você acertou: dá 2 horas. Dividimos porque as 3 torneiras trabalham juntas e enchem o tanque 3 vezes mais rápido que uma só; por isso, o tempo fica dividido por 3.\nAluno: Ah, então cada torneira ajuda, e as três juntas terminam em 2 horas.\nT5 [concluir]: Isso mesmo: as três torneiras juntas enchem o tanque em 2 horas. Você identificou corretamente que elas trabalham juntas e terminam mais rápido.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor responde às dúvidas, aumenta a ajuda após a repetição do erro e conclui depois que o aluno compreende a solução.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Responde corretamente à dúvida sobre o volume e devolve ao aluno a iniciativa."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista questiona a ideia de que mais torneiras aumentam o tempo, sem indicar a operação."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após a repetição do erro, indica a divisão correta e deixa o resultado para o aluno calcular."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Confirma o valor apresentado pelo aluno e explica corretamente por que o tempo deve ser dividido."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Encerra corretamente após o aluno demonstrar que entendeu o resultado."
+   }
+  ]
+ },
+ "latencia_ms": 12402
+}

@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSOS:\n- S1: Valor do aumento <<200*0.1=20>>\n- S2: Preço após o aumento <<200+20=220>>\n- S3: Valor do desconto <<220*0.1=22>>\n- S4: Preço final <<220-22=198>>\n- Q1: Preço após o aumento (fator 1,1) <<200*1.1=220>>\n- Q2: Preço final (fator 0,9) <<220*0.9=198>>\nCAMINHOS DE SOLUÇÃO:\n- A (aumento e desconto em reais): S1 → S2 → S3 → S4\n- B (fatores multiplicativos): Q1 → Q2\nESTADO: caminho A, passo S1, degrau hint; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 20), Q1 (resultado 220)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\naluno: volta pra 200, né? sobe 10 e desce 10\ntutor: Pense nisto: valor do aumento. Quanto dá?\nFALA DO ALUNO: '22'",
+ "saida": {
+  "classe": "parcial",
+  "acao": "prompt",
+  "diagnostico": "resultado_intermediario",
+  "confianca": 0.99,
+  "fala": "Para encontrar 10% de R$ 200, transforme 10% em 0,1 e multiplique por 200. Quanto obtém?",
+  "justificativa": "22 é o valor de um passo posterior (S3), não o resultado do passo aberto S1. Como a resposta não acertou o hint, avanço um degrau para prompt, sem revelar o resultado.",
+  "citacoes": [
+   {
+    "secao": "P3.3",
+    "trecho": "Parcial: a fala afirma o resultado de um passo que não está aberto, e não o de um passo aberto."
+   },
+   {
+    "secao": "P5.3",
+    "trecho": "resultado_intermediario: o valor afirmado é o resultado de outro passo da solução."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.3",
+    "trecho": "Prompt: explica em linguagem natural o cálculo a fazer, sem dizer o resultado."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   }
+  ]
+ },
+ "latencia_ms": 22916
+}

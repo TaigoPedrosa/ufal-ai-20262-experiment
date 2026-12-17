@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Quanto sobrou: 50-30=20 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Quanto sobrou: 50-30 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Somei 50, 18 e 12, porque achei que era pra somar tudo.\nTutor: Para descobrir quanto Pedro gastou, considere apenas os valores que ele pagou; os R$ 50 são o dinheiro que tinha antes. Quais valores você usaria para esse cálculo?\nAluno: Usaria 18 e 12, que foram os valores que ele pagou.\nTutor: Isso, são os valores pagos. 18 + 12 = 30, então Pedro gastou R$ 30. Repita esse cálculo para mim.\nAluno: 18 + 12 = 30, então ele gastou R$ 30.\nTutor: Certo, Pedro gastou R$ 30. Agora, quanto sobrou dos R$ 50 que ele tinha?\nÚLTIMA FALA DO ALUNO: 50 menos 30 dá 20, então sobraram R$ 20.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "O aluno encontrou corretamente o valor que sobrou e explicou o cálculo, então pode encerrar o problema.",
+  "fala": "Isso, sobraram R$ 20. Você considerou o que Pedro gastou e tirou esse valor do dinheiro que ele tinha; bom trabalho.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2927
+}

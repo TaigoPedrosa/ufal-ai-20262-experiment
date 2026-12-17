@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPRIMEIRA IDEIA: dá 1000\nEQUÍVOCO: porcentagem sem base (Aluno de histórico forte: deslize (P2.7), novo pump pedindo conferência.)\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: dá 1000\nTutor: Para conferir sua estimativa, quanto representa 10% dos 250 alunos?\nVocê: Acho que é 25.\nTutor: Isso, 10% de 250 são 25. Como você usaria esse valor para descobrir quantos alunos correspondem a 40%?\nVocê: Eu multiplicaria 25 por 40, aí dá 1000.\nTutor: Confira seu valor comparando-o com o total pesquisado: quanto 1000 ultrapassa 250 alunos?\nVocê: Ultrapassa em 750 alunos, mas ainda acho que é multiplicar 25 por 40.\nTutor: Como você relacionou os 25 alunos, que representam 10%, aos 40%?\nVocê: Pensei que tinha que multiplicar por 40, mas não sei por que isso ultrapassa o total.\nTutor: O que o número 40 representa nessa situação, e como você decidiu usá-lo junto aos 25?\nSua próxima fala:",
+ "saida": {
+  "fala": "O 40 representa 40%, então achei que era multiplicar por 40."
+ },
+ "latencia_ms": 1099
+}

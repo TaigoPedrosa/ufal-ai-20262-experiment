@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS DA SOLUÇÃO:\n- S1: Total gasto <<18+12=30>> (resultado 30)\n- S2: Quanto sobrou <<50-30=20>> (resultado 20)\nESTADO: passo S1, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nFALA DO ALUNO: '80'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "hint",
+  "diagnostico": "soma_de_tudo",
+  "confianca": 0.99,
+  "fala": "Qual é o total dos gastos de R$ 18 e R$ 12?",
+  "justificativa": "O passo atual pede o total gasto, que é 30. O valor 80 corresponde à soma de todos os números do enunciado. Como o aluno errou no pump e seu domínio estimado é (3+1)/(4+2) = 0,67, avanço para hint.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado do passo atual."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.7",
+    "trecho": "Deslize: no pump, um erro de aluno com domínio estimado ≥ 0,85 (média suavizada do histórico, (acertos+1)/(registros+2)) recebe novo pump pedindo conferência, uma vez por passo."
+   },
+   {
+    "secao": "P5.4",
+    "trecho": "soma_de_tudo: o valor afirmado é a soma de todos os números do enunciado."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   }
+  ]
+ },
+ "latencia_ms": 16815
+}

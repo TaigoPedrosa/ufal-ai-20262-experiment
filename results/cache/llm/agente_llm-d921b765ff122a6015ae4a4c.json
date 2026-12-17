@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 100), T1 (resultado 25), T2 (resultado 100)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 1, 1, 1, 1, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nFALA DO ALUNO: 'dá 1000'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "pump",
+  "diagnostico": "indeterminado",
+  "confianca": 0.97,
+  "fala": "Você chegou a 1000. Confira como representou os 40% na sua conta: qual deve ser o próximo passo?",
+  "justificativa": "1000 não corresponde ao resultado do passo atual. Como é o primeiro erro no degrau pump e o histórico estima domínio acima de 0,85, peço uma conferência sem avançar o degrau.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Inc orreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P2.7",
+    "trecho": "Deslize: no pump, um erro de aluno com domínio estimado ≥ 0,85 (média suavizada do histórico, (acertos+1)/(registros+2)) recebe novo pump pedindo conferência, uma vez por passo."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 16168
+}

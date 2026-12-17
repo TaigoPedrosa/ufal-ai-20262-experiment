@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nESTADO: caminho B, passo T2, degrau pump; passos feitos: T1; próximos passos aceitos (P2.8): T2 (resultado 100), S1 (resultado 100)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 1, 1, 1, 1, 1, 1]\nDIÁLOGO RECENTE:\naluno: dá 1000\ntutor: Para conferir sua estimativa, quanto representa 10% dos 250 alunos?\naluno: Acho que é 25.\ntutor: Isso, 10% de 250 são 25. Como você usaria esse valor para descobrir quantos alunos correspondem a 40%?\nFALA DO ALUNO: 'Eu multiplicaria 25 por 40, aí dá 1000.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "pedir_verificacao",
+  "diagnostico": "porcentagem_sem_base",
+  "confianca": 0.94,
+  "fala": "Você usou os 25 que representam 10%, mas confira o fator: quantas vezes 10% cabe em 40%? Refaça a conta usando esse fator.",
+  "justificativa": "O passo aberto T2 tem resultado 100, diferente do 1000 afirmado. Como seu histórico indica domínio alto, peço que confira o fator usado; multiplicar por 40 trata a porcentagem como um número absoluto.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorrreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P2.7",
+    "trecho": "Deslize: no pump, um erro de aluno com domínio estimado ≥ 0,85 (média suavizada do histórico, (acertos+1)/(registros+2)) recebe novo pump pedindo conferência, uma vez por passo."
+   },
+   {
+    "secao": "P6.7",
+    "trecho": "Deslize (P2.7): pergunta aberta pedindo conferência e pedir_verificacao."
+   },
+   {
+    "secao": "P5.2",
+    "trecho": "porcentagem_sem_base: o valor afirmado é a porcentagem tomada como número absoluto, ou o acréscimo confundido com o valor final."
+   }
+  ]
+ },
+ "latencia_ms": 12030
+}

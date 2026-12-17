@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [responder_duvida]: Você não precisa saber o tamanho do tanque, pois a pergunta é sobre encher o mesmo tanque com torneiras iguais. Como o ritmo aumenta com 3 torneiras, que relação você espera entre o tempo de uma torneira e o tempo das três?\nAluno: Acho que é proporção direta: com 3 torneiras, demora 18 horas.\nT2 [prompt]: Você chamou de proporção direta, mas, para o mesmo tanque, mais torneiras reduzem o tempo. Como fica o tempo de 6 horas repartido entre as 3 torneiras iguais?\nAluno: Então divide 6 por 3? Dá 2 horas.\nT3 [concluir]: Isso mesmo: dividindo 6 horas entre as 3 torneiras iguais, você obtém 2 horas. Portanto, elas enchem o tanque em 2 horas.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor esclarece a dúvida, corrige a ideia de proporção direta e conduz o aluno ao cálculo antes de concluir.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor esclarece por que o tamanho do tanque não é necessário e pergunta sobre a relação entre os tempos."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "A fala corrige a relação equivocada e indica a divisão sem dar o resultado, embora 'tempo repartido entre as torneiras' seja uma formulação pouco precisa."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma corretamente o cálculo e a resposta que o aluno já havia encontrado."
+   }
+  ]
+ },
+ "latencia_ms": 8002
+}

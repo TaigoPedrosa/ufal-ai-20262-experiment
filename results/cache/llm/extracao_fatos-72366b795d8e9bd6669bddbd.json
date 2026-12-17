@@ -1,0 +1,34 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nCONVERSA RECENTE:\nAluno: (silêncio)\nTutor: Tudo bem, vamos por partes. Como você pode representar a divisão de R$ 168 igualmente entre os quatro amigos?\nAluno: Acho que é fazer 168 dividido por 4, né?\nTutor: Isso, dividir igualmente é a estratégia. Quanto dá 168 dividido por 4?\nFALA DO ALUNO: 'Dá 42 reais pra cada um.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 42,
+   "trecho": "Dá 42 reais pra cada um.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 42,
+    "trecho": "Dá 42 reais pra cada um.",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 168,
+    "operacao": "/",
+    "b": 4,
+    "resultado": 42,
+    "trecho": "Dá 42 reais pra cada um."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2325
+}

@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSO EM FOCO: Quanto sobrou: 50-30 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Mais, porque eu somei os 30 gastos nos 50.\nTutor: Para descobrir quanto restou, retire dos R$ 50 iniciais o total de R$ 30 gasto. Que conta representa isso?\nAluno: 50 menos 30? Mas não entendi por que agora tem que subtrair.\nTutor: Vamos pensar num caso menor: se Pedro tivesse R$ 5 e gastasse R$ 3, quanto dinheiro ainda teria?\nAluno: Daria 8 reais, somando os 3 que gastou aos 5.\nTutor: Os R$ 30 representam dinheiro que saiu, então fazemos 50 - 30 = 20. Repita essa conta e diga quanto sobrou.\nÚLTIMA FALA DO ALUNO: 50 menos 30 dá 20 reais, então sobrou 20.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 4\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, prompt, caso_simples, assertion\nINTENÇÕES LIBERADAS: concluir",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "O aluno encontrou corretamente o valor que sobrou e a intenção concluir está liberada.",
+  "fala": "Isso, sobraram R$ 20. Você entendeu que o dinheiro gasto deve ser retirado do valor inicial.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2272
+}

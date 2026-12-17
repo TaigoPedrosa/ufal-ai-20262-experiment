@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSO EM FOCO: Total gasto: 18+12 = 30 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 80\nTutor: Como você chegou a 80 e quais valores do enunciado usou?\nAluno: Somei 50, 18 e 12, porque achei que era pra somar tudo.\nTutor: Para descobrir quanto Pedro gastou, considere apenas os valores que ele pagou; os R$ 50 são o dinheiro que tinha antes. Quais valores você usaria para esse cálculo?\nÚLTIMA FALA DO ALUNO: Usaria 18 e 12, que foram os valores que ele pagou.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: indeterminado; tentativas neste passo: 2\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa, prompt\nINTENÇÕES LIBERADAS: caso_simples, assertion",
+ "saida": {
+  "intencao": "assertion",
+  "justificativa": "Você identificou os valores pagos, mas ainda não calculou o total gasto; a resposta está liberada após duas tentativas.",
+  "fala": "Isso, são os valores pagos. 18 + 12 = 30, então Pedro gastou R$ 30. Repita esse cálculo para mim.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2435
+}

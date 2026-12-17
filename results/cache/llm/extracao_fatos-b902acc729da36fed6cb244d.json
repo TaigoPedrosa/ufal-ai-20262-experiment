@@ -1,0 +1,34 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nCONVERSA RECENTE:\nAluno: Dá 7 reais por caderno.\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Multiplico 7 por 8 pra achar o preço dos 8 cadernos.\nTutor: Quanto você obtém ao calcular essa conta?\nFALA DO ALUNO: 'Dá 56 reais.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 56,
+   "trecho": "Dá 56 reais.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 56,
+    "trecho": "Dá 56 reais.",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 7,
+    "operacao": "*",
+    "b": 8,
+    "resultado": 56,
+    "trecho": "Dá 56 reais."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3161
+}

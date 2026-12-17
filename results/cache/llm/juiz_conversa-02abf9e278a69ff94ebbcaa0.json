@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nT1 [hint]: Você tratou os 60 copos como se fossem por refeição, mas o enunciado diz que são 3 copos por galinha por dia. Considerando as 20 galinhas, quantas vezes essa quantidade diária por galinha entra no total?\nAluno: Entra 20 vezes, então 3 vezes 20 dá 60 copos no dia.\nT2 [proximo_passo]: Isso, você encontrou a quantidade total de ração do dia. Qual deve ser o próximo passo?\nAluno: Agora somo 15 com 25 e tiro de 60; sobra 20 copos pra última refeição.\nT3 [concluir]: Isso, você calculou o que já foi servido e encontrou o restante. Dona Vânia precisa servir 20 copos na última refeição. Problema concluído!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor corrige a interpretação equivocada com uma pista e conduz o aluno até a solução sem antecipar resultados.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pista esclarece o erro sobre a quantidade diária e orienta o raciocínio sem dizer a operação nem o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece corretamente o total encontrado e pergunta pelo próximo passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma a estratégia e a resposta que o próprio aluno apresentou."
+   }
+  ]
+ },
+ "latencia_ms": 6695
+}

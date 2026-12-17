@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nPASSOS:\n- S1: Litros gastos <<180/12=15>>\n- S2: Custo da viagem <<15*6=90>>\n- T1: Custo por quilômetro <<6/12=0.5>>\n- T2: Custo da viagem <<180*0.5=90>>\nCAMINHOS DE SOLUÇÃO:\n- A (litros e depois custo): S1 → S2\n- B (custo por quilômetro e depois distância): T1 → T2\nESTADO: caminho A, passo S2, degrau pump; passos feitos: S1; próximos passos aceitos (P2.8): S2 (resultado 90), T1 (resultado 0,5), T2 (resultado 90)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\naluno: quinze litros\ntutor: Isso, são 15 litros. Como você pode descobrir quanto custam esses 15 litros, sabendo o preço de cada litro?\naluno: Multiplico 15 por 6, então dá R$ 90.\ntutor: Como você chegou a esse valor?\nFALA DO ALUNO: 'Fiz 15 vezes 6: 10 vezes 6 dá 60, e 5 vezes 6 dá 30. Somando, dá 90.'",
+ "saida": {
+  "classe": "correto",
+  "acao": "concluir",
+  "diagnostico": "nenhum",
+  "confianca": 0.99,
+  "fala": "Sua decomposição está correta: 10 vezes 6 dá 60, e 5 vezes 6 dá 30. Portanto, a viagem custa R$ 90.",
+  "justificativa": "Você confirmou corretamente o cálculo do passo S2, que é o último passo do caminho escolhido; portanto, a solução pode ser concluída.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado de um passo aberto (P2.8), mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte (ação proximo_passo); acerto no último passo conclui (ação concluir)."
+   },
+   {
+    "secao": "P6.3",
+    "trecho": "Acerto: próximo passo (ou concluir no último passo), ou ficar no passo com pedir_justificativa, pedir_verificacao ou repetir_passo; depois de ficar num acerto, o acerto seguinte avança."
+   }
+  ]
+ },
+ "latencia_ms": 4594
+}

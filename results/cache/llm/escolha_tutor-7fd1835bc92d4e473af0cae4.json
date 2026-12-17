@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSO EM FOCO: Preço após o aumento: 200+20 = 220 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: volta pra 200, né? sobe 10 e desce 10\nTutor: Os 10% do aumento são calculados sobre o preço inicial. Quanto representa essa parte de R$ 200?\nAluno: 10% de 200 dá 20 reais.\nTutor: Certo, o aumento é de R$ 20. Quanto fica o preço depois de acrescentar esse valor aos R$ 200?\nÚLTIMA FALA DO ALUNO: Fica R$ 220, mas aí tira 10% e volta pra R$ 200, né?\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: porcentagem sem base: nenhuma regra de equívoco casa com o valor; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF07MA02: Resolver e elaborar problemas que envolvam porcentagens, como acréscimos e decréscimos simples\nAGENTES QUE DISCORDARAM DA AVALIAÇÃO: Regras: correto; Rede Bayesiana: correto\nINTENÇÕES LIBERADAS: hint, pedir_justificativa, pedir_verificacao, repetir_passo, encorajar\nA TENTATIVA ANTERIOR VIOLOU: P4.1: revela o resultado 220 do passo S2",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "Você encontrou o preço após o aumento, mas a avaliação do passo divergiu; vale confirmar seu raciocínio antes de avançar.",
+  "fala": "Você chegou a R$ 220. Como calculou esse preço depois do aumento?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2974
+}

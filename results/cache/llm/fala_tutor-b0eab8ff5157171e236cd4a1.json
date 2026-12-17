@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nESTRATÉGIA SEGUIDA: dividir o tempo\nPASSO EM CURSO: Tempo com 3 torneiras: 6/3 = 2 (este resultado só pode aparecer em resposta_dada)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: mas qual é o tamanho do tanque?\nAVALIAÇÃO DO SISTEMA: sem resposta; equívoco: indeterminado\nTIPO DA FALA: dica",
+ "saida": {
+  "fala": "O tamanho do tanque não muda o tempo quando comparamos as torneiras iguais; com 3 torneiras, o que acontece com o tempo em relação a uma só?"
+ },
+ "latencia_ms": 6221
+}

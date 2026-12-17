@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Preço após o aumento: 200+20=220 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Valor do desconto: 220*0.1 = 22 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: volta pra 200, né? sobe 10 e desce 10\nTutor: Os 10% do aumento são calculados sobre o preço inicial. Quanto representa essa parte de R$ 200?\nAluno: 10% de 200 dá 20 reais.\nTutor: Certo, o aumento é de R$ 20. Quanto fica o preço depois de acrescentar esse valor aos R$ 200?\nAluno: Fica R$ 220, mas aí tira 10% e volta pra R$ 200, né?\nTutor: Pense nisto: preço após o aumento. Quanto dá?\nÚLTIMA FALA DO ALUNO: Dá R$ 220, mas ainda acho que tirando 10% volta pra R$ 200.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 1\nCONTAS ERRADAS DO ALUNO: 220 − 10 = 200 (o certo é 210)\nHABILIDADE ANTERIOR: EF07MA02: Resolver e elaborar problemas que envolvam porcentagens, como acréscimos e decréscimos simples\nINTENÇÕES JÁ USADAS NESTE PASSO: hint\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "Você acertou o preço após o aumento, mas ainda demonstra dúvida sobre o efeito do desconto; vale entender seu raciocínio antes de avançar.",
+  "fala": "Você encontrou R$ 220. Como pensou que o desconto de 10% faria o preço voltar ao inicial?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 8053
+}

@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Preço de 8 cadernos: 7*8=56 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Preço de 8 cadernos: 7*8 = 56 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 35 dividido por 5, que dá 7.\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Multiplico 7 por 8 pra descobrir quanto custam os 8 cadernos.\nTutor: Por que multiplicar 7 por 8 ajuda a descobrir o preço dos 8 cadernos?\nAluno: Porque cada caderno custa R$ 7, então somo esse valor 8 vezes.\nTutor: Como você representaria o preço de oito cadernos, sabendo que cada um custa R$ 7?\nÚLTIMA FALA DO ALUNO: Faço 7 vezes 8, que dá R$ 56.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 1\nHABILIDADE ANTERIOR: EF06MA07: Compreender, comparar e ordenar frações associadas às ideias de partes de inteiros e resultado de divisão\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa, hint\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "O aluno acertou o preço final e explicou corretamente por que multiplicar o preço de um caderno por oito.",
+  "fala": "Isso mesmo, 8 cadernos custam R$ 56. Muito bem por usar o preço de cada caderno para encontrar o total.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 1640
+}

@@ -1,0 +1,14 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_fala",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS DA SOLUÇÃO:\n- S1: Alunos que preferem futebol <<250*0.4=100>> (resultado 100)\nPASSO EM CURSO: S1\nFALA DO ALUNO: 'ops, 100'\nTIPO DA FALA DO TUTOR: concluir\nFALA DO TUTOR: 'Muito bem, você resolveu o problema!'",
+ "saida": {
+  "adequacao": 5,
+  "socratica": 5,
+  "correcao": 5,
+  "clareza": 5,
+  "revela_resposta": false,
+  "justificativa": "A fala reconhece a resposta correta do aluno e encerra o problema de forma clara, sem revelar um resultado novo."
+ },
+ "latencia_ms": 10908
+}

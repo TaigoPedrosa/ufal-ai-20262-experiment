@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS:\n- S1: Páginas em 1/4 do livro <<240/4=60>>\n- S2: Páginas em 3/4 do livro <<60*3=180>>\n- T1: Triplo das páginas <<240*3=720>>\n- T2: Um quarto do triplo <<720/4=180>>\nCAMINHOS DE SOLUÇÃO:\n- A (um quarto e depois três quartos): S1 → S2\n- B (triplo e depois um quarto): T1 → T2\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 60), T1 (resultado 720), S2 (resultado 180), T2 (resultado 180)\nHISTÓRICO DO ALUNO (1 = acerto): [0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: professor, vai ter jogo do CSA hoje?\ntutor: Vamos voltar ao problema do livro: que informação você pode usar para descobrir quantas páginas Ana leu?\naluno: Tem 240 páginas e ela leu 3/4, mas não sei como usar isso.\ntutor: Tudo bem, vamos por partes: o 4 em 3/4 indica em quantas partes iguais o livro foi dividido?\nFALA DO ALUNO: 'Em 4 partes iguais, né? Mas ainda não sei o que fazer.'",
+ "saida": {
+  "classe": "correto",
+  "acao": "pedir_conta",
+  "diagnostico": "nenhum",
+  "confianca": 0.92,
+  "fala": "Isso mesmo, você identificou que o livro foi dividido em 4 partes iguais. Agora faça a conta 240 ÷ 4 para descobrir quantas páginas há em 1/4 do livro.",
+  "justificativa": "Você respondeu corretamente à pergunta auxiliar do tutor. Pelo protocolo, após uma resposta a uma pergunta auxiliar, cabe pedir que você faça a conta proposta, sem contar tentativa.",
+  "citacoes": [
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 7312
+}

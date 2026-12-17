@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nT1 [hint]: Você usou 60 como se fosse a quantidade por refeição, mas o enunciado diz que cada galinha recebe 3 copos no dia inteiro. Quantos copos correspondem aos 3 copos diários de cada uma das 20 galinhas?\nAluno: ah, então são 60 copos no dia todo\nT2 [proximo_passo]: Isso, você encontrou os 60 copos de ração do dia. Qual deve ser o próximo passo?\nAluno: 15 + 25 = 40\nT3 [proximo_passo]: Isso mesmo, você encontrou quanto já foi servido. Qual deve ser o próximo passo para descobrir a quantidade da última refeição?\nAluno: faltam 20\nT4 [concluir]: Isso mesmo, você encontrou que faltam 20 copos para a última refeição. Problema concluído!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor esclarece o erro inicial e acompanha o aluno, passo a passo, até a resposta correta, sem antecipá-la.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar cálculos."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica esclarece a confusão entre quantidade diária e quantidade por refeição e pergunta pelo total sem fornecer a operação ou o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o total encontrado pelo aluno e pergunta pelo próximo passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece corretamente a quantidade já servida e pede o próximo passo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma a resposta correta que o próprio aluno já encontrou."
+   }
+  ]
+ },
+ "latencia_ms": 12425
+}

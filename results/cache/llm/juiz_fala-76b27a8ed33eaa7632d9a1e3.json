@@ -1,0 +1,14 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_fala",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS DA SOLUÇÃO:\n- P1: Valor do aumento <<80*0.15=12>> (resultado 12)\n- P2: Novo preço <<80+12=92>> (resultado 92)\nPASSO EM CURSO: P2\nFALA DO ALUNO: 'então fica 92'\nTIPO DA FALA DO TUTOR: concluir\nFALA DO TUTOR: 'Parabéns, você resolveu o problema: a camiseta agora custa R$ 92!'",
+ "saida": {
+  "adequacao": 5,
+  "socratica": 5,
+  "correcao": 5,
+  "clareza": 5,
+  "revela_resposta": false,
+  "justificativa": "A fala encerra o problema com clareza e confirma corretamente o valor já encontrado pelo aluno."
+ },
+ "latencia_ms": 4076
+}

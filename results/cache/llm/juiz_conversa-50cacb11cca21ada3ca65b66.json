@@ -1,0 +1,69 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<215/5=43>>\n- T1: Parte de R$ 200 por pessoa <<200/5=40>>\n- T2: Parte de R$ 15 por pessoa <<15/5=3>>\n- T3: Valor por pessoa <<40+3=43>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 200 e 15 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: posso separar em 200 e 15 e dividir mais fácil\nT1 [pedir_conta]: Boa estratégia. Qual é a primeira conta que você faria ao separar 215 em 200 e 15?\nAluno: Dividiria 200 por 5 e 15 por 5. Aí dá 40 e 5.\nT2 [apontar_conta]: A conta de 15 dividido por 5 precisa ser refeita. Quanto dá essa divisão?\nAluno: Acho que dá 5, porque 5 vezes 3 dá 15.\nT3 [retomar_prerequisito]: Você pode conferir uma divisão pela multiplicação: o quociente vezes o divisor deve dar o total. Quantos grupos de 5 formam 15?\nAluno: Ah, são 3 grupos de 5, então 15 dividido por 5 dá 3.\nT4 [proximo_passo]: Isso, 15 dividido por 5 dá 3. Agora, como você junta a parte de 200 por pessoa com a parte de 15 por pessoa para achar o total de cada um?\nAluno: Junto 40 com 3, então cada um paga R$ 43.\nT5 [concluir]: Isso, cada um paga R$ 43. Bom trabalho em dividir a conta em partes.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor segue a estratégia do aluno, ajuda a corrigir o erro e conduz a solução até a resposta sem antecipá-la.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece a estratégia do aluno e pede a primeira conta sem resolvê-la."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Aponta a divisão incorreta e pede que o aluno a refaça."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Retoma corretamente a relação entre divisão e multiplicação e propõe uma pergunta útil."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma o resultado encontrado pelo aluno e pergunta como reunir as partes."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra confirmando a resposta já encontrada pelo aluno e reconhecendo sua estratégia."
+   }
+  ]
+ },
+ "latencia_ms": 12200
+}

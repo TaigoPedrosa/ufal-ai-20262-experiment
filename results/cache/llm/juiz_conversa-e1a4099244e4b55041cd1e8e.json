@@ -1,0 +1,69 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [pedir_verificacao]: Confira se 1000 faz sentido: 40% é menos ou mais que a metade dos 250 alunos?\nAluno: É menos que a metade, mas ainda acho que dá 1000.\nT2 [caso_simples]: Vamos testar com um grupo menor: se houvesse 10 alunos e 40% preferissem futebol, quantos seriam?\nAluno: Seriam 4, mas não entendi como isso muda os 1000.\nT3 [pedir_conta]: Você encontrou 4 para um grupo de 10 alunos. Qual seria a primeira conta para relacionar esse grupo aos 250 alunos?\nAluno: Eu dividiria 250 por 10 pra ver quantos grupos tem, mas ainda acho que dá 1000.\nT4 [assertion]: Você pode calcular 40% de 250 como 250 × 0,4 = 100 alunos. Repita essa conta para conferir o resultado.\nAluno: 250 vezes 0,4 dá 100, então são 100 alunos.\nT5 [concluir]: Isso mesmo: 100 alunos preferem futebol. Boa!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 4,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor verifica a estimativa e usa um caso simples, mas abandona a estratégia de grupos proposta pelo aluno ao apresentar a conta final.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta propõe uma comparação pertinente para verificar se 1000 faz sentido."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor apresenta um caso menor e pede que o aluno calcule a quantidade correspondente."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala retoma o acerto e pede uma conta para relacionar os grupos, embora ainda não haja uma estratégia explícita proposta pelo aluno."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala apresenta corretamente o resultado e pede sua repetição, como esperado, mas troca a estratégia de grupos pela multiplicação direta."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O encerramento confirma de forma clara a resposta que o aluno já encontrou."
+   }
+  ]
+ },
+ "latencia_ms": 11869
+}

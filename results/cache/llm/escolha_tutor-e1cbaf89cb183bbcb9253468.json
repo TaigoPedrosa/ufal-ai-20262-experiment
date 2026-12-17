@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nPASSO EM FOCO: Total de cadernos: 96*2 = 192 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: são 96 alunos\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nAluno: acho que 190\nTutor: Pense nisto: total de cadernos. Quanto dá?\nÚLTIMA FALA DO ALUNO: 192\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 1\nINTENÇÕES LIBERADAS: concluir",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "O aluno encontrou corretamente o total final de cadernos.",
+  "fala": "Isso mesmo: a escola precisa comprar 192 cadernos. Bom trabalho!",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 1855
+}

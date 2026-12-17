@@ -1,0 +1,34 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: Eu somaria 18 com 12, que dá 30.\nTutor: Isso, você encontrou R$ 30 de gastos. Agora, como descobriria quanto sobrou dos R$ 50?\nAluno: Eu somaria 50 com 30, porque achei que era pra juntar tudo.\nTutor: O que a soma de 50 com 30 representaria nesta situação?\nFALA DO ALUNO: 'Representaria 80, mas não sei por que não seria o dinheiro que sobrou.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 80,
+   "trecho": "Representaria 80",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 80,
+    "trecho": "Representaria 80",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": true,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 50,
+    "operacao": "+",
+    "b": 30,
+    "resultado": 80,
+    "trecho": "Representaria 80"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 5016
+}

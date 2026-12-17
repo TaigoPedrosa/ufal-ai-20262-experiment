@@ -1,0 +1,85 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSOS:\n- S1: Valor do aumento <<200*0.1=20>>\n- S2: Preço após o aumento <<200+20=220>>\n- S3: Valor do desconto <<220*0.1=22>>\n- S4: Preço final <<220-22=198>>\n- Q1: Preço após o aumento (fator 1,1) <<200*1.1=220>>\n- Q2: Preço final (fator 0,9) <<220*0.9=198>>\nCAMINHOS DE SOLUÇÃO:\n- A (aumento e desconto em reais): S1 → S2 → S3 → S4\n- B (fatores multiplicativos): Q1 → Q2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: volta pra 200, né? sobe 10 e desce 10\nT1 [hint]: Os 10% do aumento são calculados sobre o preço inicial. Quanto representa essa parte de R$ 200?\nAluno: 22\nT2 [prompt]: 10% representa uma parte de cada 10 partes iguais. Se você dividir R$ 200 em 10 partes iguais, quanto vale uma parte?\nAluno: 20\nT3 [pedir_justificativa]: Como você chegou a esse valor para o aumento?\nAluno: 220\nT4 [proximo_passo]: Isso, o novo preço é R$ 220. Quanto vale o desconto de 10% sobre esse preço?\nAluno: 22\nT5 [proximo_passo]: Isso, o desconto é de R$ 22. Como você calcula o preço final depois de aplicar esse desconto ao novo preço?\nAluno: 198\nT6 [concluir]: Certo, o preço final é R$ 198. Bom trabalho ao considerar o desconto sobre o novo preço.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor aumenta a ajuda após os erros, acompanha os acertos do aluno e chega corretamente ao preço final.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a escolher um primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista direciona o aluno ao aumento sobre o preço inicial sem indicar a operação ou o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após o novo erro, o tutor explica uma forma de calcular 10% sem fornecer o valor."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Pedir a justificativa do acerto é apropriado porque o aluno havia errado esse cálculo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Embora o aluno não tenha explicado o cálculo, ele informou corretamente o novo preço, que o tutor usa para avançar."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece o desconto correto e pede que o aluno determine o preço final."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma o resultado encontrado pelo aluno e destaca a base correta do desconto."
+   }
+  ]
+ },
+ "latencia_ms": 21406
+}

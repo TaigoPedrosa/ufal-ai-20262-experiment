@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nESTADO: caminho A, passo S1, degrau prompt; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 2)\nHISTÓRICO DO ALUNO (1 = acerto): []\nDIÁLOGO RECENTE:\naluno: Fica menor, mas não sei como calcular sem saber o tamanho do tanque.\ntutor: Você já percebeu que o tempo fica menor. Como as três torneiras iguais trabalham juntas, que conta você pode fazer com as 6 horas para descobrir o tempo?\naluno: Eu faria 6 vezes 3, porque tem três torneiras.\ntutor: Você propôs multiplicar as 6 horas por 3. Faça essa conta e me diga o resultado.\nFALA DO ALUNO: '6 vezes 3 dá 18 horas.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "assertion",
+  "diagnostico": "operacao_trocada",
+  "confianca": 0.98,
+  "fala": "Você multiplicou porque há três torneiras, mas para este passo o resultado correto é 2 horas. Repita esse resultado.",
+  "justificativa": "Você afirmou 18, que não confere com o resultado do passo aberto; a conta usa uma operação diferente da necessária. Como o degrau atual é prompt, o erro eleva a ajuda para assertion, que informa o resultado e pede que você o repita.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P5.1",
+    "trecho": "operacao_trocada: o valor afirmado resulta de aplicar outra operação aos mesmos operandos do passo."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.4",
+    "trecho": "Assertion: diz o resultado do passo e pede que o aluno o repita."
+   }
+  ]
+ },
+ "latencia_ms": 6776
+}

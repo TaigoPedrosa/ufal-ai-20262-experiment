@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [hint]: Pense no que 40% representa do total: esse grupo deve ter menos ou mais que 250 alunos?\nAluno: Mais, porque 40% de 250 dá 1000.\nT2 [caso_simples]: Se fossem 10 alunos, quantos prefeririam futebol se 40% deles escolhessem essa opção?\nAluno: Daria 400, porque faço 40 vezes 10.\nT3 [assertion]: 40% é 0,4; então, 250 × 0,4 = 100 alunos. Repita esse cálculo para mim.\nAluno: 250 vezes 0,4 dá 100 alunos.\nT4 [concluir]: Isso, 100 alunos preferem futebol. Bom trabalho ao corrigir o cálculo!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 5,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "O tutor mantém a conversa coerente e chega à resposta, mas poderia esclarecer o significado de porcentagem para enfrentar o erro recorrente do aluno.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica questiona a plausibilidade do resultado e leva o aluno a refletir sem indicar uma operação."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta propõe um caso menor para investigar a mesma porcentagem sem dar o resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A afirmação apresenta corretamente o cálculo e pede sua repetição, como esperado para esse tipo de fala."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma a resposta que o aluno acabou de repetir e encerra o problema."
+   }
+  ]
+ },
+ "latencia_ms": 15473
+}

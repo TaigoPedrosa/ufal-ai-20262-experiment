@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nESTRATÉGIA SEGUIDA: calcular o aumento e somar\nPASSO EM CURSO: Valor do aumento: 80*0.15 = 12 (este resultado só pode aparecer em resposta_dada)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: o aumento não é 12, né? acho que é 15 reais\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: porcentagem sem base: 15 trata a porcentagem como número absoluto (P5.2)\nTIPO DA FALA: dica",
+ "saida": {
+  "fala": "Os 15% são uma parte de qual valor: do preço de R$ 80 ou de outra quantia?"
+ },
+ "latencia_ms": 7497
+}

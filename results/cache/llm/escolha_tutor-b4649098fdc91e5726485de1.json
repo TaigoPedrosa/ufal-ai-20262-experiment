@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Valor do aumento: 80*0.15=12 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Novo preço: 80+12 = 92 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Dá 0,15, né?\nTutor: Certo, 15 dividido por 100 dá 0,15. Qual conta você faria agora para relacionar essa parte aos R$ 80?\nAluno: Multiplico 0,15 por 80, mas acho que ainda dá R$ 15.\nTutor: Como você calculou 0,15 vezes 80 para chegar a R$ 15?\nAluno: Pensei que 0,15 vezes 80 dava 15, mas não sei como fazer essa conta.\nTutor: 0,15 × 80 = 12, então o aumento foi de R$ 12. Repita essa conta para conferir.\nÚLTIMA FALA DO ALUNO: 0,15 vezes 80 dá 12, então o aumento é de R$ 12.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 3\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa, prompt, pedir_conta, pedir_conta, pedir_justificativa, assertion\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao, repetir_passo\nA TENTATIVA ANTERIOR VIOLOU: P4.1: revela o resultado 12 do passo P1",
+ "saida": {
+  "intencao": "pedir_verificacao",
+  "justificativa": "Como você tinha ficado em dúvida sobre essa conta, vale conferir o resultado pela operação inversa antes de avançar.",
+  "fala": "Para conferir, divida o aumento que você encontrou por 80. Que decimal aparece?",
+  "resposta_esperada": 0.15
+ },
+ "latencia_ms": 6847
+}

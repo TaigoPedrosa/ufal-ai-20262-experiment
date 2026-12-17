@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: Você não precisa saber o tamanho do tanque; basta comparar o tempo com uma torneira ao tempo com três torneiras iguais trabalhando juntas. Que relação entre esses tempos permite encontrar o tempo pedido?\nAluno: Acho que é proporção direta: mais torneiras, mais tempo pra encher.\nT2 [prompt]: Você percebeu que há mais torneiras, mas como elas trabalham juntas, o tempo para encher o mesmo tanque diminui. Calcule 6 dividido por 3 para encontrar esse tempo.\nAluno: 6 dividido por 3 dá 3 horas, né?\nT3 [assertion]: Você escolheu a divisão adequada, mas 6 dividido por 3 dá 2 horas, não 3. Repita o resultado do passo.\nAluno: Dá 2 horas.\nT4 [concluir]: Isso, você confirmou que 6 dividido por 3 dá 2 horas. Portanto, as 3 torneiras enchem o tanque em 2 horas.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor esclarece a dúvida, corrige a ideia de proporção direta e aumenta a ajuda conforme as dificuldades do aluno até concluir o problema.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica esclarece que o tamanho do tanque não é necessário e orienta a comparação sem indicar a operação."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor corrige a relação proposta pelo aluno e indica o cálculo sem fornecer seu resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala corrige o resultado da divisão e pede sua repetição, como esperado de uma assertion."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão retoma o resultado confirmado pelo aluno e responde corretamente ao problema."
+   }
+  ]
+ },
+ "latencia_ms": 9311
+}

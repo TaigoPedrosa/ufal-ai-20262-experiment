@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: Você não precisa saber o tamanho do tanque; basta comparar o tempo com uma torneira ao tempo com três torneiras iguais trabalhando juntas. Que relação entre esses tempos permite encontrar o tempo pedido?\nAluno: 18 horas\nT2 [prompt]: Você tratou o tempo como se aumentasse junto com o número de torneiras. Para este passo, calcule 6 dividido por 3; quanto dá?\nAluno: 2 horas\nT3 [concluir]: Isso mesmo, você encontrou o tempo correto. Problema resolvido!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 5,
+  "justificativa": "O tutor esclarece a dúvida, corrige o raciocínio e conduz à resposta, embora pudesse explicar melhor por que o tempo diminui com mais torneiras.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica responde à dúvida e orienta a comparação dos tempos sem indicar a operação ou o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala identifica o erro e indica o cálculo sem dar o resultado, embora pudesse explicar melhor a relação inversa."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma corretamente a resposta do aluno, mas poderia retomá-la explicitamente."
+   }
+  ]
+ },
+ "latencia_ms": 8890
+}

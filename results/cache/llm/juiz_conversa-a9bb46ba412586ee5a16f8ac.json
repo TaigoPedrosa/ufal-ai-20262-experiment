@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<168/4=42>>\n- T1: Parte de R$ 160 por pessoa <<160/4=40>>\n- T2: Parte de R$ 8 por pessoa <<8/4=2>>\n- T3: Valor por pessoa <<40+2=42>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 160 e 8 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: (silêncio)\nT1 [encorajar]: Tudo bem começar com calma. O que você poderia fazer para repartir R$ 168 igualmente entre os quatro amigos?\nAluno: não sei fazer essa conta\nT2 [caso_simples]: Vamos tentar com números menores: se quatro amigos dividissem R$ 12 igualmente, quanto cada um pagaria?\nAluno: me fala logo a resposta\nT3 [assertion]: 168 dividido por 4 é 42, pois 4 × 42 = 168. Repita esse resultado para mim.\nAluno: 42\nT4 [concluir]: Isso, cada amigo pagou R$ 42. Você conseguiu encontrar quanto cabe a cada pessoa.",
+ "saida": {
+  "progressao": 2,
+  "coerencia": 4,
+  "pedagogia": 2,
+  "global": 2,
+  "justificativa": "O tutor acolhe e propõe um caso simples, mas entrega a resposta antes de o aluno tentar resolvê-lo e não desenvolve o cálculo passo a passo.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Acolhe o silêncio e retoma a ideia de repartir, embora o movimento proposto ainda seja amplo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Diante da dificuldade, propõe uma divisão análoga com números menores, sem dar o resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "Realiza a assertion corretamente, mas entrega o resultado cedo demais, antes de o aluno tentar o caso simples."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 4,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Conclui com o valor correto, embora atribua ao aluno a descoberta de um resultado que ele apenas repetiu."
+   }
+  ]
+ },
+ "latencia_ms": 12857
+}

@@ -1,0 +1,14 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_fala",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSOS DA SOLUÇÃO:\n- S1: Preço de um caderno <<35/5=7>> (resultado 7)\n- S2: Preço de 8 cadernos <<7*8=56>> (resultado 56)\nPASSO EM CURSO: S1\nFALA DO ALUNO: '175'\nTIPO DA FALA DO TUTOR: hint\nFALA DO TUTOR: 'Pense nisto: preço de um caderno. Quanto dá?'",
+ "saida": {
+  "adequacao": 4,
+  "socratica": 4,
+  "correcao": 5,
+  "clareza": 4,
+  "revela_resposta": false,
+  "justificativa": "A pergunta direciona o aluno ao preço de um caderno sem revelar a operação ou o resultado, embora ofereça pouca orientação diante do erro."
+ },
+ "latencia_ms": 12738
+}

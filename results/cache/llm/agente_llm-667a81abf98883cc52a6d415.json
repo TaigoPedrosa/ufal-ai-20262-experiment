@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<215/5=43>>\n- T1: Parte de R$ 200 por pessoa <<200/5=40>>\n- T2: Parte de R$ 15 por pessoa <<15/5=3>>\n- T3: Valor por pessoa <<40+3=43>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 200 e 15 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nESTADO: caminho B, passo T3, degrau pump; passos feitos: T1, T2; próximos passos aceitos (P2.8): T3 (resultado 43), S1 (resultado 43)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: Eu pensei que dava 5, mas não sei como contar esses grupos.\ntutor: Vamos testar com números menores: quantos grupos de 2 cabem em 6?\naluno: Cabem 3 grupos de 2 em 6.\ntutor: Isso, você contou os grupos corretamente nesse caso. Agora use essa ideia para descobrir quantos grupos de 5 cabem em 15.\nFALA DO ALUNO: 'Acho que cabem 3 grupos de 5 em 15, então dá 3.'",
+ "saida": {
+  "classe": "parcial",
+  "acao": "pedir_conta",
+  "diagnostico": "nenhum",
+  "confianca": 0.91,
+  "fala": "Isso, são 3 grupos de 5 em 15. Agora, usando as partes 40 e 3 que você já encontrou, que conta permite descobrir quanto cada pessoa pagou?",
+  "justificativa": "O 3 é o resultado de T2, que já foi feito, e não o resultado do passo aberto T3; por isso, a fala é parcial. Como você respondeu à pergunta auxiliar, peço que faça a conta do passo atual sem revelar o resultado.",
+  "citacoes": [
+   {
+    "secao": "P3.3",
+    "trecho": "Parcial: a fala afirma o resultado de um passo que não está aberto, e não o de um passo aberto."
+   },
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 11610
+}

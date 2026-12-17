@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nCONVERSA RECENTE:\nAluno: Porque tem mais água saindo ao mesmo tempo, mas achei que isso fazia o tempo aumentar.\nTutor: Se uma torneira enchesse um tanque em 3 horas, quanto tempo três torneiras iguais levariam?\nAluno: Também acho que 9 horas, porque multiplica o tempo por 3.\nTutor: Você pensou em multiplicar o tempo por 3; que conta mostraria quanto tempo cada torneira corresponde quando as três trabalham juntas?\nFALA DO ALUNO: 'Acho que 3 × 3, uma pra cada torneira, então dá 9 horas.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 9,
+   "trecho": "dá 9 horas",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 3,
+    "trecho": "3 × 3",
+    "negado": false
+   },
+   {
+    "valor": 3,
+    "trecho": "3 × 3",
+    "negado": false
+   },
+   {
+    "valor": 9,
+    "trecho": "dá 9 horas",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 3,
+    "operacao": "*",
+    "b": 3,
+    "resultado": 9,
+    "trecho": "3 × 3, uma pra cada torneira, então dá 9 horas"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 2335
+}

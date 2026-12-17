@@ -1,0 +1,49 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nCONVERSA RECENTE:\nAluno: Ah, então divido 35 por 5, né?\nTutor: Isso, dividir o custo igualmente é a ideia. Qual conta você faria com 35 e 5?\nAluno: 35 dividido por 5, que dá 7 reais cada.\nTutor: Isso, cada caderno custa R$ 7. Como você usaria esse valor para descobrir o custo de 8 cadernos?\nFALA DO ALUNO: 'Multiplico 7 por 8, então os 8 cadernos custam R$ 56.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 56,
+   "trecho": "então os 8 cadernos custam R$ 56",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 7,
+    "trecho": "Multiplico 7 por 8",
+    "negado": false
+   },
+   {
+    "valor": 8,
+    "trecho": "Multiplico 7 por 8",
+    "negado": false
+   },
+   {
+    "valor": 8,
+    "trecho": "os 8 cadernos",
+    "negado": false
+   },
+   {
+    "valor": 56,
+    "trecho": "R$ 56",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 7,
+    "operacao": "*",
+    "b": 8,
+    "resultado": 56,
+    "trecho": "Multiplico 7 por 8, então os 8 cadernos custam R$ 56."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2593
+}

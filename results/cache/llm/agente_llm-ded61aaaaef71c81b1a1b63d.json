@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 2)\nHISTÓRICO DO ALUNO (1 = acerto): []\nDIÁLOGO RECENTE:\ntutor: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\naluno: mas qual é o tamanho do tanque?\ntutor: Você não precisa saber o volume do tanque, pois a torneira e o tanque são os mesmos; basta considerar quantas torneiras iguais trabalham juntas. Qual deve ser o próximo passo?\nFALA DO ALUNO: 'Não sei... acho que com 3 torneiras vai levar 18 horas.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "hint",
+  "diagnostico": "inverteu_proporcao",
+  "confianca": 0.99,
+  "fala": "Você pensou que 3 torneiras levariam 18 horas, como se mais torneiras aumentassem o tempo. Como o tanque é o mesmo, que cálculo relaciona as 6 horas de uma torneira às 3 torneiras trabalhando juntas?",
+  "justificativa": "18 horas é diferente do resultado do passo aberto e indica que você aplicou uma relação direta entre torneiras e tempo, que são inversamente proporcionais. Como é um erro no pump, subo um degrau para hint sem revelar o resultado.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P5.5",
+    "trecho": "inverteu_proporcao: em grandezas inversamente proporcionais, o aluno aplicou proporção direta."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   }
+  ]
+ },
+ "latencia_ms": 11849
+}

@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: Como as três torneiras têm a mesma vazão, o tempo para encher o tanque fica maior ou menor do que 6 horas?\nAluno: 18 horas\nT2 [prompt]: Como as três torneiras juntas enchem o tanque três vezes mais rápido, divida as 6 horas em 3 partes iguais. Quanto tempo isso dá?\nAluno: 2 horas\nT3 [concluir]: Parabéns, você resolveu o problema: três torneiras enchem o tanque em 2 horas!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 4,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor conduz o aluno à resposta e aumenta a ajuda após o erro, mas poderia esclarecer que não é preciso saber o tamanho do tanque e comentar a resposta de 18 horas.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta orienta o raciocínio sem dar a operação ou o resultado, mas não responde diretamente à dúvida sobre o tamanho do tanque."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala explica como calcular sem dar o resultado, embora pudesse abordar explicitamente o erro de 18 horas."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O encerramento confirma corretamente a resposta que o próprio aluno encontrou."
+   }
+  ]
+ },
+ "latencia_ms": 7684
+}

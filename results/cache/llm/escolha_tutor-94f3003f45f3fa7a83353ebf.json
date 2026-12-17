@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSO EM FOCO: Quanto sobrou: 50-30 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 80\nTutor: Como você chegou a 80 e quais valores do enunciado usou?\nAluno: Somei 50, 18 e 12, porque achei que era pra somar tudo.\nTutor: Você usou os três valores; para descobrir apenas o total gasto, qual conta faria primeiro?\nAluno: Eu somaria 18 com 12, que dá 30.\nTutor: Isso, você encontrou R$ 30 de gastos. Agora, como descobriria quanto sobrou dos R$ 50?\nÚLTIMA FALA DO ALUNO: Eu somaria 50 com 30, porque achei que era pra juntar tudo.\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 0\nAGENTES QUE DISCORDARAM DA AVALIAÇÃO: Neuro-simbólico: parcial\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "A soma proposta não representa o dinheiro que sobrou, então vale entender o raciocínio antes de oferecer outra pista.",
+  "fala": "Por que você acha que somar 50 com 30 mostra quanto dinheiro sobrou?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2596
+}

@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 80\nT1 [hint]: Quanto dão juntos os R$ 18 do lanche e os R$ 12 do ônibus?\nAluno: sobraram 32 depois do lanche\nT2 [proximo_passo]: Qual deve ser o próximo passo?\nAluno: sobraram 20 reais\nT3 [concluir]: Isso mesmo! Sobraram R$ 20.",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 4,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "O tutor acompanha o caminho do aluno até a resposta, mas a dica indica a operação e o acerto intermediário não é reconhecido.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta é clara e não revela o resultado, mas indica que os gastos devem ser somados, contrariando o tipo hint."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta permite ao aluno seguir seu caminho, mas não reconhece o acerto anterior, como exige proximo_passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor encerra corretamente, confirmando a resposta que o aluno já encontrou."
+   }
+  ]
+ },
+ "latencia_ms": 14399
+}

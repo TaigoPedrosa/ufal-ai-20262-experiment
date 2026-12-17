@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: Faço 15 dividido por 100 e depois multiplico por 80?\nTutor: Essa estratégia faz sentido. Qual é a primeira conta que você faria?\nAluno: 15 dividido por 100 dá 0,15, né?\nTutor: Agora use 0,15 como a parte do preço e descubra quanto ela representa de R$ 80. Que valor você obtém?\nFALA DO ALUNO: '0,15 vezes 80 dá 12 reais de aumento.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 12,
+   "trecho": "0,15 vezes 80 dá 12 reais de aumento",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 0.15,
+    "trecho": "0,15",
+    "negado": false
+   },
+   {
+    "valor": 80,
+    "trecho": "80",
+    "negado": false
+   },
+   {
+    "valor": 12,
+    "trecho": "12 reais de aumento",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 0.15,
+    "operacao": "*",
+    "b": 80,
+    "resultado": 12,
+    "trecho": "0,15 vezes 80 dá 12 reais de aumento"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2883
+}

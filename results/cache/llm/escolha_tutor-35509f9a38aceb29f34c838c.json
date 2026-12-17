@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSO EM FOCO: Quanto sobrou: 50-30 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 80\nTutor: Quais números representam os gastos de Pedro e qual representa o dinheiro que ele tinha antes?\nAluno: 18 e 12 são os gastos, e 50 era o dinheiro que ele tinha antes.\nTutor: Agora descubra quanto Pedro gastou ao todo juntando o valor do lanche com o do ônibus. Quanto dá?\nÚLTIMA FALA DO ALUNO: Dá 30 reais.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 2\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "O aluno encontrou corretamente o total gasto; agora pode avançar para descobrir quanto restou.",
+  "fala": "Isso, Pedro gastou R$ 30 ao todo. Como você pode descobrir quanto sobrou dos R$ 50?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 4116
+}

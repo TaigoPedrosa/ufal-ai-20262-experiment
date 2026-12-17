@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPRIMEIRA IDEIA: dá 1000\nEQUÍVOCO: porcentagem sem base (Aluno de histórico forte: deslize (P2.7), novo pump pedindo conferência.)\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: dá 1000\nTutor: Você chegou a 1000; confira como o valor de 40% deve ser relacionado aos 250 alunos. Qual cálculo representa essa porcentagem do total?\nVocê: Eu fiz 250 vezes 40, dá 1000, mas não sei como colocar o %.\nTutor: Você percebeu que precisa representar o percentual na conta. Em 250 × 40, o 40 foi usado sem o símbolo de porcentagem; como você pode reescrever 40% como um número decimal antes de refazer o cálculo?\nSua próxima fala:",
+ "saida": {
+  "fala": "Acho que 40% vira 0,4, então faço 250 vezes 0,4?"
+ },
+ "latencia_ms": 13001
+}

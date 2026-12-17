@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPRIMEIRA IDEIA: mas qual é o tamanho do tanque?\nEQUÍVOCO: proporção invertida\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: mas qual é o tamanho do tanque?\nTutor: O tamanho não foi informado, mas não precisamos dele. Com três torneiras iguais funcionando ao mesmo tempo, o tanque enche mais rápido ou mais devagar?\nVocê: Mais rápido, mas ainda preciso saber o tamanho do tanque pra calcular.\nTutor: O que faz você pensar que precisa saber o tamanho do tanque, se já sabe quanto tempo uma torneira leva para enchê-lo?\nVocê: Porque sem o tamanho não sei quanto cada torneira enche por hora.\nTutor: Pense no tanque inteiro como 1: se uma torneira enche 1 tanque em 6 horas, que fração do tanque ela enche em 1 hora?\nSua próxima fala:",
+ "saida": {
+  "fala": "Não sei, depende do tamanho do tanque."
+ },
+ "latencia_ms": 1835
+}

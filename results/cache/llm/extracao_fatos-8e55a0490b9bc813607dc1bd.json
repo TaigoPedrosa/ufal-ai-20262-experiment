@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nCONVERSA RECENTE:\nAluno: dá 1000\nTutor: Como você chegou a 1000 a partir dos 40% e dos 250 alunos?\nFALA DO ALUNO: 'Multipliquei 40 por 250 e deu 1000.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 1000,
+   "trecho": "Multipliquei 40 por 250 e deu 1000.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 40,
+    "trecho": "40 por 250",
+    "negado": false
+   },
+   {
+    "valor": 250,
+    "trecho": "40 por 250",
+    "negado": false
+   },
+   {
+    "valor": 1000,
+    "trecho": "deu 1000",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 40,
+    "operacao": "*",
+    "b": 250,
+    "resultado": 1000,
+    "trecho": "Multipliquei 40 por 250 e deu 1000."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2758
+}

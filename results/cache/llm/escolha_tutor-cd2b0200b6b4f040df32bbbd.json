@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSO EM FOCO: Valor por pessoa: 40+3 = 43 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 40\nTutor: Isso, 200 dividido por 5 dá 40. Agora, quanto dá 15 dividido por 5?\nAluno: Dá 5, acho.\nTutor: A conta 15 ÷ 5 não está correta. Você pode refazê-la pensando em quantos grupos de 5 cabem em 15?\nAluno: Eu pensei que dava 5, mas não sei como contar esses grupos.\nTutor: Vamos testar com números menores: quantos grupos de 2 cabem em 6?\nÚLTIMA FALA DO ALUNO: Cabem 3 grupos de 2 em 6.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 2\nINTENÇÕES JÁ USADAS NESTE PASSO: apontar_conta, caso_simples\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "repetir_passo",
+  "justificativa": "Você acertou o caso simples, mas antes teve dificuldade com a divisão deste passo, então vale tentar de novo sem avançar ainda.",
+  "fala": "Você contou 3 grupos de 2 em 6. Agora tente refazer essa ideia para 15 dividido em 5: quantos grupos de 5 cabem em 15?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3373
+}

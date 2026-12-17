@@ -1,0 +1,16 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: Menor, mas eu ainda não entendi por que não soma.\nTutor: Se Pedro tivesse R$ 5 e gastasse R$ 2 no lanche e R$ 1 no ônibus, quanto sobraria?\nAluno: Eu somaria tudo também: 5 + 2 + 1 = 8.\nTutor: Como você decidiu que juntar os três valores mostraria quanto sobrou?\nFALA DO ALUNO: 'Porque ainda tô pensando em juntar todos os números, mesmo sabendo que gastar diminui o dinheiro.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": true,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 4202
+}

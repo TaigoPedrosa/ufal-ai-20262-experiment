@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSO EM FOCO: Valor do aumento: 200*0.1 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: volta pra 200, né? sobe 10 e desce 10\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: porcentagem sem base: 10 trata a porcentagem como número absoluto (P5.2); tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF07MA02: Resolver e elaborar problemas que envolvam porcentagens, como acréscimos e decréscimos simples\nINTENÇÕES LIBERADAS: hint, pedir_justificativa, pedir_verificacao, repetir_passo, encorajar",
+ "saida": {
+  "intencao": "hint",
+  "justificativa": "O aluno tratou os percentuais como se fossem valores que se anulam; vale ajudá-lo a identificar a base do aumento.",
+  "fala": "Os 10% do aumento são calculados sobre o preço inicial. Quanto representa essa parte de R$ 200?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 14745
+}

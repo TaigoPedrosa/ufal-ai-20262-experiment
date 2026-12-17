@@ -1,0 +1,96 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS:\n- S1: Páginas em 1/4 do livro <<240/4=60>>\n- S2: Páginas em 3/4 do livro <<60*3=180>>\n- T1: Triplo das páginas <<240*3=720>>\n- T2: Um quarto do triplo <<720/4=180>>\nCAMINHOS DE SOLUÇÃO:\n- A (um quarto e depois três quartos): S1 → S2\n- B (triplo e depois um quarto): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: professor, vai ter jogo do CSA hoje?\nT1 [redirecionar]: Vamos voltar ao problema do livro: que informação você pode usar para descobrir quantas páginas Ana leu?\nAluno: Tem 240 páginas e ela leu 3/4, mas não sei como usar isso.\nT2 [encorajar]: Tudo bem, vamos por partes: o 4 em 3/4 indica em quantas partes iguais o livro foi dividido?\nAluno: Em 4 partes iguais, né? Mas ainda não sei o que fazer.\nT3 [pedir_conta]: Isso: são 4 partes iguais. Qual conta você faria para descobrir quantas páginas há em uma dessas partes?\nAluno: Acho que é 240 dividido por 4, né? Mas fico meio inseguro.\nT4 [pedir_justificativa]: Como você pensou para escolher essa conta?\nAluno: Porque as 240 páginas ficam divididas em 4 partes iguais, mas posso estar confundindo.\nT5 [pedir_conta]: Faz sentido pensar nas quatro partes iguais. Qual conta você faria para descobrir quantas páginas há em cada parte?\nAluno: 240 dividido por 4 dá 60 páginas em cada parte, né?\nT6 [proximo_passo]: Isso, 60 páginas em cada parte. Como você descobriria quantas páginas correspondem às 3 partes lidas?\nAluno: Acho que multiplico 60 por 3, mas não tenho certeza.\nT7 [pedir_conta]: Você está pensando em usar as 60 páginas de cada parte. Qual conta faria para representar as 3 partes lidas?\nAluno: 60 vezes 3, que dá 180 páginas, né?\nT8 [concluir]: Isso mesmo: você leu 180 páginas. Você explicou bem como usar as partes iguais.",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 4,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "O tutor conduz o aluno à resposta correta, mas repete perguntas sobre contas que ele já havia proposto, em vez de ajudá-lo a avançar.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala traz o aluno de volta ao problema e pergunta quais informações ele pode usar."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Acolhe a dificuldade e propõe uma pergunta acessível sobre o significado do denominador."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma as partes iguais e pede uma conta pertinente, embora o aluno ainda não tivesse proposto explicitamente uma estratégia de cálculo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Pede ao aluno que justifique a conta escolhida sem fornecer a explicação."
+   },
+   {
+    "turno": 5,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece o raciocínio, mas volta a pedir a conta que o aluno já havia escolhido e justificado."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma o resultado encontrado pelo aluno e pergunta como avançar para as três partes."
+   },
+   {
+    "turno": 7,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Retoma a estratégia correta, mas pede novamente a conta que o aluno acabou de propor, em vez de pedir seu resultado."
+   },
+   {
+    "turno": 8,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 4,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma a resposta e encerra, embora diga que o aluno leu as páginas, quando a personagem é Ana."
+   }
+  ]
+ },
+ "latencia_ms": 15410
+}

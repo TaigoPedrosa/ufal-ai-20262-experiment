@@ -1,0 +1,13 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS DA SOLUÇÃO:\n- S1: Páginas em 1/4 do livro <<240/4=60>> (resultado 60)\n- S2: Páginas em 3/4 do livro <<60*3=180>> (resultado 180)\nCONVERSA:\ntutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\naluno: professor, vai ter jogo do CSA hoje?\ntutor: Vamos voltar ao problema. Páginas em 1/4 do livro: quanto dá?\naluno: 60\ntutor: Isso mesmo! Qual deve ser o próximo passo?\naluno: só fala a resposta\ntutor: Pense nisto: páginas em 3/4 do livro. Quanto dá?\naluno: 180 páginas\ntutor: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor redireciona o aluno, conduz os dois passos com perguntas e confirma a resposta sem entregá-la."
+ },
+ "latencia_ms": 5495
+}

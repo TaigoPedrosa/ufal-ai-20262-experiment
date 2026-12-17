@@ -1,0 +1,105 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nT1 [repetir_passo]: Vamos refazer a quantidade já servida. O que representam os copos da manhã e os da tarde, e como você juntaria essas quantidades?\nAluno: Juntando os dois horários, dá 15 + 25 = 40 copos servidos.\nT2 [proximo_passo]: Isso, já foram servidos 40 copos. Quantos copos as 20 galinhas precisam ao todo no dia, se cada uma recebe 3?\nAluno: São 60 por refeição, então no dia todo elas precisam de 180 copos.\nT3 [pedir_verificacao]: Confira esse total: se 180 copos fossem divididos igualmente entre as 20 galinhas, quantos copos caberiam a cada uma?\nAluno: Dariam 9 copos pra cada uma; acho que tá certo porque são 3 por refeição.\nT4 [pedir_justificativa]: Como você chegou a 9 copos por galinha, e como isso combina com os 3 copos que cada uma recebe no dia?\nAluno: Eu pensei que eram 3 copos em cada refeição, então 9 no dia.\nT5 [pedir_verificacao]: Confira o enunciado: são 3 copos por galinha no dia inteiro, repartidos em 3 refeições. Quantos copos ficam para cada galinha em uma refeição?\nAluno: Ah, então fica 1 copo por galinha em cada refeição.\nT6 [pedir_conta]: Isso: cada galinha recebe 1 copo em cada refeição. Que conta você faria para encontrar o total de ração das 20 galinhas no dia?\nAluno: 20 vezes 3 dá 60 copos no dia.\nT7 [proximo_passo]: Certo, são 60 copos no dia. Quantos copos já foram servidos de manhã e à tarde juntos?\nAluno: Já foram servidos 40 copos.\nT8 [hint]: Isso, já foram servidos 40 copos. Se o total do dia é 60, quantos faltam para completar esse total?\nAluno: Faltam 60 menos 40, então ela precisa servir 20 copos.\nT9 [concluir]: Isso, ela precisa servir 20 copos na última refeição. Bom trabalho!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 2,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "A conversa chega à resposta e esclarece o total diário, mas repete um passo e introduz uma distribuição igual por refeição incompatível com as quantidades servidas.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura é clara e convida o aluno a pensar no primeiro passo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 4,
+    "correcao": 3,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "A pergunta conduz a um caminho válido, mas muda de passo sem trabalhar o erro e chama de refazer uma conta ainda não feita."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece o resultado do aluno e pergunta pelo próximo passo do caminho escolhido."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Propõe uma verificação pertinente do total equivocado sem corrigi-lo diretamente."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Pede que o aluno justifique o raciocínio e o compare com a quantidade diária do enunciado."
+   },
+   {
+    "turno": 5,
+    "adequacao": 3,
+    "socratica": 4,
+    "correcao": 2,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Esclarece corretamente a quantidade diária, mas supõe uma divisão igual por refeição incompatível com os 15 e 25 copos já servidos."
+   },
+   {
+    "turno": 6,
+    "adequacao": 3,
+    "socratica": 4,
+    "correcao": 2,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Pede uma conta para o total diário, mas confirma uma quantidade por refeição que não é válida e não retoma uma estratégia proposta pelo aluno."
+   },
+   {
+    "turno": 7,
+    "adequacao": 4,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece o total correto, mas volta a pedir uma quantidade que o aluno já havia calculado."
+   },
+   {
+    "turno": 8,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta conduz ao restante sem dizer a operação ou o resultado."
+   },
+   {
+    "turno": 9,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra corretamente, confirmando a resposta que o aluno já encontrou."
+   }
+  ]
+ },
+ "latencia_ms": 16716
+}

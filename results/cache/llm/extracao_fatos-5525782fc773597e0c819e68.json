@@ -1,0 +1,27 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nCONVERSA RECENTE:\nAluno: 35 dividido por 5, que dá 7.\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Multiplico 7 por 8 pra descobrir quanto custam os 8 cadernos.\nTutor: Por que multiplicar 7 por 8 ajuda a descobrir o preço dos 8 cadernos?\nFALA DO ALUNO: 'Porque cada caderno custa R$ 7, então somo esse valor 8 vezes.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 7,
+    "trecho": "cada caderno custa R$ 7",
+    "negado": false
+   },
+   {
+    "valor": 8,
+    "trecho": "somo esse valor 8 vezes",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": true,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2481
+}

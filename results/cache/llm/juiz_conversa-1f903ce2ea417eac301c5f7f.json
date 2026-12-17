@@ -1,0 +1,85 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSOS:\n- S1: Preço de um caderno <<35/5=7>>\n- S2: Preço de 8 cadernos <<7*8=56>>\n- T1: Razão entre 8 e 5 cadernos <<8/5=1.6>>\n- T2: Preço de 8 cadernos <<35*1.6=56>>\nCAMINHOS DE SOLUÇÃO:\n- A (preço unitário): S1 → S2\n- B (razão entre as quantidades): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 175\nT1 [hint]: Se 5 cadernos juntos custam R$ 35, como você descobriria o preço de apenas 1?\nAluno: Eu multipliquei 35 por 5, então dá 175.\nT2 [prompt]: Para descobrir o preço de um caderno, imagine repartir os R$ 35 igualmente entre os 5 cadernos. Que conta representa essa partilha?\nAluno: Acho que é 35 dividido por 5, né?\nT3 [pedir_conta]: Isso, essa conta representa a partilha. Quanto dá 35 dividido por 5?\nAluno: Dá 7 reais por caderno.\nT4 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Multiplico 7 por 8 pra achar o preço dos 8 cadernos.\nT5 [hint]: Quanto você obtém ao calcular essa conta?\nAluno: Dá 56 reais.\nT6 [concluir]: Isso, 8 cadernos custam R$ 56. O que você aprendeu com esse problema?",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor aumenta a ajuda após o erro, acompanha o raciocínio correto do aluno e chega à resposta sem antecipá-la.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista direciona ao preço unitário sem indicar a operação nem o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após a repetição do erro, a ideia de partilha aumenta a ajuda sem entregar o resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a operação proposta corretamente e pede que o aluno a calcule."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece o preço unitário correto e pergunta pelo próximo passo."
+   },
+   {
+    "turno": 5,
+    "adequacao": 3,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Pedir o cálculo faz a conversa avançar, embora a pergunta não ofereça uma pista propriamente dita."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta encontrada pelo aluno e encerra com uma reflexão."
+   }
+  ]
+ },
+ "latencia_ms": 17761
+}

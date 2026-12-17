@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nESTADO: caminho A, passo S2, degrau pump; passos feitos: S1; próximos passos aceitos (P2.8): S2 (resultado 20), T1 (resultado 32), T2 (resultado 20)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: Somei 50, 18 e 12, porque achei que era pra somar tudo.\ntutor: Você usou os três valores; para descobrir apenas o total gasto, qual conta faria primeiro?\naluno: Eu somaria 18 com 12, que dá 30.\ntutor: Isso, você encontrou R$ 30 de gastos. Agora, como descobriria quanto sobrou dos R$ 50?\nFALA DO ALUNO: 'Eu somaria 50 com 30, porque achei que era pra juntar tudo.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "hint",
+  "diagnostico": "operacao_trocada",
+  "confianca": 0.99,
+  "fala": "Você pensou em juntar os valores, mas os R$ 30 representam o que já foi gasto. Quanto resta dos R$ 50 depois de considerar esse gasto?",
+  "justificativa": "O passo S2 pede 50−30=20, mas você afirmou 50+30, trocando a operação. Como é um erro no pump, avanço um degrau para hint.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorrreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P5.1",
+    "trecho": "operacao_trocada: o valor afirmado resulta de aplicar outra operação aos mesmos operandos do passo."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   }
+  ]
+ },
+ "latencia_ms": 10310
+}

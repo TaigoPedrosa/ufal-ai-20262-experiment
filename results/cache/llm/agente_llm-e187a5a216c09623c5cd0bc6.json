@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nESTADO: caminho A, passo S1, degrau prompt; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 2)\nHISTÓRICO DO ALUNO (1 = acerto): []\nDIÁLOGO RECENTE:\naluno: mas qual é o tamanho do tanque?\ntutor: Você não precisa saber o tamanho do tanque; basta comparar o tempo com uma torneira ao tempo com três torneiras iguais trabalhando juntas. Que relação entre esses tempos permite encontrar o tempo pedido?\naluno: Acho que é proporção direta: mais torneiras, mais tempo pra encher.\ntutor: Você percebeu que há mais torneiras, mas como elas trabalham juntas, o tempo para encher o mesmo tanque diminui. Calcule 6 dividido por 3 para encontrar esse tempo.\nFALA DO ALUNO: '6 dividido por 3 dá 3 horas, né?'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "assertion",
+  "diagnostico": "conta_errada",
+  "confianca": 1,
+  "fala": "Você escolheu a divisão adequada, mas 6 dividido por 3 dá 2 horas, não 3. Repita o resultado do passo.",
+  "justificativa": "A fala afirma um resultado diferente do passo aberto e mostra uma divisão calculada incorretamente. Como houve erro no degrau prompt, a escada avança para assertion, que informa o resultado e pede que você o repita.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P5.8",
+    "trecho": "conta_errada: uma conta que o aluno mostra, explícita ou implícita, está errada (\"8 dá 4\" ao dividir por 4). O tutor aponta essa conta e pede que o aluno a refaça, sem usar o valor errado."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P4.3",
+    "trecho": "Assertion contém o resultado do passo atual."
+   }
+  ]
+ },
+ "latencia_ms": 5133
+}

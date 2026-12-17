@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [pump]: Você chegou a 1000. Confira como representou os 40% na sua conta: qual deve ser o próximo passo?\nAluno: Fiz 40 vezes 250, mas acho que era pra dividir por 100...\nT2 [pedir_conta]: Você percebeu que precisa considerar o 100 da porcentagem. Faça a conta que propôs: quanto dá 40 × 250 ÷ 100?\nAluno: Dá 100 alunos.\nT3 [concluir]: Isso, você encontrou corretamente quantos alunos preferem futebol. Problema concluído!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor acompanha a estratégia do aluno até a resposta correta, embora pudesse explorar separadamente a multiplicação que levou ao erro inicial.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta pede um próximo passo e direciona a revisão da porcentagem, sendo um pouco mais específica que um pump genérico."
+   },
+   {
+    "turno": 2,
+    "adequacao": 4,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece e apresenta corretamente a estratégia do aluno, mas pede a expressão completa em vez de separar a primeira conta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma a resposta correta e encerra a conversa, embora pudesse registrar explicitamente os 100 alunos na conclusão."
+   }
+  ]
+ },
+ "latencia_ms": 10286
+}

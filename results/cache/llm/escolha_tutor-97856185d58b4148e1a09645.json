@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO EM FOCO: Valor do aumento: 80*0.15 = 12 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: o aumento não é 12, né? acho que é 15 reais\nTutor: Como você chegou a R$15, considerando que os 15% devem ser calculados sobre o preço de R$80?\nÚLTIMA FALA DO ALUNO: Achei que 15% virava 15 reais, não sei como calcular sobre os 80.\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 1\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nAGENTES QUE DISCORDARAM DA AVALIAÇÃO: Neuro-simbólico: incorreto; LLM direto: incorreto\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_conta",
+  "justificativa": "O aluno reconhece que não sabe calcular a porcentagem, então vale convidá-lo a propor uma primeira conta.",
+  "fala": "Vamos descobrir quanto vale 15% de R$80. Que conta você tentaria fazer primeiro?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 5939
+}

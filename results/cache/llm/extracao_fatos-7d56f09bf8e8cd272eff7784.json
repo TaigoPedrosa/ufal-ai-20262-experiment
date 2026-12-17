@@ -1,0 +1,62 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nCONVERSA RECENTE:\nAluno: posso separar em 200 e 15 e dividir mais fácil\nTutor: Boa estratégia. Qual é a primeira conta que você faria ao separar 215 em 200 e 15?\nFALA DO ALUNO: 'Dividiria 200 por 5 e 15 por 5. Aí dá 40 e 5.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 200,
+    "trecho": "200",
+    "negado": false
+   },
+   {
+    "valor": 5,
+    "trecho": "5",
+    "negado": false
+   },
+   {
+    "valor": 15,
+    "trecho": "15",
+    "negado": false
+   },
+   {
+    "valor": 5,
+    "trecho": "5",
+    "negado": false
+   },
+   {
+    "valor": 40,
+    "trecho": "40",
+    "negado": false
+   },
+   {
+    "valor": 5,
+    "trecho": "5",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 200,
+    "operacao": "/",
+    "b": 5,
+    "resultado": 40,
+    "trecho": "Dividiria 200 por 5 e 15 por 5. Aí dá 40"
+   },
+   {
+    "a": 15,
+    "operacao": "/",
+    "b": 5,
+    "resultado": 5,
+    "trecho": "Dividiria 200 por 5 e 15 por 5. Aí dá 40 e 5"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 4870
+}

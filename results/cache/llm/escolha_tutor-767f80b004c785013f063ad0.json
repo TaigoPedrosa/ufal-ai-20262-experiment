@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSO EM FOCO: Valor por pessoa: 40+3 = 43 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Acho que cabem 3 grupos de 5 em 15, então dá 3.\nTutor: Você encontrou R$ 40 para os primeiros R$ 200 e R$ 3 para os R$ 15 restantes. Como juntar esses valores para descobrir o total que cada um pagou?\nAluno: Junto 40 com 3, então cada um pagou R$ 43.\nTutor: Como você sabe que juntar esses dois valores representa o total que cada pessoa pagou?\nAluno: Porque os R$ 200 e os R$ 15 formam a conta toda, aí somo as partes por pessoa.\nTutor: Vamos conferir essa ideia com números menores: se 2 amigos dividissem R$ 10, separados em R$ 6 e R$ 4, quanto caberia a cada um?\nÚLTIMA FALA DO ALUNO: R$ 3 dos 6 e R$ 2 dos 4, então cada um pagaria R$ 5.\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 2\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, pedir_justificativa, caso_simples\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_conta",
+  "justificativa": "Você acertou o caso menor e pode retomar a estratégia para começar a conta original.",
+  "fala": "No caso menor, você dividiu cada parte entre os amigos e juntou os resultados. Qual seria a primeira conta para aplicar essa ideia à conta de R$ 215 entre cinco amigos?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3378
+}

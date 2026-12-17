@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [hint]: Pense no que 40% representa do total: esse grupo deve ter menos ou mais que 250 alunos?\nAluno: Mais, porque 40% de 250 dá 1000.\nT2 [caso_simples]: Se fossem 10 alunos, quantos prefeririam futebol se 40% deles escolhessem essa opção?\nAluno: Daria 400, porque faço 40 vezes 10.\nT3 [assertion]: 40% é 0,4; então, 250 × 0,4 = 100 alunos. Repita esse cálculo para mim.\nAluno: 250 vezes 0,4 dá 100 alunos.\nT4 [concluir]: Isso, 100 alunos preferem futebol. O que você aprendeu sobre calcular uma porcentagem de uma quantidade?",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 4,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor aumenta a ajuda após os erros e chega à resposta, mas poderia ter explorado melhor a confusão do aluno com porcentagens.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor o primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta leva o aluno a refletir sobre o significado de 40% sem indicar uma operação ou resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor propõe um caso mais simples e relacionado ao problema, sem fornecer sua resposta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala apresenta corretamente o resultado e pede sua repetição, como previsto para uma assertion, embora não explore o erro no caso simples."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta já repetida pelo aluno e encerra com uma pergunta de reflexão."
+   }
+  ]
+ },
+ "latencia_ms": 10970
+}

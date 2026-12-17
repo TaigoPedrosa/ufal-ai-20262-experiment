@@ -1,0 +1,87 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 80\nT1 [hint]: Quais números representam os gastos de Pedro e qual representa o dinheiro que ele tinha antes?\nAluno: 18 e 12 são os gastos, e 50 era o dinheiro que ele tinha antes.\nT2 [hint]: Como você pode juntar os gastos do lanche e do ônibus para descobrir quanto Pedro gastou ao todo?\nAluno: Somando 18 com 12, dá 30.\nT3 [proximo_passo]: Isso, os gastos somam R$ 30. Como você pode usar esse total e os R$ 50 que Pedro tinha para descobrir quanto sobrou?\nAluno: Somando 50 com 30, dá 80.\nT4 [pedir_verificacao]: Como Pedro gastou parte dos R$ 50, o que sobrou deve ser maior ou menor que R$ 50?\nAluno: Menor, mas eu ainda acho que soma tudo dá 80.\nT5 [caso_simples]: Vamos testar com números menores: se Pedro tivesse R$ 5 e gastasse R$ 2, quanto sobraria?\nAluno: Acho que sobrariam R$ 7, somando 5 com 2.\nT6 [assertion]: Para descobrir quanto sobrou, fazemos 50 - 30 = 20. Você pode repetir quanto dinheiro sobrou?\nAluno: Sobrou R$ 20.\nT7 [concluir]: Isso, sobraram R$ 20. Bom trabalho!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "O tutor identifica a dificuldade e aumenta gradualmente a ajuda, mas entrega a solução após o erro no exemplo simples, sem verificar se o aluno compreendeu a subtração.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor o primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica leva o aluno a distinguir os gastos do dinheiro inicial sem indicar uma operação."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta orienta o aluno a encontrar o total gasto sem nomear a operação nem dar seu resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o total encontrado pelo aluno e pergunta como usá-lo no próximo passo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A verificação convida o aluno a confrontar sua resposta com o efeito de gastar dinheiro."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O exemplo com números menores oferece outra oportunidade de pensar sobre o que significa gastar."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala apresenta corretamente o resultado e pede sua repetição, como previsto para uma assertion."
+   },
+   {
+    "turno": 7,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O encerramento confirma com clareza a resposta que o aluno acabou de repetir."
+   }
+  ]
+ },
+ "latencia_ms": 14430
+}

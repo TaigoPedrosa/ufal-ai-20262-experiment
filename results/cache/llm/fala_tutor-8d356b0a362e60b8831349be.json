@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nTIPO DA FALA: concluir\nPASSO: Alunos que preferem futebol <<250*0.4=100>>\nÚLTIMA FALA DO ALUNO: 'ops, 100'",
+ "saida": {
+  "fala": "Parabéns, você resolveu o problema: 100 alunos preferem futebol!"
+ },
+ "latencia_ms": 5929
+}

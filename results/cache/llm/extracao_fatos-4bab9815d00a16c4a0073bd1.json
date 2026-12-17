@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: o aumento não é 12, né? acho que é 15 reais\nTutor: Pense nisto: valor do aumento. Quanto dá?\nFALA DO ALUNO: '12 reais'",
+ "saida": {
+  "resposta_final": {
+   "valor": 12,
+   "trecho": "12 reais",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 12,
+    "trecho": "o aumento não é 12",
+    "negado": true
+   },
+   {
+    "valor": 15,
+    "trecho": "acho que é 15 reais",
+    "negado": false
+   },
+   {
+    "valor": 12,
+    "trecho": "12 reais",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 4737
+}

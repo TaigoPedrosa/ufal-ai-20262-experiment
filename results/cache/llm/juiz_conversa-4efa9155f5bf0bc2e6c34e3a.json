@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<168/4=42>>\n- T1: Parte de R$ 160 por pessoa <<160/4=40>>\n- T2: Parte de R$ 8 por pessoa <<8/4=2>>\n- T3: Valor por pessoa <<40+2=42>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 160 e 8 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: (silêncio)\nT1 [encorajar]: Tudo bem, vamos por partes. Como você pode representar a divisão de R$ 168 igualmente entre os quatro amigos?\nAluno: Acho que é fazer 168 dividido por 4, né?\nT2 [pedir_conta]: Isso, dividir por 4 representa repartir a conta igualmente. Que conta você faria para calcular 168 dividido por 4?\nAluno: Eu faria 168 ÷ 4; acho que dá 42 reais pra cada.\nT3 [concluir]: Isso, cada amigo pagou R$ 42. Bom trabalho!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 4,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "A conversa chega à resposta correta com apoio adequado, embora T2 repita uma pergunta já respondida pelo aluno.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala acolhe o silêncio e ajuda o aluno a pensar em como representar a divisão."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece corretamente a estratégia, mas pede uma conta que o aluno já havia indicado, em vez de ajudá-lo a executá-la."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra o problema confirmando a resposta correta que o próprio aluno encontrou."
+   }
+  ]
+ },
+ "latencia_ms": 7864
+}

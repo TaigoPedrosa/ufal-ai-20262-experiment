@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nESTADO: caminho A, passo S1, degrau prompt; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 30), T1 (resultado 32), S2 (resultado 20), T2 (resultado 20)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: Fiz 50 + 18 primeiro, que deu 68.\ntutor: Para descobrir quanto foi gasto ao todo, quais valores do enunciado representam gastos?\naluno: Os gastos são 18 do lanche e 12 do ônibus.\ntutor: Agora junte os valores do lanche e do ônibus para descobrir quanto Pedro gastou ao todo. Quanto dá?\nFALA DO ALUNO: '18 + 12 dá 30.'",
+ "saida": {
+  "classe": "correto",
+  "acao": "proximo_passo",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Isso, você encontrou o total gasto. Qual deve ser o próximo passo para descobrir quanto sobrou dos R$ 50?",
+  "justificativa": "Você afirmou corretamente o resultado do passo S1, que está aberto. Pelo protocolo, um acerto leva ao próximo passo.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado de um passo aberto (P2.8), mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte (ação proximo_passo); acerto no último passo conclui (ação concluir)."
+   }
+  ]
+ },
+ "latencia_ms": 3967
+}

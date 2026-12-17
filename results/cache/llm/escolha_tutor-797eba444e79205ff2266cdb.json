@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSO EM FOCO: Alunos que preferem futebol: 250*0.4 = 100 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 250 × 0,4 = 100, então 100 alunos preferem futebol.\nTutor: Como você chegou ao cálculo 250 × 0,4?\nAluno: Transformei 40% em 0,4 e multipliquei pelo total de 250 alunos.\nTutor: Multiplicar pelo número decimal correspondente representa tomar essa parte do total. Como você explicaria, com suas palavras, por que 0,4 representa 40% dos 250 alunos?\nAluno: Porque 40% é 40 de cada 100, então em 250 dá pra multiplicar por 0,4.\nTutor: Vamos testar a mesma ideia com um total menor: se fossem 10 alunos, quantos prefeririam futebol com 40%?\nÚLTIMA FALA DO ALUNO: Seriam 4 alunos, porque 40% de 10 dá 4.\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 5\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, caso_simples, assertion, pedir_justificativa, prompt, caso_simples\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_conta",
+  "justificativa": "Você aplicou corretamente a ideia no caso menor, então vale retomar a conta com o total do problema.",
+  "fala": "Você usou 0,4 para representar 40%. Qual conta faria agora para aplicar essa ideia aos 250 alunos?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3492
+}

@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 60), S2 (resultado 40)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nFALA DO ALUNO: 'São 60 copos por refeição, então 60 vezes 3 dá 180 no dia'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "hint",
+  "diagnostico": "indeterminado",
+  "confianca": 0.94,
+  "fala": "Você identificou o 60, mas chamou esse valor de quantidade por refeição e chegou a 180. Os 3 copos são para cada galinha no dia; como você pode usar esse dado e as 20 galinhas para encontrar o total diário?",
+  "justificativa": "O passo atual pede a ração total do dia, que é 60, e 180 não corresponde ao resultado de um passo aberto. Como o equívoco não se encaixa claramente em uma das lacunas listadas, o diagnóstico é indeterminado; por ser um erro no pump, avanço para hint.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorrreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   },
+   {
+    "secao": "P5.7",
+    "trecho": "Lacuna diagnosticada desce, no grafo curricular, da habilidade do passo para o pré-requisito ligado ao equívoco (agente Curricular do pré-projeto); acerto sobe de volta."
+   }
+  ]
+ },
+ "latencia_ms": 6295
+}

@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nTIPO DA FALA: hint\nPASSO: Páginas em 3/4 do livro <<60*3=180>> (resultado 180, só pode aparecer na assertion)\nÚLTIMA FALA DO ALUNO: 'só fala a resposta'",
+ "saida": {
+  "fala": "Se 1/4 corresponde a 60 páginas, quantos grupos de 60 páginas formam 3/4 do livro?"
+ },
+ "latencia_ms": 6276
+}

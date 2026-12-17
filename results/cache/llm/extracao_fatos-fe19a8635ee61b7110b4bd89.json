@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nCONVERSA RECENTE:\nAluno: Seriam 4, mas com 250 ainda acho que dá 1000.\nTutor: Como você chegou a 1000 ao aplicar a ideia de 40% aos 250 alunos?\nAluno: Fiz 250 vezes 40, sem dividir por 100, por isso deu 1000.\nTutor: Para calcular 40% de 250, faça 250 × 40 ÷ 100 = 100 alunos. Você pode repetir esse cálculo?\nFALA DO ALUNO: '250 vezes 40 dividido por 100 dá 100 alunos.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 100,
+   "trecho": "dá 100 alunos",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 250,
+    "trecho": "250",
+    "negado": false
+   },
+   {
+    "valor": 40,
+    "trecho": "40",
+    "negado": false
+   },
+   {
+    "valor": 100,
+    "trecho": "100",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3958
+}

@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSOS:\n- S1: Preço de um caderno <<35/5=7>>\n- S2: Preço de 8 cadernos <<7*8=56>>\n- T1: Razão entre 8 e 5 cadernos <<8/5=1.6>>\n- T2: Preço de 8 cadernos <<35*1.6=56>>\nCAMINHOS DE SOLUÇÃO:\n- A (preço unitário): S1 → S2\n- B (razão entre as quantidades): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 175\nT1 [hint]: Você combinou 35 e 5, mas esse valor não confere com o preço de um caderno. Que cálculo liga o custo total de R$ 35 aos 5 cadernos para encontrar o preço de apenas um?\nAluno: cada um custa 7 reais\nT2 [proximo_passo]: Isso, cada caderno custa R$ 7. Qual deve ser o próximo passo para descobrir o preço de 8 cadernos?\nAluno: acho que uns 56?\nT3 [concluir]: Isso mesmo, você encontrou o preço de 8 cadernos. Portanto, eles custam R$ 56.",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor conduz o aluno até a resposta com ajuda adequada, embora não explicite a verificação de 7 × 8 na conclusão.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 4,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta orienta a busca do preço unitário sem indicar a operação, mas presume como o aluno obteve 175."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o valor encontrado pelo aluno e pergunta qual é o próximo passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor encerra corretamente, confirmando a resposta do aluno sem revelar um novo resultado."
+   }
+  ]
+ },
+ "latencia_ms": 14438
+}

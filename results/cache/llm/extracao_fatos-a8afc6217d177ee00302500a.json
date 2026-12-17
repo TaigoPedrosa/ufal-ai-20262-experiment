@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nCONVERSA RECENTE:\nAluno: Dá 5 pra cada um.\nTutor: A conta 15 ÷ 5 = 5 não está correta. Você pode refazê-la pensando em repartir 15 igualmente entre cinco amigos?\nAluno: Ah, então cada um fica com 3 dos 15?\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: 'Somando, dá 40 + 3 = 43 reais pra cada um.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 43,
+   "trecho": "Somando, dá 40 + 3 = 43 reais pra cada um.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 40,
+    "trecho": "40 + 3",
+    "negado": false
+   },
+   {
+    "valor": 3,
+    "trecho": "40 + 3",
+    "negado": false
+   },
+   {
+    "valor": 43,
+    "trecho": "43 reais pra cada um",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 40,
+    "operacao": "+",
+    "b": 3,
+    "resultado": 43,
+    "trecho": "Somando, dá 40 + 3 = 43 reais pra cada um."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2680
+}

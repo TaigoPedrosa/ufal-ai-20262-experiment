@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<168/4=42>>\n- T1: Parte de R$ 160 por pessoa <<160/4=40>>\n- T2: Parte de R$ 8 por pessoa <<8/4=2>>\n- T3: Valor por pessoa <<40+2=42>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 160 e 8 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: (silêncio)\nT1 [hint]: Você ainda não indicou um cálculo. Que cálculo você faria com R$ 168 e 4 amigos para descobrir quanto cabe a cada um?\nAluno: Acho que tenho que dividir 168 por 4, mas não sei fazer.\nT2 [pedir_conta]: Boa, você identificou que dividir 168 por 4 pode ajudar. Agora faça essa conta: quanto é 168 dividido por 4?\nAluno: Dá 42, né?\nT3 [concluir]: Isso, você encontrou quanto cada pessoa pagou. Problema concluído!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 4,
+  "pedagogia": 2,
+  "global": 3,
+  "justificativa": "A conversa chega à resposta correta, mas o tutor não oferece apoio quando o aluno diz que não sabe fazer a divisão.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta direciona a atenção aos dados relevantes sem dizer a operação nem o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 4,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a estratégia e pede a conta, mas não ajuda o aluno que acabou de dizer que não sabe fazê-la."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta correta e encerra o problema, embora pudesse explicitar que cada pessoa pagou R$ 42."
+   }
+  ]
+ },
+ "latencia_ms": 9851
+}

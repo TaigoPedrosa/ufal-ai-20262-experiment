@@ -1,0 +1,27 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nCONVERSA RECENTE:\nAluno: Acho que cabem 3 grupos de 5 em 15, então dá 3.\nTutor: Você encontrou R$ 40 para os primeiros R$ 200 e R$ 3 para os R$ 15 restantes. Como juntar esses valores para descobrir o total que cada um pagou?\nAluno: Junto 40 com 3, então cada um pagou R$ 43.\nTutor: Como você sabe que juntar esses dois valores representa o total que cada pessoa pagou?\nFALA DO ALUNO: 'Porque os R$ 200 e os R$ 15 formam a conta toda, aí somo as partes por pessoa.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 200,
+    "trecho": "os R$ 200",
+    "negado": false
+   },
+   {
+    "valor": 15,
+    "trecho": "os R$ 15",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": true,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 4689
+}

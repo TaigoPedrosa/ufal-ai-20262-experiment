@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nESTRATÉGIA SEGUIDA: um quarto e depois três quartos\nPASSO EM CURSO: Páginas em 3/4 do livro: 60*3 = 180 (este resultado só pode aparecer em resposta_dada)\nCONVERSA ATÉ AQUI:\nAluno: professor, vai ter jogo do CSA hoje?\nTutor: Vamos voltar ao problema. Páginas em 1/4 do livro: quanto dá?\nAluno: 60\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nÚLTIMA FALA DO ALUNO: só fala a resposta\nAVALIAÇÃO DO SISTEMA: pede a resposta; equívoco: indeterminado\nTIPO DA FALA: dica",
+ "saida": {
+  "fala": "Se cada quarto tem 60 páginas, quantas páginas correspondem a três quartos?"
+ },
+ "latencia_ms": 9328
+}

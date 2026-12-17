@@ -1,0 +1,31 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nCONVERSA RECENTE:\nAluno: Fica R$ 220, mas aí tira 10% e volta pra R$ 200, né?\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Tirar 10%, que dá 20, então fica R$ 200.\nTutor: Confira sua ideia pela operação inversa: se R$ 20 fossem 10% do preço novo, qual seria esse preço inteiro?\nFALA DO ALUNO: 'Seria R$ 200, então ainda acho que volta pra 200.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 200,
+   "trecho": "ainda acho que volta pra 200",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 200,
+    "trecho": "Seria R$ 200",
+    "negado": false
+   },
+   {
+    "valor": 200,
+    "trecho": "volta pra 200",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 2123
+}

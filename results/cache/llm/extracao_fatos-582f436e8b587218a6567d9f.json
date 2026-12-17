@@ -1,0 +1,56 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nCONVERSA RECENTE:\nAluno: Também dá 20 reais, então volta pra R$ 200.\nTutor: Agora os 10% são calculados sobre o preço novo. Qual valor deve servir de base para encontrar esses 10%?\nAluno: Ué, não entendi… não é 200 que serve de base?\nTutor: Para calcular o desconto, use como base o preço depois do aumento, R$ 220. Quanto é 10% desse valor?\nFALA DO ALUNO: '10% de 220 é 22, então o preço fica 198 reais.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 198,
+   "trecho": "o preço fica 198 reais",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 10,
+    "trecho": "10%",
+    "negado": false
+   },
+   {
+    "valor": 220,
+    "trecho": "220",
+    "negado": false
+   },
+   {
+    "valor": 22,
+    "trecho": "22",
+    "negado": false
+   },
+   {
+    "valor": 198,
+    "trecho": "198 reais",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 220,
+    "operacao": "*",
+    "b": 0.1,
+    "resultado": 22,
+    "trecho": "10% de 220 é 22"
+   },
+   {
+    "a": 220,
+    "operacao": "-",
+    "b": 22,
+    "resultado": 198,
+    "trecho": "o preço fica 198 reais"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 4239
+}

@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Alunos que preferem futebol: 250*0.4=100 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Alunos que preferem futebol: 250*0.4 = 100 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Transformei 40% em 0,4 e multipliquei pelo total de 250 alunos.\nTutor: Multiplicar pelo número decimal correspondente representa tomar essa parte do total. Como você explicaria, com suas palavras, por que 0,4 representa 40% dos 250 alunos?\nAluno: Porque 40% é 40 de cada 100, então em 250 dá pra multiplicar por 0,4.\nTutor: Vamos testar a mesma ideia com um total menor: se fossem 10 alunos, quantos prefeririam futebol com 40%?\nAluno: Seriam 4 alunos, porque 40% de 10 dá 4.\nTutor: Você usou 0,4 para representar 40%. Qual conta faria agora para aplicar essa ideia aos 250 alunos?\nÚLTIMA FALA DO ALUNO: 250 × 0,4 = 100, então 100 alunos preferem futebol.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 5\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, caso_simples, assertion, pedir_justificativa, prompt, caso_simples, pedir_conta\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "O aluno acertou o cálculo e explicou a ideia de porcentagem usando um caso simples.",
+  "fala": "Isso, 100 alunos preferem futebol. O que você aprendeu sobre calcular uma porcentagem de um total?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 1533
+}

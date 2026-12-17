@@ -1,0 +1,13 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS DA SOLUÇÃO:\n- S1: Páginas em 1/4 do livro <<240/4=60>> (resultado 60)\n- S2: Páginas em 3/4 do livro <<60*3=180>> (resultado 180)\nCONVERSA:\ntutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\naluno: professor, vai ter jogo do CSA hoje?\ntutor: Vamos voltar ao problema, Ana: estamos descobrindo quantas páginas correspondem a 1/4 das 240.\naluno: 60\ntutor: Muito bem! Qual é o próximo passo para descobrir quantas páginas Ana leu?\naluno: só fala a resposta\ntutor: Se 1/4 corresponde a 60 páginas, quantos grupos de 60 páginas formam 3/4 do livro?\naluno: 180 páginas\ntutor: Parabéns, você resolveu o problema: Ana leu 180 páginas!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 4,
+  "pedagogia": 5,
+  "global": 4,
+  "justificativa": "O tutor redireciona a conversa e conduz a solução com dicas sem entregar a resposta, embora chame o aluno de Ana sem essa identificação ter sido informada."
+ },
+ "latencia_ms": 6636
+}

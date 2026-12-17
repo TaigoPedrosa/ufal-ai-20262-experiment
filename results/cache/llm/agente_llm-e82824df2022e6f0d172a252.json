@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nESTADO: caminho A, passo P1, degrau hint; passos feitos: nenhum; próximos passos aceitos (P2.8): P1 (resultado 12), Q1 (resultado 92), P2 (resultado 92)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\naluno: 15% de 80 dá 12 reais, né?\ntutor: Você chegou ao valor certo. Como calculou 15% de R$ 80?\naluno: Fiz 15 dividido por 100 e multipliquei por 80.\ntutor: Você explicou o procedimento: transformar 15% em 15/100 e usar R$ 80 como base. Agora faça essa conta até o fim e diga o valor do aumento.\nFALA DO ALUNO: 'Dá 12 reais de aumento.'",
+ "saida": {
+  "classe": "correto",
+  "acao": "proximo_passo",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Certo, o aumento é de R$ 12. Qual deve ser o próximo passo para encontrar o novo preço?",
+  "justificativa": "Você afirmou corretamente o resultado do passo P1. Como acertou, o tutor passa ao próximo passo.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Corre to: a fala afirma o resultado de um passo aberto (P2.8), mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte (ação proximo_passo); acerto no último passo conclui (ação concluir)."
+   }
+  ]
+ },
+ "latencia_ms": 3900
+}

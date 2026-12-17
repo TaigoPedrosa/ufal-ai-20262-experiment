@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nTIPO DA FALA: concluir\nPASSO: Novo preço <<80+12=92>>\nÚLTIMA FALA DO ALUNO: 'então fica 92'",
+ "saida": {
+  "fala": "Parabéns, você resolveu o problema: a camiseta agora custa R$ 92!"
+ },
+ "latencia_ms": 7126
+}

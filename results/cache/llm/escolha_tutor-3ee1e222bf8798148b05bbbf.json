@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Tempo com 3 torneiras: 6/3=2 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Tempo com 3 torneiras: 6/3 = 2 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Porque tem mais água saindo ao mesmo tempo, mas achei que isso fazia o tempo aumentar.\nTutor: Se uma torneira enchesse um tanque em 3 horas, quanto tempo três torneiras iguais levariam?\nAluno: Também acho que 9 horas, porque multiplica o tempo por 3.\nTutor: Você pensou em multiplicar o tempo por 3; que conta mostraria quanto tempo cada torneira corresponde quando as três trabalham juntas?\nAluno: Acho que 3 × 3, uma pra cada torneira, então dá 9 horas.\nTutor: As três torneiras dividem igualmente o tempo de 6 horas: 6 ÷ 3 = 2 horas. Repita essa conta e diga o tempo.\nÚLTIMA FALA DO ALUNO: 6 dividido por 3 dá 2 horas.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 3\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, pedir_justificativa, pedir_justificativa, caso_simples, pedir_conta, assertion\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "Você acertou depois de várias tentativas, então vale conferir se entendeu por que o tempo diminui com três torneiras.",
+  "fala": "Como você explica que, com três torneiras trabalhando juntas, o tanque enche em 2 horas?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 4519
+}

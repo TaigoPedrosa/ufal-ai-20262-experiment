@@ -1,0 +1,68 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nCONVERSA RECENTE:\nAluno: Junto 40 com 3, então cada um pagou R$ 43.\nTutor: Como você sabe que juntar esses dois valores representa o total que cada pessoa pagou?\nAluno: Porque os R$ 200 e os R$ 15 formam a conta toda, aí somo as partes por pessoa.\nTutor: Vamos conferir essa ideia com números menores: se 2 amigos dividissem R$ 10, separados em R$ 6 e R$ 4, quanto caberia a cada um?\nFALA DO ALUNO: 'R$ 3 dos 6 e R$ 2 dos 4, então cada um pagaria R$ 5.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 5,
+   "trecho": "então cada um pagaria R$ 5",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 3,
+    "trecho": "R$ 3",
+    "negado": false
+   },
+   {
+    "valor": 6,
+    "trecho": "dos 6",
+    "negado": false
+   },
+   {
+    "valor": 2,
+    "trecho": "R$ 2",
+    "negado": false
+   },
+   {
+    "valor": 4,
+    "trecho": "dos 4",
+    "negado": false
+   },
+   {
+    "valor": 5,
+    "trecho": "R$ 5",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 6,
+    "operacao": "/",
+    "b": 2,
+    "resultado": 3,
+    "trecho": "R$ 3 dos 6"
+   },
+   {
+    "a": 4,
+    "operacao": "/",
+    "b": 2,
+    "resultado": 2,
+    "trecho": "R$ 2 dos 4"
+   },
+   {
+    "a": 3,
+    "operacao": "+",
+    "b": 2,
+    "resultado": 5,
+    "trecho": "então cada um pagaria R$ 5"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3671
+}

@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nESTRATÉGIA SEGUIDA: preço unitário\nPASSO EM CURSO: Preço de 8 cadernos: 7*8\nCONVERSA ATÉ AQUI:\nAluno: 175\nTutor: Pense nisto: preço de um caderno. Quanto dá?\nAluno: cada um custa 7 reais\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nÚLTIMA FALA DO ALUNO: acho que uns 56?\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum\nTIPO DA FALA: concluir",
+ "saida": {
+  "fala": "Isso, 8 cadernos custam R$ 56. Muito bem!"
+ },
+ "latencia_ms": 6350
+}

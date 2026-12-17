@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSO EM FOCO: Quanto sobrou: 50-30 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Menor, mas eu ainda não entendi por que não soma.\nTutor: Se Pedro tivesse R$ 5 e gastasse R$ 2 no lanche e R$ 1 no ônibus, quanto sobraria?\nAluno: Eu somaria tudo também: 5 + 2 + 1 = 8.\nTutor: Como você decidiu que juntar os três valores mostraria quanto sobrou?\nAluno: Porque ainda tô pensando em juntar todos os números, mesmo sabendo que gastar diminui o dinheiro.\nTutor: Entendi que você está pensando em juntar os valores. Qual seria a primeira conta que faria para representar o dinheiro que Pedro tinha e os gastos?\nÚLTIMA FALA DO ALUNO: Eu faria 50 + 18 + 12, juntando tudo.\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 2\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa, hint, caso_simples, pedir_justificativa, pedir_conta\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "Você propôs somar, mas ainda não explicou como essa conta representa o dinheiro que sobrou.",
+  "fala": "Como juntar o dinheiro que Pedro tinha aos valores que gastou mostraria quanto sobrou?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2532
+}

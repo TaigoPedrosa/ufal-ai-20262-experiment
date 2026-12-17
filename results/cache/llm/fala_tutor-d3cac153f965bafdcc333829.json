@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nESTRATÉGIA SEGUIDA: litros e depois custo\nPASSO EM CURSO: Custo da viagem: 15*6 = 90 (este resultado só pode aparecer em resposta_dada)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: quinze litros\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum\nTIPO DA FALA: proximo_passo",
+ "saida": {
+  "fala": "Isso, são 15 litros. Agora, quanto custa a viagem se cada litro custa R$ 6?"
+ },
+ "latencia_ms": 9248
+}

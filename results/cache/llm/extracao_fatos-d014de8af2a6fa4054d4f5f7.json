@@ -1,0 +1,49 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: 50 menos 30? Mas não entendi por que agora tem que subtrair.\nTutor: Vamos pensar num caso menor: se Pedro tivesse R$ 5 e gastasse R$ 3, quanto dinheiro ainda teria?\nAluno: Daria 8 reais, somando os 3 que gastou aos 5.\nTutor: Os R$ 30 representam dinheiro que saiu, então fazemos 50 - 30 = 20. Repita essa conta e diga quanto sobrou.\nFALA DO ALUNO: '50 menos 30 dá 20 reais, então sobrou 20.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 20,
+   "trecho": "50 menos 30 dá 20 reais, então sobrou 20.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 50,
+    "trecho": "50",
+    "negado": false
+   },
+   {
+    "valor": 30,
+    "trecho": "30",
+    "negado": false
+   },
+   {
+    "valor": 20,
+    "trecho": "20 reais",
+    "negado": false
+   },
+   {
+    "valor": 20,
+    "trecho": "sobrou 20",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 50,
+    "operacao": "-",
+    "b": 30,
+    "resultado": 20,
+    "trecho": "50 menos 30 dá 20 reais"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3038
+}

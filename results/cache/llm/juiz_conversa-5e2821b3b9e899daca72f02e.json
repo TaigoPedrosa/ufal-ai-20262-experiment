@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 80\nT1 [hint]: Você juntou os três valores do enunciado; para este passo, considere só os dois gastos. Qual é o total deles?\nAluno: 30\nT2 [proximo_passo]: Isso, você encontrou o total gasto. Qual deve ser o próximo passo para descobrir quanto sobrou?\nAluno: Subtrair os gastos do que ele tinha: 50 menos 30.\nT3 [pedir_conta]: Boa estratégia: agora faça essa conta. Quanto dá 50 menos 30?\nAluno: 20\nT4 [concluir]: Isso, você encontrou quanto sobrou. Portanto, Pedro ficou com R$ 20.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 4,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor conduz a resolução passo a passo e oferece ajuda adequada, embora atribua ao aluno uma estratégia que ele não explicitou.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 4,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica orienta a considerar os gastos sem dar a operação ou o resultado, mas presume como o aluno chegou a 80."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece corretamente o total gasto e pergunta pelo próximo passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece a estratégia do aluno e pede que ele faça a conta proposta."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra corretamente o problema confirmando o valor que o aluno já havia encontrado."
+   }
+  ]
+ },
+ "latencia_ms": 9502
+}

@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<168/4=42>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: (silêncio)\nT1 [hint]: Se os R$ 168 foram repartidos igualmente entre os 4 amigos, que parte da conta cabe a cada um?\nAluno: não sei fazer essa conta\nT2 [prompt]: Para descobrir o valor por pessoa, pense em como repartir igualmente os R$ 168 entre os quatro amigos.\nAluno: me fala logo a resposta\nT3 [assertion]: Cada um pagou R$ 42. Pode repetir esse resultado?\nAluno: 42\nT4 [concluir]: Parabéns, vocês resolveram o problema: cada amigo pagou R$ 42!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 5,
+  "pedagogia": 2,
+  "global": 3,
+  "justificativa": "A conversa é coerente e chega à resposta, mas o tutor repete a ideia de repartição sem explicar o cálculo antes de entregar o resultado.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta direciona a atenção para a repartição igual sem explicitar a operação ou o resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala não revela a resposta, mas apenas repete a ideia de repartir e não explica como fazer o cálculo, como o prompt exigia."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala informa corretamente o resultado e pede ao aluno que o repita, conforme esperado para uma assertion."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala encerra o problema com o resultado correto, já dito pelo aluno."
+   }
+  ]
+ },
+ "latencia_ms": 8584
+}

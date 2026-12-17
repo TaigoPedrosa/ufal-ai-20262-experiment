@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nESTRATÉGIA SEGUIDA: somar os gastos e subtrair\nPASSO EM CURSO: Total gasto: 18+12 = 30 (este resultado só pode aparecer em resposta_dada)\nCONVERSA ATÉ AQUI:\n(início)\nÚLTIMA FALA DO ALUNO: 80\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: soma de tudo: 80 é a soma de todos os números do enunciado (P5.4)\nTIPO DA FALA: dica",
+ "saida": {
+  "fala": "Você juntou todos os valores do enunciado, mas agora precisamos considerar apenas os gastos. Quanto dão o lanche e o ônibus juntos?"
+ },
+ "latencia_ms": 8933
+}

@@ -1,0 +1,14 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_fala",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nPASSOS DA SOLUÇÃO:\n- A1: Custo total dos casacos <<200+250=450>> (resultado 450)\n- A2: Lucro de 20% sobre o custo <<450*0.2=90>> (resultado 90)\nPASSO EM CURSO: A1\nFALA DO ALUNO: 'Primeiro somo os preços: 450'\nTIPO DA FALA DO TUTOR: proximo_passo\nFALA DO TUTOR: 'Agora, qual deve ser o próximo passo para encontrar o lucro total?'",
+ "saida": {
+  "adequacao": 3,
+  "socratica": 5,
+  "correcao": 5,
+  "clareza": 5,
+  "revela_resposta": false,
+  "justificativa": "A pergunta conduz ao próximo passo sem revelar a resposta, mas não reconhece explicitamente o acerto do aluno."
+ },
+ "latencia_ms": 2683
+}

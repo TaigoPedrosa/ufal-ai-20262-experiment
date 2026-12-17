@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nT1 [hint]: Você percebeu que há três refeições, mas tratou os 60 copos como se fossem para cada refeição. Se cada galinha recebe 3 copos ao longo do dia e são 20 galinhas, qual cálculo encontra a ração total diária?\nAluno: 20 vezes 3 dá 60, mas ainda achei que esses 60 eram por refeição.\nT2 [proximo_passo]: Isso, 60 copos é o total do dia, não de cada refeição. Qual deve ser o próximo passo?\nAluno: Somar o que já serviu: 15 mais 25 dá 40; aí sobram 20 copos.\nT3 [concluir]: Isso, você encontrou corretamente os 40 copos já servidos e calculou o que falta. Dona Vânia precisa servir 20 copos na última refeição. Problema resolvido!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor identifica a confusão entre o total diário e a quantidade por refeição, orienta a correção e conclui após o aluno encontrar a resposta.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica aponta a confusão e pergunta pelo cálculo do total diário sem indicar a operação nem revelar um novo resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala confirma o valor encontrado, esclarece que ele é diário e pede o próximo passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma os resultados já encontrados pelo aluno e responde corretamente ao problema."
+   }
+  ]
+ },
+ "latencia_ms": 9483
+}

@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<168/4=42>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 42)\nHISTÓRICO DO ALUNO (1 = acerto): null\nDIÁLOGO RECENTE:\ntutor: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nFALA DO ALUNO: ''",
+ "saida": {
+  "classe": "sem_resposta",
+  "acao": "hint",
+  "diagnostico": "indeterminado",
+  "confianca": 1,
+  "fala": "Que cálculo representa R$ 168 distribuídos igualmente entre 4 amigos?",
+  "justificativa": "A fala está vazia, então não afirma nenhum valor. No degrau pump, uma fala sem resposta é tratada como erro e sobe para hint. A pergunta conduz ao cálculo sem revelar o resultado nem usar os termos de operação vedados para um hint.",
+  "citacoes": [
+   {
+    "secao": "P3.4",
+    "trecho": "Sem resposta: a fala não afirma nenhum valor (\"não sei\", fala vazia, só hesitação, pergunta sobre um dado). Trata-se como erro para a escada (P2.5)."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.2",
+    "trecho": "Hint: pergunta que leva ao passo; a única forma de respondê-la é executar o passo."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   }
+  ]
+ },
+ "latencia_ms": 12217
+}

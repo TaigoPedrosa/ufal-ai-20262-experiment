@@ -1,0 +1,26 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: Menor, mas eu ainda acho que soma tudo dá 80.\nTutor: Vamos testar com números menores: se Pedro tivesse R$ 5 e gastasse R$ 2, quanto sobraria?\nAluno: Acho que sobrariam R$ 7, somando 5 com 2.\nTutor: Para descobrir quanto sobrou, fazemos 50 - 30 = 20. Você pode repetir quanto dinheiro sobrou?\nFALA DO ALUNO: 'Sobrou R$ 20.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 20,
+   "trecho": "R$ 20",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 20,
+    "trecho": "R$ 20",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 1959
+}

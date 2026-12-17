@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<168/4=42>>\n- T1: Parte de R$ 160 por pessoa <<160/4=40>>\n- T2: Parte de R$ 8 por pessoa <<8/4=2>>\n- T3: Valor por pessoa <<40+2=42>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 160 e 8 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: (silêncio)\nT1 [hint]: Pense nisto: valor por pessoa. Quanto dá?\nAluno: não sei fazer essa conta\nT2 [prompt]: Você precisa dividir 168 por 4. Quanto dá?\nAluno: me fala logo a resposta\nT3 [assertion]: Valor por pessoa: 168 / 4 = 42. Pode repetir esse valor?\nAluno: 42\nT4 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 5,
+  "pedagogia": 2,
+  "global": 3,
+  "justificativa": "A conversa chega ao resultado correto, mas a dica não orienta o raciocínio e o prompt não explica como fazer a divisão antes de o tutor dar a resposta.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo com clareza."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "A pergunta não entrega a operação nem o resultado, mas apenas repete o que o problema pede, sem orientar o passo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala indica corretamente a operação sem dar o resultado, mas não explica como fazer o cálculo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A assertion apresenta o resultado correto e pede que o aluno o repita, conforme esperado."
+   },
+   {
+    "turno": 4,
+    "adequacao": 3,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala encerra a conversa, mas poderia explicitar que cada amigo pagou R$ 42."
+   }
+  ]
+ },
+ "latencia_ms": 12443
+}

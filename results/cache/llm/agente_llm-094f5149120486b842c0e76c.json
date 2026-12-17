@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<215/5=43>>\n- T1: Parte de R$ 200 por pessoa <<200/5=40>>\n- T2: Parte de R$ 15 por pessoa <<15/5=3>>\n- T3: Valor por pessoa <<40+3=43>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 200 e 15 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nESTADO: caminho B, passo T2, degrau pump; passos feitos: T1; próximos passos aceitos (P2.8): T2 (resultado 3), S1 (resultado 43), T3 (resultado 43)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: Divido 200 por 5 e 15 por 5.\ntutor: Boa estratégia. Que valor você encontra ao dividir 200 por 5?\naluno: 40\ntutor: Isso, 200 dividido por 5 dá 40. Agora, quanto dá 15 dividido por 5?\nFALA DO ALUNO: 'Dá 5, acho.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "hint",
+  "diagnostico": "indeterminado",
+  "confianca": 0.98,
+  "fala": "Você reconheceu que os R$ 15 devem ser repartidos entre os cinco amigos, mas 5 parece indicar quantos amigos há, não quanto cada um paga. Se R$ 15 forem repartidos igualmente entre cinco, quanto cabe a cada pessoa?",
+  "justificativa": "O passo T2 está aberto e seu resultado é 3, portanto a afirmação 5 está incorreta. Como é um erro no degrau pump, avanço para hint; não há informação suficiente para identificar a origem específica do erro.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   }
+  ]
+ },
+ "latencia_ms": 5249
+}

@@ -1,0 +1,27 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nCONVERSA RECENTE:\nAluno: 175\nTutor: Se 5 cadernos juntos custam R$ 35, como você descobriria o preço de apenas 1?\nAluno: Eu multipliquei 35 por 5, então dá 175.\nTutor: Para descobrir o preço de um caderno, imagine repartir os R$ 35 igualmente entre os 5 cadernos. Que conta representa essa partilha?\nFALA DO ALUNO: 'Acho que é 35 dividido por 5, né?'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 35,
+    "trecho": "35",
+    "negado": false
+   },
+   {
+    "valor": 5,
+    "trecho": "5",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": true,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 2114
+}

@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nCONVERSA RECENTE:\nAluno: Seriam 60 páginas em cada parte, né?\nTutor: Isso, são 60 páginas em cada parte. Como você descobriria quantas páginas há em 3 partes?\nAluno: Eu multiplicaria 60 por 3, mas fico meio confuso com essa conta.\nTutor: A ideia de usar 60 páginas por parte faz sentido. Que conta você escreveria para calcular as páginas de 3 partes?\nFALA DO ALUNO: 'Eu escreveria 60 vezes 3, que dá 180 páginas.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 180,
+   "trecho": "60 vezes 3, que dá 180 páginas",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 60,
+    "trecho": "60",
+    "negado": false
+   },
+   {
+    "valor": 3,
+    "trecho": "3",
+    "negado": false
+   },
+   {
+    "valor": 180,
+    "trecho": "180",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 60,
+    "operacao": "*",
+    "b": 3,
+    "resultado": 180,
+    "trecho": "60 vezes 3, que dá 180 páginas"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2025
+}

@@ -1,0 +1,78 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSOS:\n- S1: Valor do aumento <<200*0.1=20>>\n- S2: Preço após o aumento <<200+20=220>>\n- S3: Valor do desconto <<220*0.1=22>>\n- S4: Preço final <<220-22=198>>\n- Q1: Preço após o aumento (fator 1,1) <<200*1.1=220>>\n- Q2: Preço final (fator 0,9) <<220*0.9=198>>\nCAMINHOS DE SOLUÇÃO:\n- A (aumento e desconto em reais): S1 → S2 → S3 → S4\n- B (fatores multiplicativos): Q1 → Q2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: volta pra 200, né? sobe 10 e desce 10\nT1 [hint]: Você percebeu que os percentuais têm o mesmo tamanho, mas cada um é calculado sobre um preço diferente. Sobre qual valor você deve calcular os 10% do aumento?\nAluno: 22\nT2 [prompt]: Você encontrou 22, que corresponde ao valor do desconto numa etapa posterior. Neste passo, calcule 10% do preço inicial de R$ 200; quanto dá?\nAluno: 20\nT3 [proximo_passo]: Isso, você encontrou o valor do aumento. Qual deve ser o próximo passo?\nAluno: 220\nT4 [proximo_passo]: Isso mesmo, o preço após o aumento é R$ 220. Qual deve ser o próximo passo?\nAluno: 22\nT5 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: 198\nT6 [concluir]: Isso mesmo: o preço final é R$ 198.",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 4,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "A conversa chega à resposta em etapas, mas T2 antecipa o valor do desconto e oferece pouca explicação sobre como calcular o aumento.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem entregar o caminho."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica corrige a intuição do aluno e pergunta pela base do aumento sem informar o resultado nem a operação."
+   },
+   {
+    "turno": 2,
+    "adequacao": 3,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": true,
+    "justificativa": "A fala retoma o cálculo do aumento, mas não explica como fazê-lo e revela que 22 é o desconto, embora o aluno ainda não tenha encontrado esse resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala reconhece corretamente o valor do aumento e pergunta pelo próximo passo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala confirma o preço encontrado pelo aluno e o convida a prosseguir."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala valida o desconto correto e pede que o aluno determine o próximo passo."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma claramente o preço final que o próprio aluno encontrou."
+   }
+  ]
+ },
+ "latencia_ms": 25312
+}

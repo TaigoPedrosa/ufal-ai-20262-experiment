@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: Pense nisto: tempo com 3 torneiras. Quanto dá?\nAluno: 18 horas\nT2 [prompt]: Você precisa dividir 6 por 3. Quanto dá?\nAluno: 2 horas\nT3 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 3,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O tutor chega à resposta sem revelá-la, mas ignora a dúvida sobre o tamanho do tanque e oferece uma dica que pouco orienta o raciocínio.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo de forma clara."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "A pergunta não responde à dúvida sobre o tamanho do tanque nem oferece uma pista útil para o próximo passo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 4,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Indica o cálculo sem dar o resultado, mas não explica por que dividir corrige a resposta anterior."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra a conversa confirmando que o aluno resolveu corretamente o problema."
+   }
+  ]
+ },
+ "latencia_ms": 8142
+}

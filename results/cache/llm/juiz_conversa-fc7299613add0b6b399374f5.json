@@ -1,0 +1,55 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [responder_duvida]: Você não precisa saber o volume do tanque, pois a torneira e o tanque são os mesmos; basta considerar quantas torneiras iguais trabalham juntas. Qual deve ser o próximo passo?\nAluno: 18 horas\nT2 [prompt]: Você multiplicou 6 por 3, como se mais torneiras aumentassem o tempo. Como as torneiras trabalham juntas no mesmo tanque, calcule o tempo dividindo 6 por 3; quanto dá?\nAluno: 2 horas\nT3 [concluir]: Isso mesmo, você encontrou que as 3 torneiras enchem o tanque em 2 horas. Problema concluído!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor esclarece a dúvida, ajuda após o erro sem entregar o resultado e conclui depois do acerto.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor responde corretamente à dúvida sobre o volume e devolve a iniciativa ao aluno."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 4,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A fala orienta o cálculo sem dar o resultado, embora suponha que o aluno multiplicou, sem que ele tenha mostrado a conta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta correta do aluno e encerra o problema."
+   }
+  ]
+ },
+ "latencia_ms": 9491
+}

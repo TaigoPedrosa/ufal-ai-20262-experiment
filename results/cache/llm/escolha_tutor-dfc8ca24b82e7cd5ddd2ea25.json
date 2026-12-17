@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSO EM FOCO: Valor por pessoa: 168/4 = 42 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: (silêncio)\nTutor: Tudo bem, vamos por partes. Como você pode representar a divisão de R$ 168 igualmente entre os quatro amigos?\nÚLTIMA FALA DO ALUNO: Acho que é fazer 168 dividido por 4, né?\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 1\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_conta",
+  "justificativa": "O aluno identificou a divisão correta, então vale pedir que ele tente fazer essa conta.",
+  "fala": "Isso, dividir por 4 representa repartir a conta igualmente. Que conta você faria para calcular 168 dividido por 4?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3721
+}

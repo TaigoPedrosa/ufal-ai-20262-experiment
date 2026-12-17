@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSO EM FOCO: Páginas em 1/4 do livro: 240/4 = 60 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: professor, vai ter jogo do CSA hoje?\nTutor: Vamos voltar ao problema do livro: que informação você pode usar para descobrir quantas páginas Ana leu?\nÚLTIMA FALA DO ALUNO: Tem 240 páginas e ela leu 3/4, mas não sei como usar isso.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: resultado intermediário: nenhuma regra de equívoco casa com o valor; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES LIBERADAS: hint, pedir_justificativa, pedir_verificacao, encorajar",
+ "saida": {
+  "intencao": "hint",
+  "justificativa": "A aluna sabe os dados, mas precisa relacionar o denominador 4 às partes iguais antes de avançar.",
+  "fala": "O 4 indica em quantas partes iguais o livro foi dividido; que parte você precisa descobrir primeiro para usar os 3/4?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3875
+}

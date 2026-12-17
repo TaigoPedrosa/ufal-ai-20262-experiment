@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO EM FOCO: Valor do aumento: 80*0.15 = 12 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: o aumento não é 12, né? acho que é 15 reais\nTutor: Se 15% significa 15 de cada 100, como você pode relacionar essa parte ao preço de R$ 80?\nÚLTIMA FALA DO ALUNO: Acho que são R$ 15 mesmo, porque o aumento é de 15%.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: porcentagem sem base: 15 trata a porcentagem como número absoluto (P5.2); tentativas neste passo: 1\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES JÁ USADAS NESTE PASSO: hint\nINTENÇÕES LIBERADAS: prompt, caso_simples, retomar_prerequisito",
+ "saida": {
+  "intencao": "prompt",
+  "justificativa": "Você repetiu a ideia de tratar 15% como R$ 15, então uma explicação mais explícita pode ajudar a relacionar a porcentagem ao preço.",
+  "fala": "Para encontrar 15% de R$ 80, imagine dividir o preço em 100 partes iguais e considerar 15 delas. Como você calcularia esse valor?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 4811
+}

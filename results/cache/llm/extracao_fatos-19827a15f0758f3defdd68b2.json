@@ -1,0 +1,34 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: Pensei que 15% quer dizer 15 reais, não fiz relação com os 80.\nTutor: 15% significa 15 de cada 100 do preço, não R$ 15 fixos. Como você pode relacionar esses 15 de cada 100 aos R$ 80?\nAluno: Não sei direito... faço 15 dividido por 100 e depois multiplico por 80?\nTutor: Essa estratégia faz sentido. Quanto dá 15 dividido por 100?\nFALA DO ALUNO: 'Dá 0,15, né?'",
+ "saida": {
+  "resposta_final": {
+   "valor": 0.15,
+   "trecho": "Dá 0,15, né?",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 0.15,
+    "trecho": "Dá 0,15, né?",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 15,
+    "operacao": "/",
+    "b": 100,
+    "resultado": 0.15,
+    "trecho": "Dá 0,15, né?"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 2854
+}

@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [pump]: Você chegou a 1000. Confira esse valor: ele pode ser maior do que os 250 alunos pesquisados? Qual deve ser o próximo passo?\nAluno: Então não sei, mas eu tinha feito 250 vezes 40.\nT2 [hint]: Você identificou que usou 250 e 40, mas ainda não disse um resultado. Como pode escrever 40% em forma decimal para usar essa taxa com os 250 alunos?\nAluno: 40% é 0,4, então faço 250 vezes 0,4, que dá 100.\nT3 [concluir]: Isso mesmo: você representou 40% como 0,4 e aplicou essa taxa aos 250 alunos. Portanto, 100 alunos preferem futebol.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 4,
+  "pedagogia": 5,
+  "global": 4,
+  "justificativa": "O tutor conduz o aluno da resposta impossível à solução correta, embora afirme equivocadamente que ele ainda não havia dado um resultado.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor o primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Pede o próximo passo e questiona a plausibilidade de 1000, embora ofereça uma orientação mais específica que um pump genérico."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 3,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta sugere converter a porcentagem sem dar o resultado, mas afirma incorretamente que o aluno ainda não havia dito um resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma o cálculo apresentado pelo aluno e encerra corretamente o problema."
+   }
+  ]
+ },
+ "latencia_ms": 8796
+}

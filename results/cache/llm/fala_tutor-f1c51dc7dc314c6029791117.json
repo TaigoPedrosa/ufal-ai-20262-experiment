@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nESTRATÉGIA SEGUIDA: somar os custos e tirar 20%\nPASSO EM CURSO: Lucro de 20% sobre o custo: 450*0.2\nCONVERSA ATÉ AQUI:\nAluno: Primeiro somo os preços: 450\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nÚLTIMA FALA DO ALUNO: 20% de 450 dá 90\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum\nTIPO DA FALA: concluir",
+ "saida": {
+  "fala": "Isso, o lucro total foi de R$ 90. Muito bem!"
+ },
+ "latencia_ms": 6902
+}

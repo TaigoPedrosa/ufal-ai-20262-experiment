@@ -1,0 +1,55 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nPASSOS:\n- A1: Custo total dos casacos <<200+250=450>>\n- A2: Lucro de 20% sobre o custo <<450*0.2=90>>\n- B1: Lucro do casaco de R$ 200 <<200*0.2=40>>\n- B2: Lucro do casaco de R$ 250 <<250*0.2=50>>\n- B3: Lucro total <<40+50=90>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os custos e tirar 20%): A1 → A2\n- B (lucro de cada casaco e somar): B1 → B2 → B3\n- C (lucro de cada casaco, na outra ordem, e somar): B2 → B1 → B3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: Primeiro somo os preços: 450\nT1 [proximo_passo]: Certo, você somou os preços e encontrou o custo total. Qual deve ser o próximo passo para calcular o lucro?\nAluno: Acho que calculo 20% de 450, mas não sei bem como fazer.\nT2 [pedir_conta]: Você identificou que precisa encontrar 20% de 450. Faça essa conta e me diga o resultado.\nAluno: 20% de 450 dá 90, né?\nT3 [concluir]: Isso mesmo, você calculou corretamente o lucro total. Problema concluído!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "O tutor segue corretamente o caminho do aluno até a solução, mas não oferece apoio suficiente quando ele diz que não sabe calcular a porcentagem.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece corretamente a soma e pergunta pelo próximo passo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 4,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "Embora reconheça a estratégia e peça a conta, o tutor não apoia a dificuldade que o aluno acabou de expressar."
+   },
+   {
+    "turno": 3,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o resultado correto e encerra, embora pudesse explicitar que o lucro total é de R$ 90."
+   }
+  ]
+ },
+ "latencia_ms": 9105
+}

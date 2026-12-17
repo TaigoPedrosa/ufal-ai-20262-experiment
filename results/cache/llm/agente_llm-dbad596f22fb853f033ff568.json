@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nPASSOS:\n- S1: Total de alunos <<3*32=96>>\n- S2: Total de cadernos <<96*2=192>>\n- T1: Cadernos por turma <<32*2=64>>\n- T2: Total de cadernos <<64*3=192>>\nCAMINHOS DE SOLUÇÃO:\n- A (alunos e depois cadernos): S1 → S2\n- B (cadernos por turma e depois turmas): T1 → T2\nESTADO: caminho A, passo S2, degrau pump; passos feitos: S1; próximos passos aceitos (P2.8): S2 (resultado 192), T1 (resultado 64), T2 (resultado 192)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 1, 0]\nDIÁLOGO RECENTE:\naluno: são 96 alunos\ntutor: Isso, são 96 alunos. Qual deve ser o próximo passo para descobrir quantos cadernos a escola precisa comprar?\naluno: Multiplicar 96 por 2, né?\ntutor: Isso, você identificou o próximo cálculo. Quanto dá 96 × 2?\nFALA DO ALUNO: 'Dá 192 cadernos, né?'",
+ "saida": {
+  "classe": "correto",
+  "acao": "pedir_verificacao",
+  "diagnostico": "nenhum",
+  "confianca": 0.99,
+  "fala": "Você chegou a 192 cadernos. Como você colocou “né?”, quer conferir a conta pela operação inversa antes de encerrarmos?",
+  "justificativa": "A fala afirma o resultado do passo S2, que está aberto, então é correta. Como há hesitação, o protocolo permite pedir uma verificação mesmo no último passo.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado de um passo aberto (P2.8), mesmo com hesitação (\"acho que\"), sem negá-lo."
+   },
+   {
+    "secao": "P6.3",
+    "trecho": "Acerto: próximo passo (ou concluir no último passo); com hesitação, depois de um erro ou quando algum agente discorda da classe, também pedir_justificativa e pedir_verificacao."
+   }
+  ]
+ },
+ "latencia_ms": 7752
+}

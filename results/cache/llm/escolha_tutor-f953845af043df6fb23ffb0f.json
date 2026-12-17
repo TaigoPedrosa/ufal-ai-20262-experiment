@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSO EM FOCO: Tempo com 3 torneiras: 6/3 = 2 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Cada uma faz sua parte, mas achei que o tempo aumenta porque tem três torneiras.\nTutor: As três torneiras trabalham juntas no mesmo tanque; pense em repartir igualmente entre elas as 6 horas que uma torneira levaria. Quanto tempo isso dá?\nAluno: Dá 2 horas, mas ainda acho estranho, porque mais torneiras deveriam aumentar o tempo.\nTutor: Como você explicaria por que as três torneiras juntas podem terminar em menos tempo, mesmo cada uma fazendo apenas parte do trabalho?\nAluno: Não sei explicar; ainda acho que três torneiras deveriam fazer o tanque demorar mais.\nTutor: Vamos testar com números menores: se uma torneira levasse 3 horas para encher o tanque, quanto tempo levariam 3 torneiras iguais trabalhando juntas?\nÚLTIMA FALA DO ALUNO: Acho que 9 horas, porque com três torneiras o tempo triplica.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: operação trocada: 3 sai dos operandos 6 e 3 com outra operação (P5.1); tentativas neste passo: 3\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, pedir_justificativa, pedir_justificativa, prompt, pedir_justificativa, caso_simples\nINTENÇÕES LIBERADAS: prompt, assertion, retomar_prerequisito",
+ "saida": {
+  "intencao": "assertion",
+  "justificativa": "Você continua preso à ideia de que mais torneiras aumentam o tempo, mesmo após várias tentativas, então vou mostrar o cálculo correto e pedir que o repita.",
+  "fala": "Com 3 torneiras, o tempo é 6 ÷ 3 = 2 horas, porque o trabalho é dividido entre elas. Repita esse cálculo e o resultado.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3176
+}

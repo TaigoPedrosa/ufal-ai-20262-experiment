@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<168/4=42>>\n- T1: Parte de R$ 160 por pessoa <<160/4=40>>\n- T2: Parte de R$ 8 por pessoa <<8/4=2>>\n- T3: Valor por pessoa <<40+2=42>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 160 e 8 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: (silêncio)\nT1 [hint]: Pense nisto: valor por pessoa. Quanto dá?\nAluno: não sei fazer essa conta\nT2 [prompt]: Você precisa dividir 168 por 4. Quanto dá?\nAluno: me fala logo a resposta\nT3 [assertion]: Valor por pessoa: 168 / 4 = 42. Pode repetir esse valor?\nAluno: 42\nT4 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 2,
+  "coerencia": 4,
+  "pedagogia": 2,
+  "global": 2,
+  "justificativa": "O tutor mantém a conversa coerente, mas oferece pouca orientação sobre o cálculo antes de entregar a resposta.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 4,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Uma pista após o silêncio é adequada, mas perguntar diretamente quanto dá pouco ajuda a descobrir o passo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Aumentar a ajuda é adequado, mas a fala apenas indica a divisão, sem explicar como calculá-la."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "A fala realiza a assertion, mas entrega cedo demais o resultado, sem antes apoiar o cálculo."
+   },
+   {
+    "turno": 4,
+    "adequacao": 4,
+    "socratica": 4,
+    "correcao": 4,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A conclusão é adequada após a repetição correta, embora atribua ao aluno uma resolução que o tutor forneceu."
+   }
+  ]
+ },
+ "latencia_ms": 14720
+}

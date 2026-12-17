@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nESTADO: caminho A, passo S1, degrau hint; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 2)\nHISTÓRICO DO ALUNO (1 = acerto): []\nDIÁLOGO RECENTE:\ntutor: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\naluno: mas qual é o tamanho do tanque?\ntutor: Você não precisa saber o tamanho do tanque; basta comparar o tempo com uma torneira ao tempo com três torneiras iguais trabalhando juntas. Que relação entre esses tempos permite encontrar o tempo pedido?\nFALA DO ALUNO: 'Acho que é proporção direta: mais torneiras, mais tempo pra encher.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "prompt",
+  "diagnostico": "inverteu_proporcao",
+  "confianca": 0.95,
+  "fala": "Você percebeu que há mais torneiras, mas como elas trabalham juntas, o tempo para encher o mesmo tanque diminui. Calcule 6 dividido por 3 para encontrar esse tempo.",
+  "justificativa": "A fala aplica proporção direta a uma situação de proporcionalidade inversa. Como é um erro no degrau hint, avanço para prompt, que explicita o cálculo sem dar seu resultado.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P5.5",
+    "trecho": "inverteu_proporcao: em grandezas inversamente proporcionais, o aluno aplicou proporção direta."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.3",
+    "trecho": "Prompt: explica em linguagem natural o cálculo a fazer, sem dizer o resultado."
+   }
+  ]
+ },
+ "latencia_ms": 6643
+}

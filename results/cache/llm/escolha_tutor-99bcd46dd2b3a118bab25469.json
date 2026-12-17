@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSO EM FOCO: Valor por pessoa: 40+3 = 43 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 200 dá 40\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nAluno: 15 dá 5\nTutor: Pense nisto: parte de r$ 15 por pessoa. Quanto dá?\nAluno: ah, 15 dá 3\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nÚLTIMA FALA DO ALUNO: 40 + 3 = 43\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "Você encontrou corretamente o valor final após decompor a conta em partes.",
+  "fala": "Isso, cada um pagou R$ 43. Você explicou bem como dividir a conta em partes.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 18513
+}

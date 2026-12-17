@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPRIMEIRA IDEIA: (não sabe por onde começar)\nEQUÍVOCO: nenhum específico; você só está inseguro\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: \nTutor: Tudo bem, vamos por partes. Como você pode representar a divisão de R$ 168 igualmente entre os quatro amigos?\nVocê: Acho que é fazer 168 dividido por 4, né?\nTutor: Isso, dividir igualmente é a estratégia. Quanto dá 168 dividido por 4?\nSua próxima fala:",
+ "saida": {
+  "fala": "Dá 42 reais pra cada um."
+ },
+ "latencia_ms": 2452
+}

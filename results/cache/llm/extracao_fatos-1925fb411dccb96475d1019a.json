@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nCONVERSA RECENTE:\nAluno: Acho que tenho que dividir 240 por 4, né?\nTutor: Isso, dividir 240 por 4 é um bom começo. Quanto dá essa divisão?\nAluno: Dá 60 páginas.\nTutor: Isso, cada parte tem 60 páginas. Como você usaria esse valor para descobrir quantas páginas correspondem a três partes?\nFALA DO ALUNO: 'Multiplico 60 por 3, então dá 180 páginas.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 180,
+   "trecho": "Multiplico 60 por 3, então dá 180 páginas.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 60,
+    "trecho": "Multiplico 60 por 3",
+    "negado": false
+   },
+   {
+    "valor": 3,
+    "trecho": "Multiplico 60 por 3",
+    "negado": false
+   },
+   {
+    "valor": 180,
+    "trecho": "então dá 180 páginas",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 60,
+    "operacao": "*",
+    "b": 3,
+    "resultado": 180,
+    "trecho": "Multiplico 60 por 3, então dá 180 páginas."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3733
+}

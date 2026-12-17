@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSO EM FOCO: 40% dos alunos: 25*4 = 100 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: dá 1000\nTutor: Para conferir sua estimativa, quanto representa 10% dos 250 alunos?\nAluno: Acho que é 25.\nTutor: Isso, 10% de 250 são 25. Como você usaria esse valor para descobrir quantos alunos correspondem a 40%?\nÚLTIMA FALA DO ALUNO: Eu multiplicaria 25 por 40, aí dá 1000.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: chute: nenhuma regra de equívoco casa com o valor; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES LIBERADAS: pump, pedir_verificacao",
+ "saida": {
+  "intencao": "pedir_verificacao",
+  "justificativa": "O aluno chegou a um valor maior que o total pesquisado, então vale pedir que confira essa incompatibilidade.",
+  "fala": "Confira seu valor comparando-o com o total pesquisado: quanto 1000 ultrapassa 250 alunos?",
+  "resposta_esperada": 750
+ },
+ "latencia_ms": 4698
+}

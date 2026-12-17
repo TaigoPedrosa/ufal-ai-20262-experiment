@@ -1,0 +1,13 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS DA SOLUÇÃO:\n- S1: Tempo com 3 torneiras <<6/3=2>> (resultado 2)\nCONVERSA:\ntutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\naluno: mas qual é o tamanho do tanque?\ntutor: Pense nisto: tempo com 3 torneiras. Quanto dá?\naluno: 18 horas\ntutor: Você precisa dividir 6 por 3. Quanto dá?\naluno: 2 horas\ntutor: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 4,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O tutor chegou à resposta sem entregá-la e ofereceu a operação após o erro, mas ignorou a dúvida sobre o tamanho do tanque e não explorou por que o tempo diminui."
+ },
+ "latencia_ms": 4536
+}

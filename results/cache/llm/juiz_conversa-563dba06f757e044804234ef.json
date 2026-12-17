@@ -1,0 +1,55 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSOS:\n- S1: Preço de um caderno <<35/5=7>>\n- S2: Preço de 8 cadernos <<7*8=56>>\n- T1: Razão entre 8 e 5 cadernos <<8/5=1.6>>\n- T2: Preço de 8 cadernos <<35*1.6=56>>\nCAMINHOS DE SOLUÇÃO:\n- A (preço unitário): S1 → S2\n- B (razão entre as quantidades): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 175\nT1 [hint]: Você usou os valores 35 e 5, mas 175 não corresponde ao preço de um caderno. Como você pode repartir igualmente os R$ 35 entre os 5 cadernos?\nAluno: cada um custa 7 reais\nT2 [proximo_passo]: Isso, cada caderno custa R$ 7. Qual deve ser o próximo passo para descobrir quanto custam 8 cadernos?\nAluno: acho que uns 56?\nT3 [concluir]: Isso mesmo, você encontrou o preço de 8 cadernos: R$ 56. Muito bem!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 4,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor conduz a solução em dois passos e oferece uma pista após o erro, embora suponha uma conta que o aluno não mostrou.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 4,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A pista leva à ideia de repartição sem dar a conta ou o resultado, mas supõe que o aluno usou 35 e 5."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece o preço unitário correto e pede o próximo passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma a resposta correta que o próprio aluno apresentou."
+   }
+  ]
+ },
+ "latencia_ms": 17453
+}

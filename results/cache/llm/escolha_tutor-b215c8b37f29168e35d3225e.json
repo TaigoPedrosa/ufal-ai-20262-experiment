@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSO EM FOCO: Valor do desconto: 220*0.1 = 22 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Acho que sobre o preço depois do aumento, mas pensei que os 10% se anulam.\nTutor: 10% representa 10 a cada 100, então depende do valor-base. Quantos grupos de R$ 100 há em R$ 200?\nAluno: Dois grupos, então 10% de 200 dá 20 reais.\nTutor: Isso, o aumento é de R$ 20. Como você encontra o preço depois de acrescentar esse aumento aos R$ 200?\nAluno: 200 + 20 = 220 reais, né?\nTutor: Isso, o novo preço é R$ 220. Como você calcula 10% de R$ 220 para encontrar o desconto?\nÚLTIMA FALA DO ALUNO: 10% de 220 é 22, então o preço fica 220 - 22 = 198 reais.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF07MA02: Resolver e elaborar problemas que envolvam porcentagens, como acréscimos e decréscimos simples\nINTENÇÕES LIBERADAS: concluir",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "O aluno encontrou corretamente o desconto e o preço final, então cabe confirmar e encerrar.",
+  "fala": "Isso, o preço final é R$ 198. Que ideia você aprendeu sobre aumentos e descontos percentuais?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 1984
+}

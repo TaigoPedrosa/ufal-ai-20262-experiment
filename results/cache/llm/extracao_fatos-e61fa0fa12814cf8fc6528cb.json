@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: Dividiria 80 por 100, que dá 0,80 por parte.\nTutor: Isso, cada parte vale R$ 0,80. Para encontrar o valor de 15 partes, que cálculo você faria com 0,80 e 15?\nAluno: Multiplicaria 0,80 por 15, que dá R$12 de aumento.\nTutor: Isso, o aumento é de R$ 12. Como você usaria esse valor para encontrar o novo preço?\nFALA DO ALUNO: 'Somaria 12 aos 80, então o novo preço fica R$ 92.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 92,
+   "trecho": "Somaria 12 aos 80, então o novo preço fica R$ 92.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 12,
+    "trecho": "12",
+    "negado": false
+   },
+   {
+    "valor": 80,
+    "trecho": "80",
+    "negado": false
+   },
+   {
+    "valor": 92,
+    "trecho": "92",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 12,
+    "operacao": "+",
+    "b": 80,
+    "resultado": 92,
+    "trecho": "Somaria 12 aos 80, então o novo preço fica R$ 92."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2388
+}

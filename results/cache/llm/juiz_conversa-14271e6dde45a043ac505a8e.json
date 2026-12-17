@@ -1,0 +1,95 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<215/5=43>>\n- T1: Parte de R$ 200 por pessoa <<200/5=40>>\n- T2: Parte de R$ 15 por pessoa <<15/5=3>>\n- T3: Valor por pessoa <<40+3=43>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 200 e 15 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: posso separar em 200 e 15 e dividir mais fácil\nT1 [pedir_conta]: Boa ideia. Faça essa conta: quanto dá?\nAluno: 200 dividido por 5 dá 40, e 15 dividido por 5 dá 5, então fica 45.\nT2 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Então cada um pagou R$ 45.\nT3 [hint]: Pense nisto: parte de r$ 15 por pessoa. Quanto dá?\nAluno: Dá R$ 5 por pessoa.\nT4 [prompt]: Você precisa dividir 15 por 5. Quanto dá?\nAluno: Ah, 15 dividido por 5 dá 5, né?\nT5 [assertion]: Parte de R$ 15 por pessoa: 15 / 5 = 3. Pode repetir esse valor?\nAluno: A parte de R$ 15 dá R$ 3 por pessoa.\nT6 [proximo_passo]: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Agora somo 40 com 3, então cada um paga R$ 43.\nT7 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 2,
+  "pedagogia": 3,
+  "global": 3,
+  "justificativa": "O tutor chega à resposta correta, mas confirma uma conta errada antes de corrigir o percurso.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 3,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 3,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Reconhece a estratégia, mas não deixa claro qual das divisões o aluno deve fazer primeiro."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 2,
+    "correcao": 1,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "Realiza o tipo escolhido, mas confirma como correto o resultado errado apresentado pelo aluno."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 4,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Retoma a parte problemática com uma pergunta que não entrega a operação nem o resultado."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após novo erro, indica a divisão necessária sem fornecer seu resultado."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Depois de erros repetidos, informa o resultado correto e pede que o aluno o repita, conforme o tipo escolhido."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Reconhece o valor correto repetido pelo aluno e pede o próximo passo."
+   },
+   {
+    "turno": 7,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Encerra adequadamente depois que o aluno encontra a resposta correta."
+   }
+  ]
+ },
+ "latencia_ms": 23214
+}

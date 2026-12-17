@@ -1,0 +1,41 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: o aumento não é 12, né? acho que é 15 reais\nTutor: Como você relacionou os 15% ao preço de R$ 80 para chegar a R$ 15?\nAluno: Pensei que 15% queria dizer 15 reais, não sei relacionar com os 80.\nTutor: 15% significa 15 partes de cada 100. Pense em quanto representam essas 15 partes quando o preço é R$ 80.\nFALA DO ALUNO: 'Ah, então faço 15 dividido por 100 e multiplico por 80? Dá 12 reais.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 12,
+   "trecho": "Dá 12 reais.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 15,
+    "trecho": "15 dividido por 100",
+    "negado": false
+   },
+   {
+    "valor": 100,
+    "trecho": "15 dividido por 100",
+    "negado": false
+   },
+   {
+    "valor": 80,
+    "trecho": "multiplico por 80",
+    "negado": false
+   },
+   {
+    "valor": 12,
+    "trecho": "Dá 12 reais.",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 9748
+}

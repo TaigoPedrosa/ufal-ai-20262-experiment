@@ -1,0 +1,37 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nCONVERSA RECENTE:\nAluno: 250 × 0,4 = 100, então 100 alunos preferem futebol.\nTutor: Como você chegou ao cálculo 250 × 0,4?\nAluno: Transformei 40% em 0,4 e multipliquei pelo total de 250 alunos.\nTutor: Multiplicar pelo número decimal correspondente representa tomar essa parte do total. Como você explicaria, com suas palavras, por que 0,4 representa 40% dos 250 alunos?\nFALA DO ALUNO: 'Porque 40% é 40 de cada 100, então em 250 dá pra multiplicar por 0,4.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 40,
+    "trecho": "40% é 40 de cada 100",
+    "negado": false
+   },
+   {
+    "valor": 100,
+    "trecho": "40% é 40 de cada 100",
+    "negado": false
+   },
+   {
+    "valor": 250,
+    "trecho": "em 250",
+    "negado": false
+   },
+   {
+    "valor": 0.4,
+    "trecho": "multiplicar por 0,4",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": true,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2437
+}

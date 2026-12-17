@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSO EM FOCO: Valor por pessoa: 215/5 = 43 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: posso separar em 200 e 15 e dividir mais fácil\nTutor: Boa estratégia. Qual é a primeira conta que você faria ao separar 215 em 200 e 15?\nAluno: Dividiria 200 por 5 e 15 por 5. Aí dá 40 e 5.\nTutor: A conta de 200 por 5 está certa, mas refaça a divisão de 15 por 5. Que valor você encontra?\nÚLTIMA FALA DO ALUNO: Eu ainda acho que dá 5, porque 5 vezes 3 dá 15, né?\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: conta errada: nenhuma regra de equívoco casa com o valor; tentativas neste passo: 1\nCONTAS ERRADAS DO ALUNO: 15 ÷ 5 = 5 (o certo é 3)\nINTENÇÕES LIBERADAS: responder_duvida, apontar_conta, hint, prompt, caso_simples, retomar_prerequisito",
+ "saida": {
+  "intencao": "apontar_conta",
+  "justificativa": "A divisão de 15 por 5 está incorreta, então é melhor pedir que você a refaça sem revelar o resultado.",
+  "fala": "A conta de 15 dividido por 5 ainda está incorreta. Ref faça essa divisão e me diga o valor que encontra.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3400
+}

@@ -1,0 +1,56 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: Acho que são R$ 15 mesmo, porque o aumento é de 15%.\nTutor: Para encontrar 15% de R$ 80, imagine dividir o preço em 100 partes iguais e considerar 15 delas. Como você calcularia esse valor?\nAluno: Eu faria 80 dividido por 100 e depois multiplicaria por 15, mas não dá 15 reais.\nTutor: O aumento é 80 × 0,15 = R$ 12. Você pode repetir esse cálculo?\nFALA DO ALUNO: '80 vezes 0,15 dá R$ 12, então o novo preço é R$ 92.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 92,
+   "trecho": "o novo preço é R$ 92",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 80,
+    "trecho": "80 vezes",
+    "negado": false
+   },
+   {
+    "valor": 0.15,
+    "trecho": "0,15",
+    "negado": false
+   },
+   {
+    "valor": 12,
+    "trecho": "R$ 12",
+    "negado": false
+   },
+   {
+    "valor": 92,
+    "trecho": "R$ 92",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 80,
+    "operacao": "*",
+    "b": 0.15,
+    "resultado": 12,
+    "trecho": "80 vezes 0,15 dá R$ 12"
+   },
+   {
+    "a": 80,
+    "operacao": "+",
+    "b": 12,
+    "resultado": 92,
+    "trecho": "o novo preço é R$ 92"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2562
+}

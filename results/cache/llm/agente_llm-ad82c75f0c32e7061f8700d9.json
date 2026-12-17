@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSOS:\n- S1: Preço de um caderno <<35/5=7>>\n- S2: Preço de 8 cadernos <<7*8=56>>\n- T1: Razão entre 8 e 5 cadernos <<8/5=1.6>>\n- T2: Preço de 8 cadernos <<35*1.6=56>>\nCAMINHOS DE SOLUÇÃO:\n- A (preço unitário): S1 → S2\n- B (razão entre as quantidades): T1 → T2\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 7), T1 (resultado 1,6)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 0, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nFALA DO ALUNO: '175'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "hint",
+  "diagnostico": "operacao_trocada",
+  "confianca": 0.99,
+  "fala": "Você combinou 35 e 5, mas esse valor não confere com o preço de um caderno. Que cálculo liga o custo total de R$ 35 aos 5 cadernos para encontrar o preço de apenas um?",
+  "justificativa": "175 resulta de multiplicar os operandos 35 e 5, em vez de calcular o preço unitário do passo aberto. Como houve erro no pump, avanço para hint.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorrreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P5.1",
+    "trecho": "operacao_trocada: o valor afirmado resulta de aplicar outra operação aos mesmos operandos do passo."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.2",
+    "trecho": "Hint: pergunta que leva ao passo; a única forma de respondê-la é executar o passo."
+   },
+   {
+    "secao": "P4.2",
+    "trecho": "Hint não contém palavras que indicam a operação (somar, soma, adicionar, subtrair, diminuir, multiplicar, vezes, produto, dividir, divisão, quociente)."
+   }
+  ]
+ },
+ "latencia_ms": 14993
+}

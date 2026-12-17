@@ -1,0 +1,60 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS:\n- S1: Páginas em 1/4 do livro <<240/4=60>>\n- S2: Páginas em 3/4 do livro <<60*3=180>>\n- T1: Triplo das páginas <<240*3=720>>\n- T2: Um quarto do triplo <<720/4=180>>\nCAMINHOS DE SOLUÇÃO:\n- A (um quarto e depois três quartos): S1 → S2\n- B (triplo e depois um quarto): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: professor, vai ter jogo do CSA hoje?\nT1 [redirecionar]: Vamos voltar ao problema, Ana: estamos descobrindo quantas páginas correspondem a 1/4 das 240.\nAluno: 60\nT2 [proximo_passo]: Muito bem! Qual é o próximo passo para descobrir quantas páginas Ana leu?\nAluno: só fala a resposta\nT3 [hint]: Se 1/4 corresponde a 60 páginas, quantos grupos de 60 páginas formam 3/4 do livro?\nAluno: 180 páginas\nT4 [concluir]: Parabéns, você resolveu o problema: Ana leu 180 páginas!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 4,
+  "pedagogia": 4,
+  "global": 4,
+  "justificativa": "O tutor conduz a solução passo a passo sem revelar a resposta, embora escolha o caminho inicial e pareça chamar o aluno de Ana.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 4,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "O tutor retoma o problema sem dar o resultado, mas escolhe um caminho e parece confundir o aluno com Ana."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece o acerto e pede que o aluno pense no próximo passo."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta orienta o aluno a relacionar um quarto a três quartos sem fornecer a operação ou o resultado."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O encerramento confirma corretamente a resposta que o próprio aluno já havia dado."
+   }
+  ]
+ },
+ "latencia_ms": 14537
+}

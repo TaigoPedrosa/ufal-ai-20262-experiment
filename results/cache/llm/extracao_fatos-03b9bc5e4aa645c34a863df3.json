@@ -1,0 +1,37 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nCONVERSA RECENTE:\nAluno: dá 1000\nTutor: Para conferir sua estimativa, quanto representa 10% dos 250 alunos?\nAluno: Acho que é 25.\nTutor: Isso, 10% são 25 alunos. Como você pode usar esse valor para descobrir quantos alunos preferem futebol?\nFALA DO ALUNO: 'Posso multiplicar 25 por 4, porque 40% são quatro vezes 10%.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 25,
+    "trecho": "25",
+    "negado": false
+   },
+   {
+    "valor": 4,
+    "trecho": "4",
+    "negado": false
+   },
+   {
+    "valor": 40,
+    "trecho": "40%",
+    "negado": false
+   },
+   {
+    "valor": 10,
+    "trecho": "10%",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": true,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3725
+}

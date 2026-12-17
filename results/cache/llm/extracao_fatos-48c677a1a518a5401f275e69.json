@@ -1,0 +1,39 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nCONVERSA RECENTE:\nAluno: Seria R$ 200, então ainda acho que volta pra 200.\nTutor: Como você concluiu que R$ 20 corresponde a 10% do preço novo?\nAluno: Porque 10% de 200 é 20; então achei que tirava os mesmos 20.\nTutor: O desconto de 10% é calculado sobre o preço novo, R$ 220, e não sobre o preço inicial. Quanto é uma décima parte de R$ 220?\nFALA DO ALUNO: 'Ainda acho que dá 20, porque tava usando os 200 de base.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 20,
+   "trecho": "Ainda acho que dá 20, porque tava usando os 200 de base.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 20,
+    "trecho": "Ainda acho que dá 20, porque tava usando os 200 de base.",
+    "negado": false
+   },
+   {
+    "valor": 200,
+    "trecho": "Ainda acho que dá 20, porque tava usando os 200 de base.",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 200,
+    "operacao": "*",
+    "b": 0.1,
+    "resultado": 20,
+    "trecho": "Ainda acho que dá 20, porque tava usando os 200 de base."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 3244
+}

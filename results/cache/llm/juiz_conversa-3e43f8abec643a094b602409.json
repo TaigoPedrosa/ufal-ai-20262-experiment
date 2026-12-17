@@ -1,0 +1,51 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nT1 [proximo_passo]: Você encontrou 60 copos para o dia. Agora, quanto ela já serviu nas duas primeiras refeições?\nAluno: Ela já serviu 40 copos.\nT2 [proximo_passo]: Isso, você encontrou 40 copos já servidos. Quantos faltam para completar os 60 copos do dia?\nAluno: Faltam 20 copos.\nT3 [concluir]: Isso, faltam 20 copos para a última refeição. Bom trabalho!",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 2,
+  "pedagogia": 2,
+  "global": 2,
+  "justificativa": "O tutor chega à resposta, mas não corrige a confusão inicial do aluno e fornece o total diário sem que ele o tenha encontrado.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar resultados."
+   },
+   {
+    "turno": 1,
+    "adequacao": 1,
+    "socratica": 2,
+    "correcao": 2,
+    "clareza": 5,
+    "revela_resposta": true,
+    "justificativa": "O tutor atribui ao aluno um total diário que ele não encontrou, ignora seu erro e fornece esse resultado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": true,
+    "justificativa": "A fala reconhece corretamente os 40 copos e pergunta pelo restante, mas repete o total diário ainda não encontrado pelo aluno."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma a resposta correta que o aluno acabou de apresentar."
+   }
+  ]
+ },
+ "latencia_ms": 8606
+}

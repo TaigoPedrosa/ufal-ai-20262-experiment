@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSO EM FOCO: Preço final: 220-22 = 198 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 10% de 200 dá 20 reais.\nTutor: Isso, o aumento é de R$ 20. Qual fica sendo o preço depois de acrescentá-lo aos R$ 200?\nAluno: Fica R$ 220.\nTutor: Isso, depois do aumento o preço fica R$ 220. Quanto representa 10% desse novo preço?\nAluno: Também dá 20 reais, então volta pra R$ 200.\nTutor: Como você pode encontrar uma décima parte de R$ 220 para conferir quanto são 10% desse preço?\nÚLTIMA FALA DO ALUNO: Divido 220 por 10, dá 22... ah, então o desconto é 22 reais.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 1\nHABILIDADE ANTERIOR: EF06MA13: Resolver e elaborar problemas que envolvam porcentagens, com base na ideia de proporcionalidade\nINTENÇÕES JÁ USADAS NESTE PASSO: hint\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "Você encontrou corretamente o desconto de R$ 22, então pode avançar para calcular o preço final.",
+  "fala": "Isso, o desconto é de R$ 22. Quanto fica o preço final depois de descontar esse valor de R$ 220?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2898
+}

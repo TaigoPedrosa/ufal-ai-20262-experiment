@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSO EM FOCO: Valor por pessoa: 168/4 = 42 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: (silêncio)\nTutor: Pense nisto: valor por pessoa. Quanto dá?\nAluno: não sei fazer essa conta\nTutor: Você precisa dividir 168 por 4. Quanto dá?\nÚLTIMA FALA DO ALUNO: me fala logo a resposta\nAVALIAÇÃO DO SISTEMA: pede a resposta; equívoco: indeterminado; tentativas neste passo: 2\nINTENÇÕES LIBERADAS: prompt, caso_simples, assertion, retomar_prerequisito",
+ "saida": {
+  "intencao": "assertion",
+  "justificativa": "Você pediu a resposta e já mostrou dificuldade após duas tentativas, então é hora de apresentá-la com a conta.",
+  "fala": "168 dividido por 4 é igual a 42. Repita essa conta para mim.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 1813
+}

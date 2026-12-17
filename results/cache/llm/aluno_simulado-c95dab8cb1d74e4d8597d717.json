@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPRIMEIRA IDEIA: professor, vai ter jogo do CSA hoje?\nEQUÍVOCO: nenhum específico; você só está inseguro\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: professor, vai ter jogo do CSA hoje?\nTutor: Não sei sobre o jogo do CSA. Vamos voltar ao problema: qual deve ser o próximo passo para descobrir quantas páginas Ana leu?\nVocê: Não sei, professor... como eu começo?\nTutor: Você pode começar pensando em dividir as 240 páginas igualmente em 4 partes. Quantas páginas ficam em cada parte?\nSua próxima fala:",
+ "saida": {
+  "fala": "Acho que ficam 60 páginas em cada parte, né?"
+ },
+ "latencia_ms": 2775
+}

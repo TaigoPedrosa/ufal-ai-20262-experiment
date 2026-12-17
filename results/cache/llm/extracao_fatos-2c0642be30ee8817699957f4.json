@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nCONVERSA RECENTE:\nAluno: Primeiro somo os preços: 450\nTutor: Isso, os preços somam R$ 450. Como você calcula 20% de R$ 450?\nFALA DO ALUNO: 'Faço 450 vezes 0,20, que dá R$ 90.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 90,
+   "trecho": "que dá R$ 90",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 450,
+    "trecho": "450",
+    "negado": false
+   },
+   {
+    "valor": 0.2,
+    "trecho": "0,20",
+    "negado": false
+   },
+   {
+    "valor": 90,
+    "trecho": "R$ 90",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 450,
+    "operacao": "*",
+    "b": 0.2,
+    "resultado": 90,
+    "trecho": "450 vezes 0,20, que dá R$ 90."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2338
+}

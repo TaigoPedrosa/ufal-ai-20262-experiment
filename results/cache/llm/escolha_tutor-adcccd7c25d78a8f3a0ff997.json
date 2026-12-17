@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSO EM FOCO: Valor por pessoa: 40+3 = 43 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Dá 5, acho.\nTutor: A conta 15 ÷ 5 não está correta. Você pode refazê-la pensando em quantos grupos de 5 cabem em 15?\nAluno: Eu pensei que dava 5, mas não sei como contar esses grupos.\nTutor: Vamos testar com números menores: quantos grupos de 2 cabem em 6?\nAluno: Cabem 3 grupos de 2 em 6.\nTutor: Isso, você contou os grupos corretamente nesse caso. Agora use essa ideia para descobrir quantos grupos de 5 cabem em 15.\nÚLTIMA FALA DO ALUNO: Acho que cabem 3 grupos de 5 em 15, então dá 3.\nAVALIAÇÃO DO SISTEMA: parcial; equívoco: resultado intermediário: 3 é o resultado do passo T2 (P5.3); tentativas neste passo: 0\nINTENÇÕES LIBERADAS: hint, pedir_justificativa, pedir_verificacao, repetir_passo, encorajar",
+ "saida": {
+  "intencao": "hint",
+  "justificativa": "Você encontrou corretamente os 3 grupos de 5; agora pode avançar para juntar os valores por pessoa.",
+  "fala": "Você encontrou R$ 40 para os primeiros R$ 200 e R$ 3 para os R$ 15 restantes. Como juntar esses valores para descobrir o total que cada um pagou?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 4453
+}

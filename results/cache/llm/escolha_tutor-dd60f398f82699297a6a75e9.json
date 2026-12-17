@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSO EM FOCO: Valor do desconto: 220*0.1 = 22 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 10% de 200 dá 20 reais.\nTutor: Certo, o aumento é de R$ 20. Quanto fica o preço depois de acrescentar esse valor aos R$ 200?\nAluno: Fica R$ 220, mas aí tira 10% e volta pra R$ 200, né?\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nAluno: Tirar 10%, que dá 20, então fica R$ 200.\nTutor: Confira sua ideia pela operação inversa: se R$ 20 fossem 10% do preço novo, qual seria esse preço inteiro?\nÚLTIMA FALA DO ALUNO: Seria R$ 200, então ainda acho que volta pra 200.\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 1\nHABILIDADE ANTERIOR: EF06MA13: Resolver e elaborar problemas que envolvam porcentagens, com base na ideia de proporcionalidade\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_verificacao\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "O aluno mantém a conclusão de R$ 200 após uma verificação, então é melhor entender o raciocínio que o levou a esse valor.",
+  "fala": "Como você concluiu que R$ 20 corresponde a 10% do preço novo?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 1626
+}

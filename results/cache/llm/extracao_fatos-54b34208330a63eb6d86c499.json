@@ -1,0 +1,26 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nCONVERSA RECENTE:\nAluno: Porque sem o tamanho não sei quanto cada torneira enche por hora.\nTutor: Pense no tanque inteiro como 1: se uma torneira enche 1 tanque em 6 horas, que fração do tanque ela enche em 1 hora?\nAluno: Não sei, depende do tamanho do tanque.\nTutor: Uma fração pode representar uma parte do tanque inteiro sem sabermos seu tamanho físico; podemos chamar o tanque todo de 1. Se essa parte é preenchida igualmente ao longo de 6 horas, que fração do tanque corresponde a 1 hora?\nFALA DO ALUNO: 'Ainda acho que depende do tamanho, mas talvez seja um sexto do tanque.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 0.16666666666666666,
+   "trecho": "talvez seja um sexto do tanque",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 0.16666666666666666,
+    "trecho": "um sexto do tanque",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 2405
+}

@@ -1,0 +1,39 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nCONVERSA RECENTE:\nAluno: Acho que é 25.\nTutor: Isso, 10% são 25 alunos. Como você pode usar esse valor para descobrir quantos alunos preferem futebol?\nAluno: Posso multiplicar 25 por 4, porque 40% são quatro vezes 10%.\nTutor: Sua estratégia está clara: quatro grupos de 25. Quanto dá essa conta?\nFALA DO ALUNO: 'Dá 100. Então são 100 alunos.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 100,
+   "trecho": "Dá 100. Então são 100 alunos.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 100,
+    "trecho": "Dá 100.",
+    "negado": false
+   },
+   {
+    "valor": 100,
+    "trecho": "são 100 alunos.",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 25,
+    "operacao": "*",
+    "b": 4,
+    "resultado": 100,
+    "trecho": "Dá 100."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3639
+}

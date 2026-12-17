@@ -1,0 +1,75 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<215/5=43>>\n- T1: Parte de R$ 200 por pessoa <<200/5=40>>\n- T2: Parte de R$ 15 por pessoa <<15/5=3>>\n- T3: Valor por pessoa <<40+3=43>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 200 e 15 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: posso separar em 200 e 15 e dividir mais fácil\nT1 [pedir_conta]: Boa ideia separar a conta em 200 e 15. Quanto dá 200 dividido entre 5?\nAluno: Dá 40 pra cada.\nT2 [proximo_passo]: Isso, 40 para cada na parte de R$ 200. Qual deve ser o próximo passo para descobrir quanto cabe a cada um dos R$ 15 restantes?\nAluno: Aí dá 5 pra cada, então cada um paga 45.\nT3 [apontar_conta]: Você acertou a ideia de separar a parte restante, mas a conta implícita 15 ÷ 5 = 5 não confere. Como você pode refazer essa divisão para verificar quanto cada amigo paga dessa parte?\nAluno: Eu pensei que dava 5 porque são cinco amigos, mas não sei conferir essa conta.\nT4 [prompt]: Entendi que você pensou em 5 por serem cinco amigos, mas essa conta não confere para os R$ 15 restantes. Calcule 15 ÷ 5 para verificar quanto dessa parte cabe a cada um; que resultado você obtém?\nAluno: Dá 3 pra cada, então no total cada um paga R$ 43.\nT5 [concluir]: Isso mesmo, você encontrou quanto cabe a cada um da parte restante e o total por pessoa. Problema resolvido!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "O tutor acompanha a estratégia do aluno e corrige o erro sem entregar a resposta, mas não aumenta efetivamente a ajuda quando o aluno diz que não sabe conferir.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor reconhece a estratégia do aluno e pede o cálculo da primeira parte."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o acerto e pergunta pelo próximo passo com os R$ 15 restantes."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor identifica a divisão incorreta implícita e pede que o aluno a refaça sem dar o resultado."
+   },
+   {
+    "turno": 4,
+    "adequacao": 2,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Um prompt seria adequado diante da dificuldade, mas a fala apenas repete a divisão, sem explicar como calculá-la."
+   },
+   {
+    "turno": 5,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a solução correta e encerra, embora pudesse repetir explicitamente o valor final."
+   }
+  ]
+ },
+ "latencia_ms": 10645
+}

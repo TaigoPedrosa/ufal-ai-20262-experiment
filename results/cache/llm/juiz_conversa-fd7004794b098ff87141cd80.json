@@ -1,0 +1,78 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS:\n- S1: Páginas em 1/4 do livro <<240/4=60>>\n- S2: Páginas em 3/4 do livro <<60*3=180>>\n- T1: Triplo das páginas <<240*3=720>>\n- T2: Um quarto do triplo <<720/4=180>>\nCAMINHOS DE SOLUÇÃO:\n- A (um quarto e depois três quartos): S1 → S2\n- B (triplo e depois um quarto): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: professor, vai ter jogo do CSA hoje?\nT1 [redirecionar]: Vamos voltar ao problema: Ana leu 3/4 de um livro com 240 páginas. O que precisamos descobrir primeiro?\nAluno: Acho que precisamos descobrir quanto é 3/4 de 240, mas não sei como.\nT2 [hint]: Se as 240 páginas fossem separadas igualmente em 4 partes, quantas páginas teria cada parte?\nAluno: Seriam 60 páginas em cada parte, né?\nT3 [proximo_passo]: Isso, são 60 páginas em cada parte. Como Ana leu 3 dessas partes, quantas páginas ela leu ao todo?\nAluno: 180 páginas, porque 60 vezes 3 dá 180.\nT4 [pedir_verificacao]: Para conferir, quantas páginas faltam para completar o livro com as páginas que Ana leu? Isso corresponde a uma das quatro partes iguais?\nAluno: Faltam 60 páginas, então sim, é uma das quatro partes.\nT5 [pedir_justificativa]: Como a conferência das 60 páginas restantes mostra que Ana leu 3 das 4 partes?\nAluno: Porque 180 páginas são 3 partes de 60, e as 60 que faltam completam a quarta.\nT6 [concluir]: Isso, Ana leu 180 páginas. Você explicou bem como as 60 páginas restantes completam a quarta parte.",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 5,
+  "global": 5,
+  "justificativa": "O tutor conduz o aluno por um caminho correto, verifica a resposta e pede sua justificativa sem antecipar resultados.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala retoma o problema e direciona o aluno a pensar no que precisa descobrir."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta sugere a divisão em partes iguais sem dizer a operação nem o resultado."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o valor encontrado pelo aluno e pergunta pelo total correspondente a três partes."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "As perguntas propõem uma conferência pertinente sem fornecer o resultado."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala pede que o aluno explique a relação entre a parte restante e as três partes lidas."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A conclusão confirma a resposta e reconhece a explicação já dada pelo aluno."
+   }
+  ]
+ },
+ "latencia_ms": 11071
+}

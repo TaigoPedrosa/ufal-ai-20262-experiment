@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSO EM FOCO: Páginas em 3/4 do livro: 60*3 = 180 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Em 4 partes iguais, né? Mas ainda não sei o que fazer.\nTutor: Isso: são 4 partes iguais. Qual conta você faria para descobrir quantas páginas há em uma dessas partes?\nAluno: Acho que é 240 dividido por 4, né? Mas fico meio inseguro.\nTutor: Como você pensou para escolher essa conta?\nAluno: Porque as 240 páginas ficam divididas em 4 partes iguais, mas posso estar confundindo.\nTutor: Faz sentido pensar nas quatro partes iguais. Qual conta você faria para descobrir quantas páginas há em cada parte?\nÚLTIMA FALA DO ALUNO: 240 dividido por 4 dá 60 páginas em cada parte, né?\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 1\nINTENÇÕES JÁ USADAS NESTE PASSO: encorajar, pedir_conta, pedir_justificativa, pedir_conta\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "O aluno encontrou corretamente as páginas de uma parte e pode avançar para as três partes lidas.",
+  "fala": "Isso, 60 páginas em cada parte. Como você descobriria quantas páginas correspondem às 3 partes lidas?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3886
+}

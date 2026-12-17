@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nESTADO: caminho A, passo S1, degrau hint; passos feitos: S2; próximos passos aceitos (P2.8): S1 (resultado 60), S3 (resultado 20)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: São 60 por refeição, então no dia todo elas precisam de 180 copos.\ntutor: Confira esse total: se 180 copos fossem divididos igualmente entre as 20 galinhas, quantos copos caberiam a cada uma?\naluno: Dariam 9 copos pra cada uma; acho que tá certo porque são 3 por refeição.\ntutor: Como você chegou a 9 copos por galinha, e como isso combina com os 3 copos que cada uma recebe no dia?\nFALA DO ALUNO: 'Eu pensei que eram 3 copos em cada refeição, então 9 no dia.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "prompt",
+  "diagnostico": "indeterminado",
+  "confianca": 0.98,
+  "fala": "Você interpretou os 3 copos como sendo para cada refeição, mas o enunciado diz que são por galinha no dia todo. Para achar o total diário das 20 galinhas, que cálculo usa os 3 copos por galinha e a quantidade de galinhas?",
+  "justificativa": "A fala afirma 9, que não corresponde a nenhum dos resultados aceitos neste passo (60 ou 20). Como a resposta revela uma interpretação equivocada, mas não se enquadra claramente nos diagnósticos específicos de P5, uso indeterminado; após o erro no degrau hint, avanço para prompt.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.3",
+    "trecho": "Prompt: explica em linguagem natural o cálculo a fazer, sem dizer o resultado."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   }
+  ]
+ },
+ "latencia_ms": 8001
+}

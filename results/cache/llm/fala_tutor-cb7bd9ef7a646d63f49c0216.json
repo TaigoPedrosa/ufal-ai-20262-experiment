@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nTIPO DA FALA: prompt\nPASSO: Valor do aumento <<200*0.1=20>> (resultado 20, só pode aparecer na assertion)\nÚLTIMA FALA DO ALUNO: '220'",
+ "saida": {
+  "fala": "Calcule 10% de R$ 200 para descobrir o valor do aumento. Quanto dá?"
+ },
+ "latencia_ms": 5727
+}

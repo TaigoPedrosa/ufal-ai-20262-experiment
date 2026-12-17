@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO EM FOCO: Valor do aumento: 80*0.15 = 12 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Talvez eu faça 15% de 80, mas não sei muito bem como calcular.\nTutor: Boa, essa é a ideia. Como você escreveria 15% em forma de número para montar essa conta com 80?\nAluno: Acho que 15% vira 15, então seria 15 × 80? Confundi.\nTutor: Como você pensou que 15% viraria 15?\nAluno: Porque aparece 15 no 15%, aí achei que era só usar o número 15.\nTutor: Entendi de onde veio o 15. Qual conta você tentaria para representar 15% de 80?\nÚLTIMA FALA DO ALUNO: Eu tentaria 15 × 80, porque ainda acho que o 15% vira só 15.\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 2\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa, caso_simples, pedir_conta, pedir_conta, pedir_justificativa, pedir_conta\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "A ideia de usar o 15 ainda confunde o número do percentual com o próprio percentual, então vale pedir que você explique essa relação.",
+  "fala": "Você está usando o 15 que aparece no percentual; como essa conta representaria 15% de 80, e não 15 vezes 80?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3769
+}

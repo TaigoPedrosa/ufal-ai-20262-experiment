@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSO EM FOCO: Alunos que preferem futebol: 250*0.4 = 100 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: dá 1000\nTutor: Pense no que 40% representa do total: esse grupo deve ter menos ou mais que 250 alunos?\nAluno: Mais, porque 40% de 250 dá 1000.\nTutor: Se fossem 10 alunos, quantos prefeririam futebol se 40% deles escolhessem essa opção?\nÚLTIMA FALA DO ALUNO: Daria 400, porque faço 40 vezes 10.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: indeterminado; tentativas neste passo: 2\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, caso_simples\nINTENÇÕES LIBERADAS: prompt, assertion",
+ "saida": {
+  "intencao": "assertion",
+  "justificativa": "Você errou duas vezes ao tratar 40% como 40 vezes o total, então agora ajuda mostrar o cálculo correto e pedir que repita.",
+  "fala": "40% é 0,4; então, 250 × 0,4 = 100 alunos. Repita esse cálculo para mim.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 1930
+}

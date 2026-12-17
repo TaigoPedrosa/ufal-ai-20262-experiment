@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPRIMEIRA IDEIA: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nEQUÍVOCO: resultado intermediário (O 60 aparece, mas como valor por refeição; a resposta afirmada é 180 (falha do §6 do MWPTutor).)\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nTutor: O enunciado diz que cada galinha recebe 3 copos no dia, divididos em 3 refeições. Como você interpretou essa divisão ao montar sua conta?\nVocê: Achei que eram 3 copos em cada refeição, por isso fiz 60 vezes 3.\nTutor: Se fossem 2 galinhas e cada uma recebesse 3 copos no dia, quantos copos seriam ao todo nesse dia?\nVocê: Seriam 18 copos, porque cada uma receberia 3 copos em cada refeição.\nTutor: São 3 copos por galinha no dia, não em cada refeição. Para as 20 galinhas, o total é 3 × 20 = 60 copos; repita esse cálculo.\nVocê: 3 vezes 20 dá 60 copos no dia.\nTutor: Isso, são 60 copos no dia. Quantos copos já foram servidos entre a manhã e a tarde?\nSua próxima fala:",
+ "saida": {
+  "fala": "15 mais 25 dá 40 copos."
+ },
+ "latencia_ms": 1173
+}

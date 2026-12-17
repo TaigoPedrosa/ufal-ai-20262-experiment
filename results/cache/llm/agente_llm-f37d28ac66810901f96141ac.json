@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nESTADO: caminho B, passo T2, degrau hint; passos feitos: T1; próximos passos aceitos (P2.8): T2 (resultado 100), S1 (resultado 100)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 1, 1, 1, 1, 1, 1]\nDIÁLOGO RECENTE:\naluno: Eu multiplicaria 25 por 40, aí dá 1000.\ntutor: Confira seu valor comparando-o com o total pesquisado: quanto 1000 ultrapassa 250 alunos?\naluno: Ultrapassa em 750 alunos, mas ainda acho que é multiplicar 25 por 40.\ntutor: Como você relacionou os 25 alunos, que representam 10%, aos 40%?\nFALA DO ALUNO: 'Pensei que tinha que multiplicar por 40, mas não sei por que isso ultrapassa o total.'",
+ "saida": {
+  "classe": "sem_resposta",
+  "acao": "prompt",
+  "diagnostico": "indeterminado",
+  "confianca": 0.94,
+  "fala": "Você percebeu que 25 alunos representam 10%. Então, 40% corresponde a quatro parcelas de 10%, não a quarenta; quantos alunos há em quatro grupos de 25?",
+  "justificativa": "Você não afirmou um resultado, então a fala é tratada como sem resposta. Como o aluno não avançou após uma hint, subo um degrau para prompt e esclareço o cálculo sem revelar o resultado.",
+  "citacoes": [
+   {
+    "secao": "P3.4",
+    "trecho": "Sem resposta: a fala não afirma nenhum valor (\"não sei\", fala vazia, só hesitação, pergunta sobre um dado). Trata-se como erro para a escada (P2.5)."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.3",
+    "trecho": "Prompt: explica em linguagem natural o cálculo a fazer, sem dizer o resultado."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   }
+  ]
+ },
+ "latencia_ms": 10067
+}

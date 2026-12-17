@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Se 5 cadernos custam R$ 35, quanto custam 8 cadernos iguais?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Preço de um caderno: 35/5=7 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Preço de 8 cadernos: 7*8 = 56 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 175\nTutor: Se 5 cadernos juntos custam R$ 35, como você descobriria o preço de apenas 1?\nAluno: Eu multipliquei 35 por 5, então dá 175.\nTutor: Para descobrir o preço de um caderno, imagine repartir os R$ 35 igualmente entre os 5 cadernos. Que conta representa essa partilha?\nAluno: Acho que é 35 dividido por 5, né?\nTutor: Isso, você identificou a partilha. Qual conta faria com 35 e 5?\nÚLTIMA FALA DO ALUNO: 35 dividido por 5, que dá 7.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 2\nINTENÇÕES JÁ USADAS NESTE PASSO: hint, prompt, pedir_conta\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao, repetir_passo\nA TENTATIVA ANTERIOR VIOLOU: P4.1: revela o resultado 7 do passo S1",
+ "saida": {
+  "intencao": "pedir_verificacao",
+  "justificativa": "Você chegou ao valor correto, mas como antes tentou uma conta diferente, vale conferir o resultado antes de avançar.",
+  "fala": "Você encontrou R$ 7 por caderno. Para conferir, se cada um custa R$ 7, quanto custam 5 cadernos?",
+  "resposta_esperada": 35
+ },
+ "latencia_ms": 5212
+}

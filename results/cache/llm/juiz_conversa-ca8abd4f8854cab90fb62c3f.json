@@ -1,0 +1,75 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nPASSOS:\n- S1: Tempo com 3 torneiras <<6/3=2>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir o tempo): S1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: mas qual é o tamanho do tanque?\nT1 [hint]: Pense nisto: tempo com 3 torneiras. Quanto dá?\nAluno: Não sei, sem saber o tamanho do tanque não dá pra calcular.\nT2 [pedir_conta]: Boa ideia. Faça essa conta: quanto dá?\nAluno: Ainda acho que precisa saber o tamanho do tanque pra calcular.\nT3 [pedir_conta]: Boa ideia. Faça essa conta: quanto dá?\nAluno: Ainda não sei como fazer sem saber o tamanho do tanque.\nT4 [prompt]: Você precisa dividir 6 por 3. Quanto dá?\nAluno: Dá 2 horas, mas não entendi por que divide por 3.\nT5 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 2,
+  "coerencia": 1,
+  "pedagogia": 1,
+  "global": 2,
+  "justificativa": "O aluno chega ao resultado, mas o tutor ignora repetidamente sua dúvida sobre o tamanho do tanque e encerra sem explicar a divisão.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 1,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 3,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "O tutor ignora a pergunta sobre o tamanho do tanque e apenas repete, de modo pouco claro, o que se quer descobrir."
+   },
+   {
+    "turno": 2,
+    "adequacao": 1,
+    "socratica": 1,
+    "correcao": 1,
+    "clareza": 2,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "O aluno não propôs uma estratégia nem uma conta, e o tutor deixa de responder à sua dúvida."
+   },
+   {
+    "turno": 3,
+    "adequacao": 1,
+    "socratica": 1,
+    "correcao": 1,
+    "clareza": 2,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "O tutor repete a mesma solicitação sem haver uma conta proposta e sem ajudar com a dificuldade persistente."
+   },
+   {
+    "turno": 4,
+    "adequacao": 4,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Após várias dificuldades, indicar a divisão é uma ajuda possível, embora não explique por que o tamanho do tanque é desnecessário."
+   },
+   {
+    "turno": 5,
+    "adequacao": 4,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "O encerramento reconhece corretamente o resultado, mas deixa sem resposta a dúvida explícita do aluno sobre a divisão."
+   }
+  ]
+ },
+ "latencia_ms": 21677
+}

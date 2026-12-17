@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO EM FOCO: Novo preço: 80+12 = 92 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: o aumento não é 12, né? acho que é 15 reais\nTutor: Como você relacionou os 15% ao preço de R$ 80 para chegar a R$ 15?\nAluno: Pensei que 15% queria dizer 15 reais, não sei relacionar com os 80.\nTutor: 15% significa 15 partes de cada 100. Pense em quanto representam essas 15 partes quando o preço é R$ 80.\nÚLTIMA FALA DO ALUNO: Ah, então faço 15 dividido por 100 e multiplico por 80? Dá 12 reais.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 2\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES LIBERADAS: proximo_passo, pedir_justificativa, pedir_verificacao",
+ "saida": {
+  "intencao": "proximo_passo",
+  "justificativa": "O aluno calculou corretamente o aumento e pode avançar para encontrar o novo preço.",
+  "fala": "Isso, o aumento é de R$ 12. Como você encontra o novo preço da camiseta?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2701
+}

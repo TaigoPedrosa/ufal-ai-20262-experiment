@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: 18 e 12 são os gastos, e 50 era o dinheiro que ele tinha antes.\nTutor: Para achar o total gasto, reúna o valor do lanche e o do ônibus. Que conta representa isso?\nAluno: 18 + 12, que dá 30.\nTutor: Isso, os gastos somam R$ 30. Como você pode usar esse total para descobrir quanto sobrou dos R$ 50?\nFALA DO ALUNO: 'Somando os 30 aos 50, dá R$ 80, né?'",
+ "saida": {
+  "resposta_final": {
+   "valor": 80,
+   "trecho": "Somando os 30 aos 50, dá R$ 80",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 30,
+    "trecho": "os 30",
+    "negado": false
+   },
+   {
+    "valor": 50,
+    "trecho": "aos 50",
+    "negado": false
+   },
+   {
+    "valor": 80,
+    "trecho": "dá R$ 80",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 30,
+    "operacao": "+",
+    "b": 50,
+    "resultado": 80,
+    "trecho": "Somando os 30 aos 50, dá R$ 80"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 4809
+}

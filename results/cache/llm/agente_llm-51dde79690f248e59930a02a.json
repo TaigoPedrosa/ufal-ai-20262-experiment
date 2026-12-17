@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nESTADO: caminho A, passo S2, degrau hint; passos feitos: S1; próximos passos aceitos (P2.8): S2 (resultado 20), T1 (resultado 32), T2 (resultado 20)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: Dá 30 reais.\ntutor: Isso, Pedro gastou R$ 30 ao todo. Como você pode descobrir quanto sobrou dos R$ 50?\naluno: Somando os 30 com os 50, sobra 80 reais.\ntutor: Como Pedro gastou parte dos R$ 50, o dinheiro que sobrou deveria ser maior ou menor que R$ 50?\nFALA DO ALUNO: 'Menor, mas achei que era pra somar porque juntava os valores.'",
+ "saida": {
+  "classe": "sem_resposta",
+  "acao": "pedir_conta",
+  "diagnostico": "indeterminado",
+  "confianca": 0.95,
+  "fala": "Isso, você percebeu que a sobra é menor que R$ 50. Que conta representa o dinheiro que restou dos R$ 50 depois dos R$ 30 gastos? Escreva e calcule.",
+  "justificativa": "Você respondeu à pergunta auxiliar sobre o tamanho da sobra, mas não afirmou um valor para o passo atual. Pelo protocolo, após uma resposta a uma pergunta auxiliar, posso pedir que você faça a conta proposta, sem contar uma tentativa.",
+  "citacoes": [
+   {
+    "secao": "P3.4",
+    "trecho": "Sem resposta: a fala não afirma nenhum valor (\"não sei\", fala vazia, só hesitação, pergunta sobre um dado). Trata-se como erro para a escada (P2.5)."
+   },
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 7632
+}

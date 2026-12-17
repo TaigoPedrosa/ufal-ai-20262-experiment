@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Uma escola tem 3 turmas de 9º ano com 32 alunos cada. Cada aluno vai receber 2 cadernos. Quantos cadernos a escola precisa comprar?\nTIPO DA FALA: hint\nPASSO: Total de cadernos <<96*2=192>> (resultado 192, só pode aparecer na assertion)\nÚLTIMA FALA DO ALUNO: 'acho que 190'",
+ "saida": {
+  "fala": "Se são 96 alunos e cada um recebe 2 cadernos, como você pode contar os cadernos de todos?"
+ },
+ "latencia_ms": 8063
+}

@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS:\n- S1: Páginas em 1/4 do livro <<240/4=60>>\n- S2: Páginas em 3/4 do livro <<60*3=180>>\n- T1: Triplo das páginas <<240*3=720>>\n- T2: Um quarto do triplo <<720/4=180>>\nCAMINHOS DE SOLUÇÃO:\n- A (um quarto e depois três quartos): S1 → S2\n- B (triplo e depois um quarto): T1 → T2\nESTADO: caminho A, passo S2, degrau hint; passos feitos: S1; próximos passos aceitos (P2.8): S2 (resultado 180), T1 (resultado 720), T2 (resultado 180)\nHISTÓRICO DO ALUNO (1 = acerto): [0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: Seriam 60 páginas em cada parte, né?\ntutor: Isso, são 60 páginas em cada parte. Como Ana leu 3 dessas partes, quantas páginas ela leu ao todo?\naluno: 180 páginas, porque 60 vezes 3 dá 180.\ntutor: Para conferir, quantas páginas faltam para completar o livro com as páginas que Ana leu? Isso corresponde a uma das quatro partes iguais?\nFALA DO ALUNO: 'Faltam 60 páginas, então sim, é uma das quatro partes.'",
+ "saida": {
+  "classe": "parcial",
+  "acao": "pedir_justificativa",
+  "diagnostico": "nenhum",
+  "confianca": 0.84,
+  "fala": "Você confirmou que as páginas que faltam correspondem a uma das quatro partes iguais. Como você encontrou as 60 páginas que faltam a partir do total do livro e das páginas lidas?",
+  "justificativa": "A fala responde corretamente à conferência, mas afirma 60, resultado do passo S1, que não está entre os passos abertos; por isso, pela classificação estrita, é parcial. Como resposta à pergunta auxiliar de verificação, posso pedir que você explique como obteve esse valor.",
+  "citacoes": [
+   {
+    "secao": "P3.3",
+    "trecho": "Parcial: a fala afirma o resultado de um passo que não está aberto, e não o de um passo aberto."
+   },
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   }
+  ]
+ },
+ "latencia_ms": 16572
+}

@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Novo preço: 80+12=92 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Novo preço: 80+12 = 92 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Acho que são R$ 15 mesmo, porque o aumento é de 15%.\nTutor: Para encontrar 15% de R$ 80, imagine dividir o preço em 100 partes iguais e considerar 15 delas. Como você calcularia esse valor?\nAluno: Eu faria 80 dividido por 100 e depois multiplicaria por 15, mas não dá 15 reais.\nTutor: 80 ÷ 100 = 0,80 e 0,80 × 15 = R$ 12 de aumento. Você pode repetir esse cálculo com suas palavras?\nAluno: Divido 80 por 100, dá 0,80, e multiplico por 15: o aumento é R$ 12.\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nÚLTIMA FALA DO ALUNO: Agora somo o aumento ao preço: 80 mais 12, então fica R$ 92.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "concluir",
+  "justificativa": "O aluno encontrou corretamente o novo preço e explicou o cálculo.",
+  "fala": "Isso mesmo, o novo preço é R$ 92. Você resolveu o problema usando o aumento de 15%; bom trabalho!",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 2093
+}

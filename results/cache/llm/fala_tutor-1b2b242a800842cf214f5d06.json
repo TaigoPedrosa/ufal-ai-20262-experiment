@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Uma torneira enche um tanque em 6 horas. Em quanto tempo 3 torneiras iguais a ela enchem o mesmo tanque?\nTIPO DA FALA: concluir\nPASSO: Tempo com 3 torneiras <<6/3=2>>\nÚLTIMA FALA DO ALUNO: '2 horas'",
+ "saida": {
+  "fala": "Parabéns, você resolveu o problema: três torneiras enchem o tanque em 2 horas!"
+ },
+ "latencia_ms": 6210
+}

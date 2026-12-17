@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPASSOS:\n- S1: Valor por pessoa <<215/5=43>>\n- T1: Parte de R$ 200 por pessoa <<200/5=40>>\n- T2: Parte de R$ 15 por pessoa <<15/5=3>>\n- T3: Valor por pessoa <<40+3=43>>\nCAMINHOS DE SOLUÇÃO:\n- A (dividir a conta): S1\n- B (decompor em 200 e 15 e dividir cada parte): T1 → T2 → T3\n- C (decompor, na outra ordem): T2 → T1 → T3\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 43), T1 (resultado 40), T2 (resultado 3), T3 (resultado 43)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\naluno: posso separar em 200 e 15 e dividir mais fácil\ntutor: Boa estratégia. Qual é a primeira conta que você faria ao separar 215 em 200 e 15?\nFALA DO ALUNO: 'Dividiria 200 por 5 e 15 por 5. Aí dá 40 e 5.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "apontar_conta",
+  "diagnostico": "conta_errada",
+  "confianca": 0.95,
+  "fala": "Você acertou que 200 ÷ 5 dá 40, mas revise a conta 15 ÷ 5: quanto dá essa divisão?",
+  "justificativa": "A fala inclui um resultado incorreto para 15 ÷ 5, embora 40 seja correto para 200 ÷ 5. Como há uma conta errada identificável, peço que você a refaça sem fornecer o valor correto.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P5.8",
+    "trecho": "conta_errada: uma conta que o aluno mostra, explícita ou implícita, está errada (\"8 dá 4\" ao dividir por 4). O tutor aponta essa conta e pede que o aluno a refaça, sem usar o valor errado."
+   },
+   {
+    "secao": "P6.1",
+    "trecho": "apontar_conta (indicar a conta errada, P5.8)"
+   }
+  ]
+ },
+ "latencia_ms": 12458
+}

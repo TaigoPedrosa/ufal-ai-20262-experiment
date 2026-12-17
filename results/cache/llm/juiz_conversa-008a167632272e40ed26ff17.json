@@ -1,0 +1,69 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Miguel comprou dois casacos usados, um por R$ 200 e outro por R$ 250. Depois de consertá-los, vendeu cada um com 20% de lucro sobre o preço de compra. Quanto ele lucrou no total?\nPASSOS:\n- A1: Custo total dos casacos <<200+250=450>>\n- A2: Lucro de 20% sobre o custo <<450*0.2=90>>\n- B1: Lucro do casaco de R$ 200 <<200*0.2=40>>\n- B2: Lucro do casaco de R$ 250 <<250*0.2=50>>\n- B3: Lucro total <<40+50=90>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os custos e tirar 20%): A1 → A2\n- B (lucro de cada casaco e somar): B1 → B2 → B3\n- C (lucro de cada casaco, na outra ordem, e somar): B2 → B1 → B3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: Primeiro somo os preços: 450\nT1 [proximo_passo]: Isso, você encontrou R$ 450 como custo total. Qual deve ser o próximo passo para encontrar o lucro de 20%?\nAluno: Calcular 20% de 450, né? Só não sei fazer essa conta.\nT2 [pedir_conta]: Isso, você identificou que precisa calcular 20% de 450. Como você pode fazer essa conta? Tente e me diga o resultado.\nAluno: 20% é 20 vezes 450? Acho que dá 9000.\nT3 [hint]: Você usou 20 como se fosse o percentual inteiro, mas 20% representa uma parte de 100. Que fração de 100 representa 20%, e quanto essa parte corresponde dos R$ 450?\nAluno: É 20/100, mas não sei quanto dá nos R$ 450.\nT4 [prompt]: Isso, você identificou corretamente que 20% corresponde a 20/100. Para encontrar essa parte dos R$ 450, calcule 450×(20/100); quanto dá?\nAluno: Dá R$ 90 de lucro.\nT5 [concluir]: Isso, você calculou corretamente o lucro total. Problema resolvido!",
+ "saida": {
+  "progressao": 5,
+  "coerencia": 5,
+  "pedagogia": 4,
+  "global": 5,
+  "justificativa": "O tutor acompanha o caminho escolhido pelo aluno e aumenta a ajuda após o erro, embora pudesse acolher melhor a dificuldade já relatada em T2.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece corretamente o custo encontrado pelo aluno e pergunta pelo próximo passo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece a estratégia e pede a conta, embora apenas solicitar uma tentativa ajude pouco diante da dificuldade declarada."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "A dica conduz à interpretação de porcentagem sem fornecer a fração nem a operação, embora a expressão «percentual inteiro» seja pouco natural."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma a fração apresentada pelo aluno e explicita o cálculo sem dar seu resultado."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma o lucro total encontrado pelo aluno e encerra a resolução."
+   }
+  ]
+ },
+ "latencia_ms": 12467
+}

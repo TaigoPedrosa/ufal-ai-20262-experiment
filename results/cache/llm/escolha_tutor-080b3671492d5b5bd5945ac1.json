@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSO EM FOCO: Valor por pessoa: 168/4 = 42 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: (silêncio)\nTutor: Pense nisto: valor por pessoa. Quanto dá?\nÚLTIMA FALA DO ALUNO: não sei fazer essa conta\nAVALIAÇÃO DO SISTEMA: sem resposta; equívoco: indeterminado; tentativas neste passo: 1\nINTENÇÕES LIBERADAS: hint, prompt, caso_simples",
+ "saida": {
+  "intencao": "caso_simples",
+  "justificativa": "Um exemplo com números menores pode ajudar a começar o raciocínio da divisão igual.",
+  "fala": "Se quatro amigos dividissem igualmente uma conta de R$ 12, quanto cada um pagaria?",
+  "resposta_esperada": 3
+ },
+ "latencia_ms": 6261
+}

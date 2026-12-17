@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nCONVERSA RECENTE:\nAluno: Porque 40% é 40 de cada 100, então em 250 dá pra multiplicar por 0,4.\nTutor: Vamos testar a mesma ideia com um total menor: se fossem 10 alunos, quantos prefeririam futebol com 40%?\nAluno: Seriam 4 alunos, porque 40% de 10 dá 4.\nTutor: Você usou 0,4 para representar 40%. Qual conta faria agora para aplicar essa ideia aos 250 alunos?\nFALA DO ALUNO: '250 × 0,4 = 100, então 100 alunos preferem futebol.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 100,
+   "trecho": "250 × 0,4 = 100, então 100 alunos preferem futebol",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 250,
+    "trecho": "250 × 0,4",
+    "negado": false
+   },
+   {
+    "valor": 0.4,
+    "trecho": "0,4",
+    "negado": false
+   },
+   {
+    "valor": 100,
+    "trecho": "100",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 250,
+    "operacao": "*",
+    "b": 0.4,
+    "resultado": 100,
+    "trecho": "250 × 0,4 = 100"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2248
+}

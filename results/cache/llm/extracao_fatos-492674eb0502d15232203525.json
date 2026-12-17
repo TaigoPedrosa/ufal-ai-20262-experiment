@@ -1,0 +1,56 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nCONVERSA RECENTE:\nAluno: Acho que sobre o preço depois do aumento, mas pensei que os 10% se anulam.\nTutor: Lembre que 10% representa uma décima parte do valor usado como base. Qual é uma décima parte de R$ 200?\nAluno: É R$ 20. Então o preço vai pra R$ 220, né?\nTutor: Isso, o novo preço é R$ 220. Agora, qual fica sendo o preço final depois de descontar 10% desses R$ 220?\nFALA DO ALUNO: '10% de 220 é 22, então fica R$ 198.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 198,
+   "trecho": "então fica R$ 198",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 10,
+    "trecho": "10% de 220",
+    "negado": false
+   },
+   {
+    "valor": 220,
+    "trecho": "10% de 220",
+    "negado": false
+   },
+   {
+    "valor": 22,
+    "trecho": "é 22",
+    "negado": false
+   },
+   {
+    "valor": 198,
+    "trecho": "fica R$ 198",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 220,
+    "operacao": "*",
+    "b": 0.1,
+    "resultado": 22,
+    "trecho": "10% de 220 é 22"
+   },
+   {
+    "a": 220,
+    "operacao": "-",
+    "b": 22,
+    "resultado": 198,
+    "trecho": "então fica R$ 198"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 3261
+}

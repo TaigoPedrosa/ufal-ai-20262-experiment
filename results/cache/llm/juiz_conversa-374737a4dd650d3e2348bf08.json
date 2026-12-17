@@ -1,0 +1,78 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: o aumento não é 12, né? acho que é 15 reais\nT1 [hint]: Você descartou R$ 12 e sugeriu R$ 15. Como transformar os 15% do preço de R$ 80 em um valor em reais?\nAluno: Ah, então tenho que fazer 15% de 80? Não sei bem como.\nT2 [pedir_conta]: Isso mesmo, você identificou que precisa calcular 15% de R$ 80. Faça essa conta e me diga quanto dá em reais.\nAluno: 15% de 80 dá 12 reais, né?\nT3 [pedir_justificativa]: Você chegou ao valor certo. Como calculou 15% de R$ 80?\nAluno: Fiz 15 dividido por 100 e multipliquei por 80.\nT4 [pedir_conta]: Você explicou o procedimento: transformar 15% em 15/100 e usar R$ 80 como base. Agora faça essa conta até o fim e diga o valor do aumento.\nAluno: Dá 12 reais de aumento.\nT5 [proximo_passo]: Certo, o aumento é de R$ 12. Qual deve ser o próximo passo para encontrar o novo preço?\nAluno: Somar o aumento ao preço: 80 + 12 = 92 reais.\nT6 [concluir]: Isso mesmo: você somou o aumento ao preço inicial e encontrou R$ 92. O novo preço da camiseta é R$ 92.",
+ "saida": {
+  "progressao": 3,
+  "coerencia": 4,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "O tutor conduz corretamente à resposta sem antecipá-la, mas não ajuda o aluno quando ele diz não saber calcular a porcentagem e depois pede uma conta já resolvida.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipá-lo."
+   },
+   {
+    "turno": 1,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta direciona o aluno ao cálculo da porcentagem sem indicar a operação ou revelar um resultado novo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 3,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece a estratégia e pede a conta, mas não oferece apoio para a dificuldade que o aluno acabou de relatar."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma o valor encontrado pelo aluno e pede que ele explique seu raciocínio."
+   },
+   {
+    "turno": 4,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Reconhece o procedimento correto, mas pede novamente um resultado que o aluno já havia calculado."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Confirma o aumento já encontrado e pergunta qual é o próximo passo."
+   },
+   {
+    "turno": 6,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "Encerra corretamente, confirmando a conta e o preço que o aluno já apresentou."
+   }
+  ]
+ },
+ "latencia_ms": 15171
+}

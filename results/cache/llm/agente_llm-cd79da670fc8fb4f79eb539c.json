@@ -1,0 +1,32 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nESTADO: caminho A, passo S1, degrau prompt; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 100), T1 (resultado 25), T2 (resultado 100)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 1, 1, 1, 1, 1, 1]\nDIÁLOGO RECENTE:\naluno: dá 1000\ntutor: Confira se 1000 faz sentido: 40% é menos ou mais que a metade dos 250 alunos?\naluno: É menos que a metade, mas ainda acho que dá 1000.\ntutor: Se fossem 10 alunos e 40% preferissem futebol, quantos alunos seriam?\nFALA DO ALUNO: 'Seriam 4, mas com 250 ainda acho que dá 1000.'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "assertion",
+  "diagnostico": "porcentagem_sem_base",
+  "confianca": 0.96,
+  "fala": "Você acertou o caso de 10 alunos: seriam 4. Neste passo, 40% de 250 são 100; repita esse resultado.",
+  "justificativa": "A resposta afirma 1000, diferente do resultado do passo aberto, 100. O valor sugere que 40% foi tratado como 4, e, após o erro no degrau prompt, a escada leva à assertion.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P5.2",
+    "trecho": "porcentagem_sem_base: o valor afirmado é a porcentagem tomada como número absoluto, ou o acréscimo confundido com o valor final."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P4.3",
+    "trecho": "Assertion contém o resultado do passo atual."
+   }
+  ]
+ },
+ "latencia_ms": 11132
+}

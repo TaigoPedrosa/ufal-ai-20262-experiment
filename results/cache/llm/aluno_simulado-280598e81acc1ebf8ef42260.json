@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nPRIMEIRA IDEIA: posso separar em 200 e 15 e dividir mais fácil\nEQUÍVOCO: conta errada (Conta implícita errada: 15 ÷ 5 = 5 (P5.8); só a extração vê o ÷ 5.)\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: posso separar em 200 e 15 e dividir mais fácil\nTutor: Boa ideia separar a conta em R$ 200 e R$ 15. Quais contas você faria para descobrir quanto cada pessoa paga em cada parte?\nSua próxima fala:",
+ "saida": {
+  "fala": "Divido 200 por 5 e 15 por 5; acho que dá 40 e 5."
+ },
+ "latencia_ms": 2210
+}

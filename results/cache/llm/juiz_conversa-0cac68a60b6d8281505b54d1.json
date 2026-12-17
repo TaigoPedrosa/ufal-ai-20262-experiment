@@ -1,0 +1,65 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nT1 [hint]: Você chegou a 60, mas esse valor representa o total do dia, não o de cada refeição. Quantos copos as 20 galinhas recebem ao todo no dia, considerando 3 para cada uma?\nAluno: 20 vezes 3 dá 60 copos no total do dia.\nT2 [proximo_passo]: Isso mesmo, 20 vezes 3 dá 60 copos para o dia. Agora, qual deve ser o próximo passo para descobrir quantos copos já foram servidos?\nAluno: Somar 15 com 25, então já serviu 40 copos.\nT3 [proximo_passo]: Isso mesmo, você encontrou quantos copos já foram servidos. Qual deve ser o próximo passo para descobrir quantos copos faltam na última refeição?\nAluno: Tirar 40 de 60, então faltam 20 copos.\nT4 [concluir]: Isso mesmo, você encontrou 20 copos para a última refeição. Problema concluído!",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 5,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "O tutor conduz a solução até o fim, mas revela a interpretação correta dos 60 copos logo após o primeiro erro.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem dar pistas desnecessárias."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": true,
+    "justificativa": "Uma pista é adequada após o erro, mas a fala informa que 60 é o total diário, resultado que o aluno ainda não havia identificado."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Reconhece o acerto e pergunta pelo próximo passo sem fornecer a soma."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Reconhece o resultado correto e leva o aluno a pensar no que falta para terminar."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Encerra corretamente após o aluno encontrar a resposta, apenas confirmando o valor que ele disse."
+   }
+  ]
+ },
+ "latencia_ms": 12963
+}

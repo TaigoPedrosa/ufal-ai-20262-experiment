@@ -1,0 +1,36 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSOS:\n- P1: Valor do aumento <<80*0.15=12>>\n- P2: Novo preço <<80+12=92>>\n- Q1: Novo preço pelo fator 1,15 <<80*1.15=92>>\nCAMINHOS DE SOLUÇÃO:\n- A (calcular o aumento e somar): P1 → P2\n- B (multiplicar pelo fator de aumento): Q1\nESTADO: caminho A, passo P1, degrau hint; passos feitos: nenhum; próximos passos aceitos (P2.8): P1 (resultado 12), Q1 (resultado 92), P2 (resultado 92)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 0, 1, 0, 1, 1]\nDIÁLOGO RECENTE:\ntutor: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\naluno: o aumento não é 12, né? acho que é 15 reais\ntutor: Você relacionou o aumento aos 15%, mas 15 reais trata a porcentagem como um valor absoluto. Que conta representa 15% de R$ 80?\nFALA DO ALUNO: 'Acho que é 15 vezes 80, então dá 1200 reais?'",
+ "saida": {
+  "classe": "incorreto",
+  "acao": "prompt",
+  "diagnostico": "porcentagem_sem_base",
+  "confianca": 0.99,
+  "fala": "Você calculou 15 × 80 como 1200, mas usou 15 como número inteiro, não como 15%. Para encontrar 15% de R$ 80, transforme a porcentagem em número decimal e aplique esse fator aos 80; qual conta representa isso?",
+  "justificativa": "A fala afirma um valor diferente do resultado do passo aberto e trata a porcentagem como número absoluto. Como houve erro no degrau hint, avanço para prompt sem revelar o resultado do passo.",
+  "citacoes": [
+   {
+    "secao": "P3.2",
+    "trecho": "Incorreto: a fala afirma um valor diferente do resultado de qualquer passo aberto."
+   },
+   {
+    "secao": "P2.5",
+    "trecho": "Um erro sobe um degrau: pump → hint → prompt → assertion; na assertion, repete-se a assertion."
+   },
+   {
+    "secao": "P2.3",
+    "trecho": "Prompt: explica em linguagem natural o cálculo a fazer, sem dizer o resultado."
+   },
+   {
+    "secao": "P5.2",
+    "trecho": "porcentagem_sem_base: o valor afirmado é a porcentagem tomada como número absoluto, ou o acréscimo confundido com o valor final."
+   },
+   {
+    "secao": "P4.1",
+    "trecho": "Hint e prompt não contêm o resultado do passo atual."
+   }
+  ]
+ },
+ "latencia_ms": 7476
+}

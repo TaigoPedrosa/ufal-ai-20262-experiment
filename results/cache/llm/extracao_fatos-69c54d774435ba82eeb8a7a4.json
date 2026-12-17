@@ -1,0 +1,49 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Cinco amigos dividiram igualmente uma conta de R$ 215 na pizzaria. Quanto cada um pagou?\nCONVERSA RECENTE:\nAluno: posso separar em 200 e 15 e dividir mais fácil\nTutor: Boa estratégia. Qual é a primeira conta que você faria ao separar 215 em 200 e 15?\nAluno: Dividiria 200 por 5 e 15 por 5. Aí dá 40 e 5.\nTutor: A conta com 15 é a que precisa ser revista. Tente refazê-la pensando em quantos grupos de 5 cabem em 15.\nFALA DO ALUNO: 'Ah, cabem 3 grupos de 5 em 15, então dá 3.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 3,
+   "trecho": "então dá 3",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 3,
+    "trecho": "3 grupos",
+    "negado": false
+   },
+   {
+    "valor": 5,
+    "trecho": "de 5",
+    "negado": false
+   },
+   {
+    "valor": 15,
+    "trecho": "em 15",
+    "negado": false
+   },
+   {
+    "valor": 3,
+    "trecho": "então dá 3",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 15,
+    "operacao": "/",
+    "b": 5,
+    "resultado": 3,
+    "trecho": "cabem 3 grupos de 5 em 15, então dá 3"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 4595
+}

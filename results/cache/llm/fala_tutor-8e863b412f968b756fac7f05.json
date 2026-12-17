@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nESTRATÉGIA SEGUIDA: aumento e desconto em reais\nPASSO EM CURSO: Valor do desconto: 220*0.1 = 22 (este resultado só pode aparecer em resposta_dada)\nCONVERSA ATÉ AQUI:\nAluno: volta pra 200, né? sobe 10 e desce 10\nTutor: Pense nisto: valor do aumento. Quanto dá?\nAluno: 22\nTutor: Você precisa multiplicar 200 por 0,1. Quanto dá?\nAluno: 20\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nÚLTIMA FALA DO ALUNO: 220\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum\nTIPO DA FALA: proximo_passo",
+ "saida": {
+  "fala": "Isso, o novo preço é R$ 220. Como você pode descobrir o desconto de 10% sobre esse preço?"
+ },
+ "latencia_ms": 6578
+}

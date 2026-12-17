@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSO EM FOCO: Quanto sobrou: 50-30 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Eu somaria 50 com 30, porque achei que era pra juntar tudo.\nTutor: Por que você acha que somar 50 com 30 mostra quanto dinheiro sobrou?\nAluno: Porque achei que era pra juntar os valores do problema, então dá 80.\nTutor: Você está juntando o dinheiro que tinha aos gastos. Depois de gastar, o saldo deveria ser maior ou menor que R$ 50?\nAluno: Menor, mas eu ainda não entendi por que não soma.\nTutor: Se Pedro tivesse R$ 5 e gastasse R$ 2 no lanche e R$ 1 no ônibus, quanto sobraria?\nÚLTIMA FALA DO ALUNO: Eu somaria tudo também: 5 + 2 + 1 = 8.\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 2\nCONTAS ERRADAS DO ALUNO: 2 + 1 = 8 (o certo é 3)\nAGENTES QUE DISCORDARAM DA AVALIAÇÃO: Neuro-simbólico: incorreto\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa, hint, caso_simples\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "Você ainda está juntando o dinheiro inicial aos gastos, então é importante entender como escolheu essa estratégia.",
+  "fala": "Como você decidiu que juntar os três valores mostraria quanto sobrou?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3130
+}

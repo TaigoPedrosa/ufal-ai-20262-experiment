@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSO EM FOCO: Ração da última refeição: 60-40 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: São 60 copos por refeição, então 60 vezes 3 dá 180 no dia\nTutor: Você encontrou 60 copos por refeição. Quanto já foi servido de manhã e à tarde?\nAluno: Já foram 15 mais 25, então 40 copos.\nTutor: Isso, já foram servidos 40 copos. Como você pode descobrir quantos copos faltam para completar o total do dia?\nÚLTIMA FALA DO ALUNO: Faço 180 menos 40, então faltam 140 copos.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: chute: nenhuma regra de equívoco casa com o valor; tentativas neste passo: 0\nAGENTES QUE DISCORDARAM DA AVALIAÇÃO: Regras: parcial; Rede Bayesiana: parcial\nINTENÇÕES LIBERADAS: hint, pedir_justificativa, pedir_verificacao, encorajar\nA TENTATIVA ANTERIOR VIOLOU: P4.2: dica com palavra de operação",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "O valor 180 parece vir de interpretar os 3 copos como sendo por refeição; vale entender como você chegou a esse total diário.",
+  "fala": "Os 3 copos são para cada galinha ao longo do dia. Como você chegou a 180 copos no total diário?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 19293
+}

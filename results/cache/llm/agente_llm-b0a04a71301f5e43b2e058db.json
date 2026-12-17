@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS:\n- S1: Ração total do dia <<3*20=60>>\n- S2: Ração já servida <<15+25=40>>\n- S3: Ração da última refeição <<60-40=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (ração do dia, servida, restante): S1 → S2 → S3\n- B (ração servida, do dia, restante): S2 → S1 → S3\nESTADO: caminho A, passo S1, degrau hint; passos feitos: S2; próximos passos aceitos (P2.8): S1 (resultado 60), S3 (resultado 20)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: Juntando os dois horários, dá 15 + 25 = 40 copos servidos.\ntutor: Isso, já foram servidos 40 copos. Quantos copos as 20 galinhas precisam ao todo no dia, se cada uma recebe 3?\naluno: São 60 por refeição, então no dia todo elas precisam de 180 copos.\ntutor: Confira esse total: se 180 copos fossem divididos igualmente entre as 20 galinhas, quantos copos caberiam a cada uma?\nFALA DO ALUNO: 'Dariam 9 copos pra cada uma; acho que tá certo porque são 3 por refeição.'",
+ "saida": {
+  "classe": "correto",
+  "acao": "pedir_justificativa",
+  "diagnostico": "nenhum",
+  "confianca": 0.91,
+  "fala": "Você conferiu corretamente que 180 copos divididos entre 20 galinhas dariam 9 para cada uma. Mas o enunciado diz 3 copos por galinha no dia, divididos em 3 refeições; como essa informação se encaixa com os 9 copos por galinha?",
+  "justificativa": "A resposta à pergunta auxiliar de verificação está correta, então peço que você justifique como ela se relaciona com o enunciado antes de avançar.",
+  "citacoes": [
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 9974
+}

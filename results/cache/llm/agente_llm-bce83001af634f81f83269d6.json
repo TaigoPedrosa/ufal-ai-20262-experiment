@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nPASSOS:\n- S1: Páginas em 1/4 do livro <<240/4=60>>\n- S2: Páginas em 3/4 do livro <<60*3=180>>\n- T1: Triplo das páginas <<240*3=720>>\n- T2: Um quarto do triplo <<720/4=180>>\nCAMINHOS DE SOLUÇÃO:\n- A (um quarto e depois três quartos): S1 → S2\n- B (triplo e depois um quarto): T1 → T2\nESTADO: caminho A, passo S1, degrau pump; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 60), T1 (resultado 720), S2 (resultado 180), T2 (resultado 180)\nHISTÓRICO DO ALUNO (1 = acerto): [0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: Em 4 partes iguais, né? Mas ainda não sei o que fazer.\ntutor: Isso: são 4 partes iguais. Qual conta você faria para descobrir quantas páginas há em uma dessas partes?\naluno: Acho que é 240 dividido por 4, né? Mas fico meio inseguro.\ntutor: Como você pensou para escolher essa conta?\nFALA DO ALUNO: 'Porque as 240 páginas ficam divididas em 4 partes iguais, mas posso estar confundindo.'",
+ "saida": {
+  "classe": "estrategia",
+  "acao": "pedir_conta",
+  "diagnostico": "indeterminado",
+  "confianca": 0.88,
+  "fala": "Você relacionou as 4 partes iguais à divisão. Agora faça a conta que propôs: quanto é 240 dividido por 4?",
+  "justificativa": "Você explicou o raciocínio por trás da operação, sem afirmar um resultado. Pelo protocolo, quando o aluno propõe uma estratégia, o tutor pede que ele faça a conta.",
+  "citacoes": [
+   {
+    "secao": "P3.9",
+    "trecho": "Estratégia: a fala propõe como calcular (\"posso separar em 160 e 8 e dividir\") sem afirmar um resultado."
+   },
+   {
+    "secao": "P2.9",
+    "trecho": "Estratégia: quando o aluno propõe como fazer o passo, o tutor pede que ele faça a conta proposta (ação pedir_conta), sem subir de degrau, como no pump do MWPTutor (§4.4)."
+   }
+  ]
+ },
+ "latencia_ms": 6692
+}

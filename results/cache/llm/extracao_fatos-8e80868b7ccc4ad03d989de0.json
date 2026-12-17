@@ -1,0 +1,34 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nCONVERSA RECENTE:\nAluno: Multiplico 20 por 3, aí dá 60 copos no dia.\nTutor: Isso, você encontrou 60 copos para o dia. Quanto ela já serviu de manhã e à tarde, ao todo?\nAluno: Já serviu 15 mais 25, então 40 copos.\nTutor: Certo, já foram servidos 40 copos. Quantos dos 60 copos do dia ainda faltam servir?\nFALA DO ALUNO: 'Faltam 20 copos.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 20,
+   "trecho": "Faltam 20 copos.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 20,
+    "trecho": "Faltam 20 copos.",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 60,
+    "operacao": "-",
+    "b": 40,
+    "resultado": 20,
+    "trecho": "Faltam 20 copos."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2469
+}

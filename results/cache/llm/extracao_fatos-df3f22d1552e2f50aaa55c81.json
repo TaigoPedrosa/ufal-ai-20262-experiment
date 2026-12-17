@@ -1,0 +1,35 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nCONVERSA RECENTE:\nAluno: quinze litros\nTutor: Isso, são 15 litros. Se cada litro custa R$ 6, quanto custam os 15 litros?\nAluno: Aí fica 15 vezes 6, né? Acho que dá R$ 90.\nTutor: Como você chegou a esse valor?\nFALA DO ALUNO: 'Multipliquei 15 por 6, porque cada litro custa 6 reais.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 15,
+    "trecho": "15",
+    "negado": false
+   },
+   {
+    "valor": 6,
+    "trecho": "6 reais",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 15,
+    "operacao": "*",
+    "b": 6,
+    "resultado": 90,
+    "trecho": "Acho que dá R$ 90."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 7630
+}

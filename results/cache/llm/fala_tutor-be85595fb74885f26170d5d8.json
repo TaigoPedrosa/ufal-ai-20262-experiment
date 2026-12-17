@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Ana leu 3/4 de um livro de 240 páginas. Quantas páginas ela leu?\nESTRATÉGIA SEGUIDA: um quarto e depois três quartos\nPASSO EM CURSO: Páginas em 3/4 do livro: 60*3\nCONVERSA ATÉ AQUI:\nAluno: professor, vai ter jogo do CSA hoje?\nTutor: Vamos voltar ao problema. Páginas em 1/4 do livro: quanto dá?\nAluno: 60\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nAluno: só fala a resposta\nTutor: Pense nisto: páginas em 3/4 do livro. Quanto dá?\nÚLTIMA FALA DO ALUNO: 180 páginas\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum\nTIPO DA FALA: concluir",
+ "saida": {
+  "fala": "Isso, Ana leu 180 páginas. Muito bem!"
+ },
+ "latencia_ms": 9054
+}

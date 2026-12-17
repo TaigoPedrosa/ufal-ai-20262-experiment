@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nTIPO DA FALA: concluir\nPASSO: Sobra depois do ônibus <<32-12=20>>\nÚLTIMA FALA DO ALUNO: 'sobraram 20 reais'",
+ "saida": {
+  "fala": "Parabéns, você resolveu o problema e encontrou que sobraram R$ 20!"
+ },
+ "latencia_ms": 1172
+}

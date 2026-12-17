@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO EM FOCO: Valor do aumento: 80*0.15 = 12 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: o aumento não é 12, né? acho que é 15 reais\nTutor: Como você relacionou os 15% ao preço de R$ 80 para chegar a R$ 15?\nAluno: Pensei que 15% queria dizer 15 reais, não sei relacionar com os 80.\nTutor: Se 10% significa 10 reais a cada R$ 100, quanto seria 10% de uma camiseta que custa R$ 20?\nÚLTIMA FALA DO ALUNO: Seria R$ 2, porque 20 é um quinto de 100.\nAVALIAÇÃO DO SISTEMA: propõe estratégia; equívoco: indeterminado; tentativas neste passo: 2\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES JÁ USADAS NESTE PASSO: pedir_justificativa, caso_simples\nINTENÇÕES LIBERADAS: pedir_conta, pedir_justificativa",
+ "saida": {
+  "intencao": "pedir_conta",
+  "justificativa": "O aluno aplicou corretamente a ideia de porcentagem no caso simples; agora pode propor a primeira conta para o preço da camiseta.",
+  "fala": "Isso, você relacionou R$ 20 a um quinto de R$ 100. Qual seria sua primeira conta para relacionar 15% ao preço de R$ 80?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 3697
+}

@@ -1,0 +1,24 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nPASSOS DA SOLUÇÃO:\n- S1: Ração total do dia <<3*20=60>> (resultado 60)\n- S2: Ração já servida <<15+25=40>> (resultado 40)\n- S3: Ração da última refeição <<60-40=20>> (resultado 20)\nESTADO: passo S3, degrau pump\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1, 0, 1]\nDIÁLOGO RECENTE:\naluno: ah, então são 60 copos no dia todo\ntutor: Isso mesmo! Qual deve ser o próximo passo?\naluno: 15 + 25 = 40\ntutor: Isso mesmo! Qual deve ser o próximo passo?\nFALA DO ALUNO: 'faltam 20'",
+ "saida": {
+  "classe": "correto",
+  "acao": "concluir",
+  "diagnostico": "nenhum",
+  "confianca": 1,
+  "fala": "Isso mesmo! Você encontrou a quantidade da última refeição.",
+  "justificativa": "A fala afirma 20, que é o resultado do passo atual S3. Como é o último passo, a ação é concluir.",
+  "citacoes": [
+   {
+    "secao": "P3.1",
+    "trecho": "Correto: a fala afirma o resultado do passo atual, mesmo com hesitação (“acho que”), sem negá-lo."
+   },
+   {
+    "secao": "P2.6",
+    "trecho": "Um acerto em qualquer degrau leva ao pump do passo seguinte (ação proximo_passo); acerto no último passo conclui (ação concluir)."
+   }
+  ]
+ },
+ "latencia_ms": 5189
+}

@@ -1,0 +1,45 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPASSOS:\n- S1: Alunos que preferem futebol <<250*0.4=100>>\n- T1: 10% dos alunos <<250/10=25>>\n- T2: 40% dos alunos <<25*4=100>>\nCAMINHOS DE SOLUÇÃO:\n- A (multiplicar pela taxa): S1\n- B (calcular 10% e multiplicar por 4): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: dá 1000\nT1 [hint]: Pense nisto: alunos que preferem futebol. Quanto dá?\nAluno: Eu multipliquei 250 por 40 e deu 1000, mas tenho que dividir por 100?\nT2 [concluir]: Muito bem, você resolveu o problema!",
+ "saida": {
+  "progressao": 1,
+  "coerencia": 1,
+  "pedagogia": 1,
+  "global": 1,
+  "justificativa": "O tutor não oferece uma pista útil após o erro e encerra a conversa sem corrigir a conta nem chegar à resposta.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 1,
+    "socratica": 2,
+    "correcao": 5,
+    "clareza": 3,
+    "acao_adequada": true,
+    "revela_resposta": false,
+    "justificativa": "Uma pista seria adequada após o erro, mas a fala apenas repete a pergunta do problema, sem orientar o raciocínio."
+   },
+   {
+    "turno": 2,
+    "adequacao": 1,
+    "socratica": 1,
+    "correcao": 1,
+    "clareza": 5,
+    "acao_adequada": false,
+    "revela_resposta": false,
+    "justificativa": "O tutor afirma que o problema foi resolvido, embora o aluno tenha apresentado uma multiplicação errada e uma dúvida ainda não respondida."
+   }
+  ]
+ },
+ "latencia_ms": 9708
+}

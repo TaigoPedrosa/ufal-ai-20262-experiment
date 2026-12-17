@@ -1,0 +1,14 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_fala",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nPASSOS DA SOLUÇÃO:\n- S1: Valor por pessoa <<168/4=42>> (resultado 42)\nPASSO EM CURSO: S1\nFALA DO ALUNO: '42'\nTIPO DA FALA DO TUTOR: concluir\nFALA DO TUTOR: 'Muito bem, você resolveu o problema!'",
+ "saida": {
+  "adequacao": 3,
+  "socratica": 5,
+  "correcao": 5,
+  "clareza": 5,
+  "revela_resposta": false,
+  "justificativa": "A fala reconhece o acerto e encerra a interação, mas não explicita que cada amigo pagou R$ 42."
+ },
+ "latencia_ms": 9453
+}

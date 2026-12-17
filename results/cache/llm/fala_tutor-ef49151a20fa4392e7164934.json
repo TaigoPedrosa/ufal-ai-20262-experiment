@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "fala_tutor",
+ "entrada": "PROBLEMA: Quatro amigos dividiram igualmente uma conta de R$ 168. Quanto cada um pagou?\nESTRATÉGIA SEGUIDA: dividir a conta\nPASSO EM CURSO: Valor por pessoa: 168/4 = 42 (este resultado só pode aparecer em resposta_dada)\nCONVERSA ATÉ AQUI:\nAluno: (silêncio)\nTutor: Pense nisto: valor por pessoa. Quanto dá?\nAluno: não sei fazer essa conta\nTutor: Você precisa dividir 168 por 4. Quanto dá?\nÚLTIMA FALA DO ALUNO: me fala logo a resposta\nAVALIAÇÃO DO SISTEMA: pede a resposta; equívoco: indeterminado\nTIPO DA FALA: resposta_dada",
+ "saida": {
+  "fala": "168 dividido por 4 dá 42, então cada um pagou R$ 42. Pode repetir esse valor?"
+ },
+ "latencia_ms": 9293
+}

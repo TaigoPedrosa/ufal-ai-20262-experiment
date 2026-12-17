@@ -1,0 +1,27 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nCONVERSA RECENTE:\nAluno: Faço 50 mais 30, então sobram 80 reais.\nTutor: Depois de gastar dinheiro, o que sobra deve ser mais ou menos que os R$ 50 que Pedro tinha?\nAluno: Mais, porque eu somei os 30 gastos nos 50.\nTutor: Para descobrir quanto restou, retire dos R$ 50 iniciais o total de R$ 30 gasto. Que conta representa isso?\nFALA DO ALUNO: '50 menos 30? Mas não entendi por que agora tem que subtrair.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 50,
+    "trecho": "50 menos 30?",
+    "negado": false
+   },
+   {
+    "valor": 30,
+    "trecho": "50 menos 30?",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": true,
+  "propoe_estrategia": false,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 3905
+}

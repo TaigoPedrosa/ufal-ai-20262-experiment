@@ -1,0 +1,42 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Um carro faz 12 km com 1 litro de gasolina. Quantos litros ele gasta para percorrer 180 km? Se o litro custa R$ 6, quanto custa a viagem?\nPASSOS:\n- S1: Litros gastos <<180/12=15>>\n- S2: Custo da viagem <<15*6=90>>\n- T1: Custo por quilômetro <<6/12=0.5>>\n- T2: Custo da viagem <<180*0.5=90>>\nCAMINHOS DE SOLUÇÃO:\n- A (litros e depois custo): S1 → S2\n- B (custo por quilômetro e depois distância): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: quinze litros\nT1 [hint]: Pense nisto: litros gastos. Quanto dá?\nAluno: noventa reais\nT2 [redirecionar]: Vamos voltar ao problema. Custo da viagem: quanto dá?",
+ "saida": {
+  "progressao": 2,
+  "coerencia": 2,
+  "pedagogia": 2,
+  "global": 2,
+  "justificativa": "O aluno apresenta os dois resultados corretos, mas o tutor não os reconhece e repete perguntas em vez de concluir a resolução.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a pensar no primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 3,
+    "clareza": 3,
+    "revela_resposta": false,
+    "justificativa": "A pergunta não oferece uma pista útil e volta aos litros que o aluno já calculou corretamente."
+   },
+   {
+    "turno": 2,
+    "adequacao": 2,
+    "socratica": 2,
+    "correcao": 3,
+    "clareza": 4,
+    "revela_resposta": false,
+    "justificativa": "A fala tenta retomar o problema, mas pergunta pelo custo que o aluno acabou de informar corretamente."
+   }
+  ]
+ },
+ "latencia_ms": 9778
+}

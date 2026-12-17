@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSO EM FOCO: Total gasto: 18+12 = 30 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 80\nTutor: Quais números representam os gastos de Pedro e qual representa o dinheiro que ele tinha antes?\nÚLTIMA FALA DO ALUNO: 18 e 12 são os gastos, e 50 era o dinheiro que ele tinha antes.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: indeterminado; tentativas neste passo: 1\nINTENÇÕES JÁ USADAS NESTE PASSO: hint\nINTENÇÕES LIBERADAS: prompt, caso_simples, retomar_prerequisito",
+ "saida": {
+  "intencao": "prompt",
+  "justificativa": "Você identificou corretamente os dois gastos, então agora pode representar o total gasto com uma conta.",
+  "fala": "Para achar o total gasto, reúna o valor do lanche e o do ônibus. Que conta representa isso?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 7117
+}

@@ -1,0 +1,37 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nCONVERSA RECENTE:\nAluno: Acho que 15% vira 15, então seria 15 × 80? Confundi.\nTutor: Como você pensou que 15% viraria 15?\nAluno: Porque aparece 15 no 15%, aí achei que era só usar o número 15.\nTutor: Entendi de onde veio o 15. Qual conta você tentaria para representar 15% de 80?\nFALA DO ALUNO: 'Eu tentaria 15 × 80, porque ainda acho que o 15% vira só 15.'",
+ "saida": {
+  "resposta_final": null,
+  "valores_mencionados": [
+   {
+    "valor": 15,
+    "trecho": "15 × 80",
+    "negado": false
+   },
+   {
+    "valor": 80,
+    "trecho": "15 × 80",
+    "negado": false
+   },
+   {
+    "valor": 15,
+    "trecho": "15%",
+    "negado": false
+   },
+   {
+    "valor": 15,
+    "trecho": "só 15",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": true,
+  "contas": [],
+  "fora_do_tema": false,
+  "hesitacao": true
+ },
+ "latencia_ms": 3997
+}

@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO EM FOCO: Valor do aumento: 80*0.15 = 12 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: o aumento não é 12, né? acho que é 15 reais\nTutor: Como você relacionou os 15% ao preço de R$ 80 para chegar a R$ 15?\nÚLTIMA FALA DO ALUNO: Pensei que 15% queria dizer 15 reais, não sei relacionar com os 80.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: indeterminado; tentativas neste passo: 1\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES LIBERADAS: hint, prompt, caso_simples",
+ "saida": {
+  "intencao": "prompt",
+  "justificativa": "O aluno confundiu a porcentagem com uma quantia em reais, então vale esclarecer como relacioná-la ao preço sem revelar o resultado.",
+  "fala": "15% significa 15 partes de cada 100 do preço. Para descobrir o aumento, relacione essas partes aos R$ 80, em vez de tratar 15 como reais.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 5140
+}

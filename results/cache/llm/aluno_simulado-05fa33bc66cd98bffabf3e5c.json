@@ -1,0 +1,9 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "aluno_simulado",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nPRIMEIRA IDEIA: dá 1000\nEQUÍVOCO: porcentagem sem base (Aluno de histórico forte: deslize (P2.7), novo pump pedindo conferência.)\nCONVERSA:\nTutor: Vamos resolver juntos. Qual deve ser o primeiro passo?\nVocê: dá 1000\nTutor: Confira se 1000 faz sentido: 40% é menos ou mais que a metade dos 250 alunos?\nVocê: É menos que a metade, mas ainda acho que dá 1000.\nTutor: Vamos testar com um grupo menor: se houvesse 10 alunos e 40% preferissem futebol, quantos seriam?\nVocê: Seriam 4, mas não entendi como isso muda os 1000.\nTutor: Você encontrou 4 para um grupo de 10 alunos. Qual seria a primeira conta para relacionar esse grupo aos 250 alunos?\nSua próxima fala:",
+ "saida": {
+  "fala": "Eu dividiria 250 por 10 pra ver quantos grupos tem, mas ainda acho que dá 1000."
+ },
+ "latencia_ms": 3637
+}

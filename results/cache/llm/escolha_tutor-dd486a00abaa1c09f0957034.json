@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSO EM FOCO: Valor do aumento: 200*0.1 = 20 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: volta pra 200, né? sobe 10 e desce 10\nTutor: O segundo 10% é calculado sobre os mesmos R$ 200 ou sobre o preço depois do aumento?\nÚLTIMA FALA DO ALUNO: Acho que sobre o preço depois do aumento, mas pensei que os 10% se anulam.\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: porcentagem sem base: 10 trata a porcentagem como número absoluto (P5.2); tentativas neste passo: 1\nHABILIDADE ANTERIOR: EF06MA13: Resolver e elaborar problemas que envolvam porcentagens, com base na ideia de proporcionalidade\nINTENÇÕES JÁ USADAS NESTE PASSO: hint\nINTENÇÕES LIBERADAS: prompt, caso_simples, retomar_prerequisito",
+ "saida": {
+  "intencao": "retomar_prerequisito",
+  "justificativa": "Retomar a ideia de proporcionalidade ajuda a perceber que os 10% dependem do valor usado como base.",
+  "fala": "10% representa 10 a cada 100, então depende do valor-base. Quantos grupos de R$ 100 há em R$ 200?",
+  "resposta_esperada": 2
+ },
+ "latencia_ms": 4437
+}

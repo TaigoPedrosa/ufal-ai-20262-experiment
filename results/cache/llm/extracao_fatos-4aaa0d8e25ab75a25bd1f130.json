@@ -1,0 +1,34 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Em uma pesquisa com 250 alunos, 40% disseram preferir futebol. Quantos alunos preferem futebol?\nCONVERSA RECENTE:\nAluno: O 40 representa 40%, então achei que era multiplicar por 40.\nTutor: Como você relacionaria os 40% aos 10% que correspondem a 25 alunos?\nAluno: 40% são quatro vezes 10%, então talvez eu tenha que multiplicar 25 por 4?\nTutor: Isso, você relacionou os 40% a quatro grupos de 10%. Quanto dá 25 vezes 4?\nFALA DO ALUNO: 'Dá 100 alunos.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 100,
+   "trecho": "Dá 100 alunos.",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 100,
+    "trecho": "Dá 100 alunos.",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 25,
+    "operacao": "*",
+    "b": 4,
+    "resultado": 100,
+    "trecho": "Dá 100 alunos."
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 1988
+}

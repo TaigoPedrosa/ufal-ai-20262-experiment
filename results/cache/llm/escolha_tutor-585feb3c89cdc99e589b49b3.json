@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Uma camiseta custava R$ 80 e teve um aumento de 15%. Qual é o novo preço da camiseta?\nPASSO EM FOCO: Valor do aumento: 80*0.15 = 12 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: Pensei que 15% queria dizer 15 reais, não sei relacionar com os 80.\nTutor: 15% significa 15 partes de cada 100 do preço. Para descobrir o aumento, relacione essas partes aos R$ 80, em vez de tratar 15 como reais.\nAluno: Então faço 15% de 80? Mas ainda não sei como calcular isso.\nTutor: Isso, você quer encontrar 15% de 80. Qual conta faria primeiro para representar que 15% são 15 partes de cada 100?\nAluno: Faço 15 dividido por 100 e depois multiplico por 80?\nTutor: Essa estratégia faz sentido. Qual é a primeira conta que você faria?\nÚLTIMA FALA DO ALUNO: 15 dividido por 100 dá 0,15, né?\nAVALIAÇÃO DO SISTEMA: incorreto; equívoco: indeterminado; tentativas neste passo: 2\nHABILIDADE ANTERIOR: EF06MA03: Resolver e elaborar problemas que envolvam cálculos com números naturais\nINTENÇÕES LIBERADAS: prompt, caso_simples, assertion",
+ "saida": {
+  "intencao": "prompt",
+  "justificativa": "O aluno já avançou para representar 15% como uma fração decimal; agora é útil orientar como aplicar essa parte aos R$ 80 sem revelar o aumento.",
+  "fala": "Agora use 0,15 como a parte do preço e descubra quanto ela representa de R$ 80. Que valor você obtém?",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 5323
+}

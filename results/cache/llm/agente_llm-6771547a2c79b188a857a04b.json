@@ -1,0 +1,28 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "agente_llm",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nESTADO: caminho A, passo S1, degrau hint; passos feitos: nenhum; próximos passos aceitos (P2.8): S1 (resultado 30), T1 (resultado 32), S2 (resultado 20), T2 (resultado 20)\nHISTÓRICO DO ALUNO (1 = acerto): [1, 1, 0, 1]\nDIÁLOGO RECENTE:\ntutor: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\naluno: 80\ntutor: Quais números representam os gastos de Pedro e qual representa o dinheiro que ele tinha antes?\nFALA DO ALUNO: '18 e 12 são os gastos, e 50 era o dinheiro que ele tinha antes.'",
+ "saida": {
+  "classe": "sem_resposta",
+  "acao": "pedir_conta",
+  "diagnostico": "indeterminado",
+  "confianca": 0.87,
+  "fala": "Isso mesmo, você identificou os dois gastos e o dinheiro que Pedro tinha. Agora faça a conta para encontrar o total gasto. Quanto dá?",
+  "justificativa": "Você respondeu corretamente à pergunta auxiliar, mas ainda não afirmou o resultado do passo S1. Para uma resposta a uma pergunta auxiliar, o protocolo libera pedir que você faça a conta, sem contar tentativa.",
+  "citacoes": [
+   {
+    "secao": "P3.4",
+    "trecho": "Sem resposta: a fala não afirma nenhum valor (\"não sei\", fala vazia, só hesitação, pergunta sobre um dado)."
+   },
+   {
+    "secao": "P6.6",
+    "trecho": "Estratégia ou resposta a uma pergunta auxiliar do tutor (caso simples, verificação): pedir_conta e pedir_justificativa, sem contar tentativa."
+   },
+   {
+    "secao": "P4.5",
+    "trecho": "O tutor fala com um aluno só, por \"você\", nunca o chama pelo nome de um personagem do problema, parte do que o aluno disse e usa pontuação simples."
+   }
+  ]
+ },
+ "latencia_ms": 9764
+}

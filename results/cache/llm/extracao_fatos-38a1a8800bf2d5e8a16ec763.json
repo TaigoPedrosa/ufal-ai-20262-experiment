@@ -1,0 +1,44 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "extracao_fatos",
+ "entrada": "PROBLEMA: Dona Vânia dá a cada uma de suas 20 galinhas 3 copos de ração por dia, divididos em 3 refeições. De manhã ela serviu 15 copos e à tarde, 25 copos. Quantos copos ela precisa servir na última refeição?\nCONVERSA RECENTE:\nAluno: Eu pensei que eram 3 copos em cada refeição, então 9 no dia.\nTutor: Confira o enunciado: são 3 copos por galinha no dia inteiro, repartidos em 3 refeições. Quantos copos ficam para cada galinha em uma refeição?\nAluno: Ah, então fica 1 copo por galinha em cada refeição.\nTutor: Isso: cada galinha recebe 1 copo em cada refeição. Que conta você faria para encontrar o total de ração das 20 galinhas no dia?\nFALA DO ALUNO: '20 vezes 3 dá 60 copos no dia.'",
+ "saida": {
+  "resposta_final": {
+   "valor": 60,
+   "trecho": "20 vezes 3 dá 60 copos no dia",
+   "negado": false
+  },
+  "valores_mencionados": [
+   {
+    "valor": 20,
+    "trecho": "20 vezes",
+    "negado": false
+   },
+   {
+    "valor": 3,
+    "trecho": "vezes 3",
+    "negado": false
+   },
+   {
+    "valor": 60,
+    "trecho": "dá 60 copos no dia",
+    "negado": false
+   }
+  ],
+  "pede_resposta": false,
+  "pergunta_explicacao": false,
+  "propoe_estrategia": false,
+  "contas": [
+   {
+    "a": 20,
+    "operacao": "*",
+    "b": 3,
+    "resultado": 60,
+    "trecho": "20 vezes 3 dá 60 copos no dia"
+   }
+  ],
+  "fora_do_tema": false,
+  "hesitacao": false
+ },
+ "latencia_ms": 2227
+}

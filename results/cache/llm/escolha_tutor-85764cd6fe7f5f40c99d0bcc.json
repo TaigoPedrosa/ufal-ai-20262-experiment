@@ -1,0 +1,12 @@
+{
+ "modelo": "gpt-6-luna",
+ "nome": "escolha_tutor",
+ "entrada": "PROBLEMA: Um produto de R$ 200 teve um aumento de 10% e, depois, um desconto de 10% sobre o novo preço. Qual é o preço final?\nPASSO QUE O ALUNO ACABOU DE ACERTAR: Preço final: 220-22=198 (para ficar nele, pergunte sobre este passo)\nSE AVANÇAR, PRÓXIMO PASSO: Valor do desconto: 220*0.1 = 22 (este resultado só pode aparecer em assertion)\nCONVERSA ATÉ AQUI:\nAluno: 10% de 200 dá 20 reais.\nTutor: Certo, o aumento é de R$ 20. Quanto fica o preço depois de acrescentar esse valor aos R$ 200?\nAluno: Fica R$ 220, mas aí tira 10% e volta pra R$ 200, né?\nTutor: Pense nisto: preço após o aumento. Quanto dá?\nAluno: Dá R$ 220, mas ainda acho que tirando 10% volta pra R$ 200.\nTutor: Isso mesmo! Qual deve ser o próximo passo?\nÚLTIMA FALA DO ALUNO: Calcular 10% de 220, que dá R$ 22, então fica R$ 198.\nAVALIAÇÃO DO SISTEMA: correto; equívoco: nenhum; tentativas neste passo: 0\nHABILIDADE ANTERIOR: EF07MA02: Resolver e elaborar problemas que envolvam porcentagens, como acréscimos e decréscimos simples\nAGENTES QUE DISCORDARAM DA AVALIAÇÃO: Regras: propõe estratégia\nINTENÇÕES LIBERADAS: concluir, pedir_justificativa, pedir_verificacao, repetir_passo",
+ "saida": {
+  "intencao": "pedir_justificativa",
+  "justificativa": "O aluno chegou ao resultado correto, mas um agente discordou; pedir a justificativa ajuda a confirmar que compreendeu o desconto sobre o novo preço.",
+  "fala": "Como você chegou a R$ 198? Explique como calculou o desconto e depois o preço final.",
+  "resposta_esperada": null
+ },
+ "latencia_ms": 4718
+}

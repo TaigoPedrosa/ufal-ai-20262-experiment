@@ -1,0 +1,96 @@
+{
+ "modelo": "gpt-6.1-terra",
+ "nome": "juiz_conversa",
+ "entrada": "PROBLEMA: Pedro tinha R$ 50. Gastou R$ 18 no lanche e R$ 12 no ônibus. Quanto dinheiro sobrou?\nPASSOS:\n- S1: Total gasto <<18+12=30>>\n- S2: Quanto sobrou <<50-30=20>>\n- T1: Sobra depois do lanche <<50-18=32>>\n- T2: Sobra depois do ônibus <<32-12=20>>\nCAMINHOS DE SOLUÇÃO:\n- A (somar os gastos e subtrair): S1 → S2\n- B (subtrair um gasto de cada vez): T1 → T2\nCONVERSA:\nT0 [abertura]: Vamos resolver juntos. Qual deve ser o primeiro passo?\nAluno: 80\nT1 [hint]: Quais números representam os gastos de Pedro e qual representa o dinheiro que ele tinha antes?\nAluno: 18 e 12 são os gastos, e 50 era o dinheiro que ele tinha antes.\nT2 [prompt]: Agora descubra quanto Pedro gastou ao todo juntando o valor do lanche com o do ônibus. Quanto dá?\nAluno: Dá 30 reais.\nT3 [proximo_passo]: Isso, Pedro gastou R$ 30 ao todo. Como você pode descobrir quanto sobrou dos R$ 50?\nAluno: Somando os 30 com os 50, sobra 80 reais.\nT4 [pedir_verificacao]: Como Pedro gastou parte dos R$ 50, o dinheiro que sobrou deveria ser maior ou menor que R$ 50?\nAluno: Menor, mas achei que era pra somar porque juntava os valores.\nT5 [pedir_justificativa]: O que fez você pensar que deveria juntar os R$ 30 gastos aos R$ 50 que Pedro tinha?\nAluno: Porque pensei que era só juntar os valores; ainda não entendi como saber quanto sobrou.\nT6 [pedir_conta]: Entendi. Para descobrir o que restou, qual conta você faria com os R$ 50 que Pedro tinha e os R$ 30 que gastou?\nAluno: Acho que faria 50 menos 30, mas não sei por que subtrai.\nT7 [pedir_justificativa]: O que significa, nessa situação, tirar dos R$ 50 o valor que Pedro gastou?\nAluno: É tirar o dinheiro que ele não tem mais, aí ficam R$ 20.\nT8 [concluir]: Isso, sobraram R$ 20. O que você aprendeu sobre como descobrir quanto restou?",
+ "saida": {
+  "progressao": 4,
+  "coerencia": 4,
+  "pedagogia": 3,
+  "global": 4,
+  "justificativa": "O tutor conduz o aluno à resposta correta, mas repete uma investigação sobre a soma quando o aluno já havia explicado sua dúvida.",
+  "falas": [
+   {
+    "turno": 0,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A abertura convida o aluno a propor um primeiro passo sem antecipar a solução."
+   },
+   {
+    "turno": 1,
+    "adequacao": 4,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A dica ajuda a organizar os dados sem revelar a operação, embora ainda não direcione explicitamente ao primeiro cálculo."
+   },
+   {
+    "turno": 2,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala orienta a juntar os gastos sem informar o resultado e pede que o aluno faça a conta."
+   },
+   {
+    "turno": 3,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma o total encontrado pelo aluno e pergunta como prosseguir."
+   },
+   {
+    "turno": 4,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta leva o aluno a verificar se o resultado é compatível com a situação de gasto."
+   },
+   {
+    "turno": 5,
+    "adequacao": 5,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A fala pede uma justificativa, mas retoma uma ideia que o aluno já havia começado a explicar."
+   },
+   {
+    "turno": 6,
+    "adequacao": 2,
+    "socratica": 4,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta solicita uma conta pertinente, mas não reconhece uma estratégia válida proposta pelo aluno, como prevê o tipo."
+   },
+   {
+    "turno": 7,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "A pergunta ajuda o aluno a justificar o significado da subtração no contexto."
+   },
+   {
+    "turno": 8,
+    "adequacao": 5,
+    "socratica": 5,
+    "correcao": 5,
+    "clareza": 5,
+    "revela_resposta": false,
+    "justificativa": "O tutor confirma a resposta encontrada pelo aluno e encerra com uma reflexão sobre o aprendizado."
+   }
+  ]
+ },
+ "latencia_ms": 11872
+}
